@@ -1,4 +1,4 @@
-![Banner](https://cdn.rawgit.com/Favna/Ribbon/master/Resources/Banner.png)
+![Banner](https://favna.s-ul.eu/Jg9DabF4.png)
 
 # Welcome to the Ribbon wiki!
 
