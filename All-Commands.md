@@ -27,7 +27,7 @@ _Extra Notes:_ Omitting `{New_Prefix}` will simply print your current one. Usefu
 ### `ping`
 
 _Description:_ `Checks the bot's ping to the Discord server`<br>
-_Usage:_ `ping` or `prefix`<br>
+_Usage:_ `ping`<br>
 _Can only be used on a server:_ `no`<br>
 
 ## Fun and Games Commands
