@@ -160,7 +160,7 @@ _Can only be used on a server:_ `no`<br>
 _Description:_ `Generates a QR code from a given string`<br>
 _Aliases:_ `qr`<br>
 _Usage:_ `qrgen {url}`<br>
-_Example:_ `qrgen https://github.com/Favna/Discord-Self-Bot/`<br>
+_Example:_ `qrgen https://github.com/Favna/Ribbon/`<br>
 _Can only be used on a server:_ `no`<br>
 
 ## Miscellanious Commands
