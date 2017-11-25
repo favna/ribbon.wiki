@@ -1,6 +1,6 @@
 Note: I am listing these commands assuming that your commandPrefix in `app.js` is set to !. If you changed it then use your prefix instead.
 
-Run any command by typing whatever commandPrefi you have set followed by the command. Ex: `!help`
+Run any command by typing whatever commandPrefix you have set followed by the command. Ex: `!help`
 
 You can get detailed information on each command by typing `!help CommandName` where you replace CommandName with whatever the name of the command is.
 
@@ -439,8 +439,7 @@ _Can only be used on a server:_ `no`<br>
 _Description:_ `List all command groups`<br>
 _Aliases:_ `list-groups`, `show-groups`, `showgroups`<br>
 _Usage:_ `groups`<br>
-_Can only be used on a server:_ `no`<br>
-_Extra Notes:_ Only administrators may use this command (therefore it cannot be used unless you are `ADMINISTRATOR` on the server you issue the command in). DMs excluded.
+_Can only be used on a server:_ `yes`<br>
 
 ### `enable`
 
@@ -448,8 +447,7 @@ _Description:_ `Enables a command or command group`<br>
 _Aliases:_ `enable-command`, `cmd-on,`, `command-on`, `enablecommand`, `cmdon`, `commandon`<br>
 _Usage:_ `enable {Name/ID (partial or whole) of a command or command group}`<br>
 _Example:_ `enable util`<br>
-_Can only be used on a server:_ `no`<br>
-_Extra Notes:_ Only administrators may use this command (therefore it cannot be used unless you are `ADMINISTRATOR` on the server you issue the command in). DMs excluded.
+_Can only be used on a server:_ `yes`<br>
 
 ### `disable`
 
@@ -457,8 +455,7 @@ _Description:_ `Disables a command or command group`<br>
 _Aliases:_ `disable-command`, `cmd-off,`, `command-off`, `disablecommand`, `cmdoff`, `commandoff`<br>
 _Usage:_ `disable {Name/ID (partial or whole) of a command or command group}`<br>
 _Example:_ `disable util`<br>
-_Can only be used on a server:_ `no`<br>
-_Extra Notes:_ Only administrators may use this command (therefore it cannot be used unless you are `ADMINISTRATOR` on the server you issue the command in). DMs excluded.
+_Can only be used on a server:_ `yes`<br>
 
 ### `reload`
 
@@ -466,7 +463,7 @@ _Description:_ `Reloads a command or command group`<br>
 _Aliases:_ `reload-command`, `reloadcommand`<br>
 _Usage:_ `reload {Name/ID (partial or whole) of a command or command group}`<br>
 _Example:_ `reload util`<br>
-_Can only be used on a server:_ `no`<br>
+_Can only be used on a server:_ `yes`<br>
 
 ### `load`
 
@@ -474,13 +471,13 @@ _Description:_ `Loads a new command`<br>
 _Aliases:_ `load-command`, `loadcommand`<br>
 _Usage:_ `load {commandGroup}:{commandMemberName}`<br>
 _Example:_ `load search:github`<br>
-_Can only be used on a server:_ `no`<br>
+_Can only be used on a server:_ `yes`<br>
 
 
 ### `unload`
 
 _Description:_ `Unloads a command`<br>
 _Aliases:_ `unload-command`, `unloadcommand`<br>
-_Usage:_ `load {Name/ID (partial or whole) of a command or command group}`<br>
+_Usage:_ `unload {Name/ID (partial or whole) of a command or command group}`<br>
 _Example:_ `unload google`<br>
-_Can only be used on a server:_ `no`<br>
+_Can only be used on a server:_ `yes`<br>
