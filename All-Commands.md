@@ -257,7 +257,7 @@ _Description:_ `Find NSFW content on e621`<br>
 _Aliases:_ `eee`<br>
 _Usage:_ `e621 {NSFW Query}`<br>
 _Example:_ `e621 Pyrrha_Nikos`<br>
-_Can only be used on a server:_ `no`<br>
+_Can only be used on a server:_ `yes`<br>
 
 ### `gelbooru`
 
@@ -265,7 +265,7 @@ _Description:_ `Find NSFW content on gelbooru`<br>
 _Aliases:_ `gel`, `booru`<br>
 _Usage:_ `gelbooru {NSFW Query}`<br>
 _Example:_ `gelbooru Pyrrha_Nikos`<br>
-_Can only be used on a server:_ `no`<br>
+_Can only be used on a server:_ `yes`<br>
 
 ### `paheal`
 
@@ -273,7 +273,7 @@ _Description:_ `Find NSFW content on paheal`<br>
 _Aliases:_ `pa`, `heal`<br>
 _Usage:_ `paheal {NSFW Query}`<br>
 _Example:_ `paheal Pyrrha_Nikos`<br>
-_Can only be used on a server:_ `no`<br>
+_Can only be used on a server:_ `yes`<br>
 
 ### `rule34`
 
@@ -281,7 +281,7 @@ _Description:_ `Find NSFW content on rule34`<br>
 _Aliases:_ `r34`<br>
 _Usage:_ `rule34 {NSFW Query}`<br>
 _Example:_ `rule34 Pyrrha_Nikos`<br>
-_Can only be used on a server:_ `no`<br>
+_Can only be used on a server:_ `yes`<br>
 
 ### `porngifs`
 
@@ -289,7 +289,7 @@ _Description:_ `Find pornograpy gifs on Pornhub`<br>
 _Aliases:_ `gifs`, `nsfwgifs`<br>
 _Usage:_ `porngifs {pornography query}`<br>
 _Example:_ `porngifs babe`<br>
-_Can only be used on a server:_ `no`<br>
+_Can only be used on a server:_ `yes`<br>
 
 ### `pornvids`
 
@@ -297,7 +297,7 @@ _Description:_ `Find pornograpy videos on Pornhub`<br>
 _Aliases:_ `porn`, `nsfwvids`<br>
 _Usage:_ `pornvids {pornography query}`<br>
 _Example:_ `pornvids babe`<br>
-_Can only be used on a server:_ `no`<br>
+_Can only be used on a server:_ `yes`<br>
 
 ## PokéDex Lookup Commands
 
