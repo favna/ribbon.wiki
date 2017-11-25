@@ -113,7 +113,7 @@ _Description:_ `Gets information about the current server`<br>
 _Aliases:_ `serverinfo`, `sinfo`<br>
 _Usage:_ `server {serverName ID (partial or full)}`<br>
 _Example_: `server Ribbon`<br>
-_Can only be used on a server:_ `no`
+_Can only be used on a server:_ `yes`
 
 ### `stats`
 
