@@ -429,9 +429,8 @@ _Can only be used on a server:_ `no`<br>
 _Description:_ `Find videos on youtube`<br>
 _Aliases:_ `yt`, `tube`<br>
 _Usage:_ `youtube {videoName}`<br>
-_Example:_ `youtube RWBY Volume 4`<br>
+_Example:_ `youtube RWBY Volume 5`<br>
 _Can only be used on a server:_ `no`<br>
-_Extra Note:_ Requires to set up Google API. See [[Google API Setup for Image and Google Search Command]] for instructions
 
 ## Command Management Commands
 
