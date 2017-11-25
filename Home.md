@@ -2,16 +2,13 @@
 
 # Welcome to the Ribbon wiki!
 
-********If you have questions/problems that are not addressed in this wiki, please come join the dedicated server on Discord: https://discord.gg/zdt5yQt********
-
-***Important note before I start: When I say "terminal" within the guide I refer to any of Windows Powershell, Command Prompt, Bash, MinGW, Cygwin, Terminal on Ubuntu etc. in general unless otherwise specified***
+***If you have questions/problems that are not addressed in this wiki, please come join the dedicated server on Discord: https://discord.gg/zdt5yQt***
 
 Feel free to ask questions!
 
 &nbsp;
 
-## Overview
+Want to know what commands Ribbon has? Check [[All Commands]]
 
-* [[Inviting the bot to your server]]
+Want to add Ribbon to your server? [Click Here](https://discord.now.sh/376520643862331396?p8)
 
-* [[All Commands]]
