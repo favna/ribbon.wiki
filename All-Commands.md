@@ -163,7 +163,7 @@ _Usage:_ `qrgen {url}`<br>
 _Example:_ `qrgen https://github.com/Favna/Ribbon/`<br>
 _Can only be used on a server:_ `no`<br>
 
-## Miscellanious Commands
+## Miscellaneous Commands
 
 ### `math`
 
