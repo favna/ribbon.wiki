@@ -7,22 +7,22 @@ Ribbon
 
 - [[All Commands]]
 
-  - [[All Commands#utility-commands]]
+  - [Utility](https://github.com/Favna/Ribbon/wiki/All-Commands#utility-commands)
 
-  - [[All Commands#fun-and-games-commands]]
+  - [Fun and Games](https://github.com/Favna/Ribbon/wiki/All-Commands#fun-and-games-commands)
 
-  - [[All Commands#information-commands]]
+  - [Information](https://github.com/Favna/Ribbon/wiki/All-Commands#information-commands)
 
-  - [[All Commands#quick-website-links]]
+  - [Quick Website Links](https://github.com/Favna/Ribbon/wiki/All-Commands#quick-website-links)
 
-  - [[All Commands#miscellaneous-commands]]
+  - [Miscellaneous](https://github.com/Favna/Ribbon/wiki/All-Commands#miscellaneous-commands)
 
-  - [[All Commands#moderation]]
+  - [Moderation](https://github.com/Favna/Ribbon/wiki/All-Commands#moderation)
 
-  - [[All Commands#nsfw]]
+  - [NSFW](https://github.com/Favna/Ribbon/wiki/All-Commands#nsfw)
 
-  - [[All Commands#pokédex-lookup-commands]]
+  - [PokéDex Lookup](https://github.com/Favna/Ribbon/wiki/All-Commands#pokédex-lookup-commands)
 
-  - [[All Commands#web-searching-commands]]
+  - [Web Searching](https://github.com/Favna/Ribbon/wiki/All-Commands#web-searching-commands)
 
-  - [[All Commands#command-management-commands]]
+  - [Command Management](https://github.com/Favna/Ribbon/wiki/All-Commands#command-management-commands)
