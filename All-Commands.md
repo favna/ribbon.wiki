@@ -212,7 +212,7 @@ _Extra Notes:_ Requires the server to have a channel named either "news" or "ann
 ### `ban`
 
 _Description:_ `Bans a member from the server`<br>
-_Aliases:_ `banana`<br>
+_Aliases:_ `b`, `banana`<br>
 _Usage:_ `ban {member} {reason}`<br>
 _Can only be used on a server:_ `yes` <br>
 _Extra Notes:_ Can only be used if you have the permission to ban members
@@ -228,21 +228,32 @@ _Extra Notes:_ Can only be used if you have the permission to manage roles
 ### `kick`
 
 _Description:_ `Kicks a member from the server`<br>
+_Aliases:_ `k`<br>
 _Usage:_ `kick {member} {reason}`<br>
 _Can only be used on a server:_ `yes` <br>
 _Extra Notes:_ Can only be used if you have the permission to kick members
 
+### `listwarn`
+
+_Description:_ `Lists the warning points given to a member`<br>
+_Aliases:_ `reqwarn`, `lw`, `rw`<br>
+_Usage:_ `listwarn {member}`<br>
+_Can only be used on a server:_ `yes` <br>
+_Extra Notes:_ Can only be used if you have the permission administrator
+
 ### `nickname`
 
 _Description:_ `Assigns a nickname to a member. Use "clear" to remove the nickname`<br>
-_Usage:_ `nick {member} {nickname}`<br>
-_Example:_ `nick favna pyrrha nikos`<br>
+_Aliases:_ `nick`<br>
+_Usage:_ `nickname {member} {nickname}`<br>
+_Example:_ `nickname favna pyrrha nikos`<br>
 _Can only be used on a server:_ `yes` <br>
 _Extra Notes:_ Can only be used if you have the permission to manage nicknames
 
 ### `purge`
 
 _Description:_ `Purge a certain amount of messages (between 1 and 99)`<br>
+_Aliases:_ `prune`, `delete`<br>
 _Usage:_ `purge {amount_of_messages}`<br>
 _Example:_ `purge 5`<br>
 _Can only be used on a server:_ `yes` <br>
@@ -251,9 +262,18 @@ _Extra Notes:_ Can only be used if you have the permission to manage messages
 ### `softban`
 
 _Description:_ `Kicks a member while also purging messages from the last 24 hours`<br>
+_Aliases:_ `sb`, `sban`<br>
 _Usage:_ `softban {member} {reason}`<br>
 _Can only be used on a server:_ `yes` <br>
 _Extra Notes:_ Can only be used if you have the permission to ban members
+
+### `warn`
+
+_Description:_ `Warn a member with a specified amount of points`<br>
+_Aliases:_ `warning`<br>
+_Usage:_ `warn {member} {points} {reason}`<br>
+_Can only be used on a server:_ `yes` <br>
+_Extra Notes:_ Can only be used if you have the permission administrator
 
 ## NSFW<br>
 > ***NSFW COMMANDS CAN ONLY BE USED IN CHANNELS PROPERLY MARKED AS NSFW IN ITS SETTINGS. PLEASE DO NOT USE THIS COMMAND TO LOOK UP ILLEGAL PORNOGRAPHY SUCH AS BUT NOT LIMITED TO CHILD PORN***
