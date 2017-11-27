@@ -93,9 +93,9 @@ _Extra Notes:_ Recommend to wrap each argument in " " so you can use spaces!
 
 ### `avatar`
 
-_Description:_ `Gets the avatar from a user`<br>
+_Description:_ `Gets the avatar from a member`<br>
 _Aliases:_ `ava`<br>
-_Usage:_ `avatar {user}`<br>
+_Usage:_ `avatar {member}`<br>
 _Example_: `avatar Favna`<br>
 _Can only be used on a server:_ `yes`
 
@@ -124,9 +124,9 @@ _Can only be used on a server:_ `no`
 
 ### `userinfo`
 
-_Description:_ `See discord info about any user`<br>
+_Description:_ `See discord info about any member`<br>
 _Aliases:_ `user`, `uinfo`<br>
-_Usage:_ `uinfo {user}`<br>
+_Usage:_ `uinfo {member}`<br>
 _Example_: `userinfo Favna`<br>
 _Can only be used on a server:_ `yes`
 
@@ -195,7 +195,7 @@ _Can only be used on a server:_ `no`<br>
 
 _Description:_ `Adds a role to a member`<br>
 _Aliases:_ `newrole`, `ar`<br>
-_Usage:_ `addrole {user} {role}`<br>
+_Usage:_ `addrole {member} {role}`<br>
 _Can only be used on a server:_ `yes` <br>
 _Extra Notes:_ Can only be used if you have the permission to manage roles
 
@@ -221,21 +221,21 @@ _Extra Notes:_ Can only be used if you have the permission to ban members
 
 _Description:_ `Deletes a role from a member`<br>
 _Aliases:_ `delrole`, `dr`, `remrole`, `removerole`<br>
-_Usage:_ `delrole {user} {role}`<br>
+_Usage:_ `delrole {member} {role}`<br>
 _Can only be used on a server:_ `yes` <br>
 _Extra Notes:_ Can only be used if you have the permission to manage roles
 
 ### `kick`
 
 _Description:_ `Kicks a member from the server`<br>
-_Usage:_ `kick {user} {reason}`<br>
+_Usage:_ `kick {member} {reason}`<br>
 _Can only be used on a server:_ `yes` <br>
 _Extra Notes:_ Can only be used if you have the permission to kick members
 
 ### `nickname`
 
 _Description:_ `Assigns a nickname to a member. Use "clear" to remove the nickname`<br>
-_Usage:_ `nick {user} {nickname}`<br>
+_Usage:_ `nick {member} {nickname}`<br>
 _Example:_ `nick favna pyrrha nikos`<br>
 _Can only be used on a server:_ `yes` <br>
 _Extra Notes:_ Can only be used if you have the permission to manage nicknames
@@ -247,6 +247,13 @@ _Usage:_ `purge {amount_of_messages}`<br>
 _Example:_ `purge 5`<br>
 _Can only be used on a server:_ `yes` <br>
 _Extra Notes:_ Can only be used if you have the permission to manage messages
+
+### `softban`
+
+_Description:_ `Kicks a member while also purging messages from the last 24 hours`<br>
+_Usage:_ `softban {member} {reason}`<br>
+_Can only be used on a server:_ `yes` <br>
+_Extra Notes:_ Can only be used if you have the permission to ban members
 
 ## NSFW<br>
 > ***NSFW COMMANDS CAN ONLY BE USED IN CHANNELS PROPERLY MARKED AS NSFW IN ITS SETTINGS. PLEASE DO NOT USE THIS COMMAND TO LOOK UP ILLEGAL PORNOGRAPHY SUCH AS BUT NOT LIMITED TO CHILD PORN***
