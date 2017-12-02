@@ -1,4 +1,4 @@
-Note: I am listing these commands assuming that your commandPrefix in `app.js` is set to `!`. If you changed it then use your prefix instead.
+Note: I am listing these commands assuming your server's prefix is set to `!`. If you changed it then use your prefix instead. If you forgot your prefix you can always use `@ribbon#2325 prefix`
 
 Run any command by typing whatever commandPrefix you have set followed by the command. Ex: `!help`
 
