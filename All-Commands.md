@@ -1,4 +1,4 @@
-Note: I am listing these commands assuming that your commandPrefix in `app.js` is set to !. If you changed it then use your prefix instead.
+Note: I am listing these commands assuming that your commandPrefix in `app.js` is set to `!`. If you changed it then use your prefix instead.
 
 Run any command by typing whatever commandPrefix you have set followed by the command. Ex: `!help`
 
