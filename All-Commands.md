@@ -217,6 +217,15 @@ _Usage:_ `ban {member} {reason}`<br>
 _Can only be used on a server:_ `yes` <br>
 _Extra Notes:_ Can only be used if you have the permission to ban members
 
+### `defaultrole`
+
+_Description:_ `Set a default role the bot will assign to any members joining after this command`<br>
+_Aliases:_ `defrole`<br>
+_Usage:_ `defaultrole {Role name or ID}`<br>
+_Example:_ `defaultrole Member`<br>
+_Can only be used on a server:_ `yes` <br>
+_Extra Notes:_ Can only be used if you have the permission administrator
+
 ### `delrole`
 
 _Description:_ `Deletes a role from a member`<br>
