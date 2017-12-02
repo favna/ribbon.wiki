@@ -19,6 +19,8 @@ Ribbon
 
   - [Moderation](https://github.com/Favna/Ribbon/wiki/All-Commands#moderation)
 
+  - [Music](https://github.com/Favna/Ribbon/wiki/All-Commands#music)
+
   - [NSFW](https://github.com/Favna/Ribbon/wiki/All-Commands#nsfw)
 
   - [PokéDex Lookup](https://github.com/Favna/Ribbon/wiki/All-Commands#pokédex-lookup-commands)
