@@ -275,6 +275,73 @@ _Usage:_ `warn {member} {points} {reason}`<br>
 _Can only be used on a server:_ `yes` <br>
 _Extra Notes:_ Can only be used if you have the permission administrator
 
+## Music
+
+### `defaultvolume`
+
+_Description:_ `Shows or sets the default volume level`<br>
+_Aliases:_ `defvol`<br>
+_Usage:_ `defaultvolume {volume} or defaultvolume default`<br>
+_Can only be used on a server:_ `yes` <br>
+_Extra Notes:_ Can only be used if you have the permission administrator
+
+### `pause`
+
+_Description:_ `Pauses the currently playing song`<br>
+_Aliases:_ `shh`, `shhh`, `shhhh`, `shhhhh`, `hush`, `halt`<br>
+_Usage:_ `pause`<br>
+_Can only be used on a server:_ `yes` <br>
+
+### `play`
+
+_Description:_ `Adds a song to the queue`<br>
+_Aliases:_ `add`, `enqueue`, `start`, `join`<br>
+_Usage:_ `play {youtube video to play}`<br>
+_Can only be used on a server:_ `yes` <br>
+
+### `queue`
+
+_Description:_ `Lists the queued songs`<br>
+_Aliases:_ `songs`, `song-list`, `list`, `listqueue`<br>
+_Usage:_ `queue {page number}`<br>
+_Can only be used on a server:_ `yes` <br>
+
+### `resume`
+
+_Description:_ `Resumes the currently playing song`<br>
+_Aliases:_ `go`, `continue`, `ale`, `loss`, `res`<br>
+_Usage:_ `resume`<br>
+_Can only be used on a server:_ `yes` <br>
+
+### `skip`
+
+_Description:_ `Skips the song that is currently playing`<br>
+_Usage:_ `skip`<br>
+_Can only be used on a server:_ `yes` <br>
+
+### `status`
+
+_Description:_ `Shows the current status of the music`<br>
+_Aliases:_ `song`, `playing`, `current-song`, `now-playing`<br>
+_Usage:_ `status`<br>
+_Can only be used on a server:_ `yes` <br>
+
+
+### `stop`
+
+_Description:_ `Stops the music, wipes the queue and disconnects the bot from the voice channel`<br>
+_Aliases:_ `kill`, `stfu`, `quit`, `leave`, `disconnect`<br>
+_Usage:_ `stop`<br>
+_Can only be used on a server:_ `yes` <br>
+
+### `volume`
+
+_Description:_ `Changes the volume`<br>
+_Aliases:_ `set-volume`, `set-vol`, `vol`<br>
+_Usage:_ `volume`, `volume 7`, `volume up`, `volume down`<br>
+_Can only be used on a server:_ `yes` <br>
+_Extra Notes:_ The volume level ranges from 0-10. You may specify "up" or "down" to modify the volume level by 2.
+
 ## NSFW<br>
 > ***NSFW COMMANDS CAN ONLY BE USED IN CHANNELS PROPERLY MARKED AS NSFW IN ITS SETTINGS. PLEASE DO NOT USE THIS COMMAND TO LOOK UP ILLEGAL PORNOGRAPHY SUCH AS BUT NOT LIMITED TO CHILD PORN***
 
