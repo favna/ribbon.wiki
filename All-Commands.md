@@ -420,6 +420,14 @@ _Usage:_ `dex {Pokemon Name}`<br>
 _Example:_ `dex Dragonite`<br>
 _Can only be used on a server:_ `no`<br>
 
+### `flavor`
+
+_Description:_ `Get all the available dex entries for a Pokémon`<br>
+_Aliases:_ `flavors`, `dexdata`, `dexentries`, `dextext`, `dextex`, `dexter`<br>
+_Usage:_ `flavor {Pokemon Name}`<br>
+_Example:_ `flavor Dragonite`<br>
+_Can only be used on a server:_ `no`<br>
+
 ### `item`
 
 _Description:_ `Get the info on an item in Pokémon`<br>
