@@ -151,7 +151,7 @@ _Can only be used on a server:_ `no`<br>
 ### `invite`
 
 _Description:_ `Gives you invitation links`<br>
-_Aliases:_ `inv`, `links`<br>
+_Aliases:_ `inv`, `links`, `shill`<br>
 _Usage:_ `invite`<br>
 _Can only be used on a server:_ `no`<br>
 
@@ -180,6 +180,13 @@ _Description:_ `Deletes and then repeats your message`<br>
 _Aliases:_ `sayd`, `repeat`<br>
 _Usage:_ `say {message}`<br>
 _Example:_ `say Favna is a great coder!`<br>
+_Can only be used on a server:_ `no`<br>
+
+### `saywut`
+
+_Description:_ `Bust the last "say" user`<br>
+_Aliases:_ `saywot`, `saywat`<br>
+_Usage:_ `saywut`<br>
 _Can only be used on a server:_ `no`<br>
 
 ### `zalgo`
