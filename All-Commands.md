@@ -233,6 +233,15 @@ _Example:_ `defaultrole Member`<br>
 _Can only be used on a server:_ `yes` <br>
 _Extra Notes:_ Can only be used if you have the permission administrator
 
+### `deletecommandmessages`
+
+_Description:_ `Configure whether the bot should delete command messages`<br>
+_Aliases:_ `dcm`<br>
+_Usage:_ `deletecommandmessages {option}`<br>
+_Example:_ `deletecommandmessages enable`<br>
+_Can only be used on a server:_ `yes` <br>
+_Extra Notes:_ Can only be used if you have the permission administrator
+
 ### `delrole`
 
 _Description:_ `Deletes a role from a member`<br>
@@ -257,6 +266,24 @@ _Usage:_ `listwarn {member}`<br>
 _Can only be used on a server:_ `yes` <br>
 _Extra Notes:_ Can only be used if you have the permission administrator
 
+### `memberlogs`
+
+_Description:_ `Toggle member logs in the member-logs (or by you configured with setmemberlogs) channel`<br>
+_Aliases:_ `tml`, `togglemember`<br>
+_Usage:_ `memberlogs {option}`<br>
+_Example:_ `memberlogs enable`<br>
+_Can only be used on a server:_ `yes` <br>
+_Extra Notes:_ Can only be used if you have the permission administrator
+
+### `modlogs`
+
+_Description:_ `Toggle mod logs in the mod-logs (or by you configured with setmodlogs) channel`<br>
+_Aliases:_ `togglemod`<br>
+_Usage:_ `modlogs {option}`<br>
+_Example:_ `modlogs enable`<br>
+_Can only be used on a server:_ `yes` <br>
+_Extra Notes:_ Can only be used if you have the permission administrator
+
 ### `nickname`
 
 _Description:_ `Assigns a nickname to a member. Use "clear" to remove the nickname`<br>
@@ -274,6 +301,24 @@ _Usage:_ `purge {amount_of_messages}`<br>
 _Example:_ `purge 5`<br>
 _Can only be used on a server:_ `yes` <br>
 _Extra Notes:_ Can only be used if you have the permission to manage messages
+
+### `setmemberlogs`
+
+_Description:_ `Set the memberlogs channel used for logging member logs (such as people joining and leaving). Ensure to enable memberlogs with the "memberlogs" command.`<br>
+_Aliases:_ `setmember`<br>
+_Usage:_ `setmemberlogs {channel ID or channel Name (partial or full)}`<br>
+_Example:_ `setmemberlogs member-logs`<br>
+_Can only be used on a server:_ `yes` <br>
+_Extra Notes:_ Can only be used if you have the permission administrator
+
+### `setmodlogs`
+
+_Description:_ `Set the modlogs channel used for logging mod commands. Ensure to enable modlogs with the "modlogs" command.`<br>
+_Aliases:_ `setmod`<br>
+_Usage:_ `setmodlogs {channel ID or channel Name (partial or full)}`<br>
+_Example:_ `setmodlogs mod-logs`<br>
+_Can only be used on a server:_ `yes` <br>
+_Extra Notes:_ Can only be used if you have the permission administrator
 
 ### `softban`
 
@@ -489,7 +534,7 @@ _Can only be used on a server:_ `no`
 ### `games`
 
 _Description:_ `Finds info on a game on Mobygames`<br>
-_Aliases:_ `game`, `moby`<br>
+_Aliases:_ `game`, `moby`, `igdb`<br>
 _Usage:_ `games {gameName}`<br>
 _Example:_ `games Tales of Berseria`<br>
 _Can only be used on a server:_ `no`
