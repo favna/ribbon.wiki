@@ -511,8 +511,8 @@ _Can only be used on a server:_ `no`<br>
 
 _Description:_ `Finds anime on MyAnimeList`<br>
 _Aliases:_ `ani`, `mal`<br>
-_Usage:_ `anime {animeName}`<br>
-_Example:_ `anime Yu-Gi-Oh`<br>
+_Usage:_ `anime {anime_name}`<br>
+_Example:_ `anime Pokemon`<br>
 _Can only be used on a server:_ `no`
 
 ### `cydia`
@@ -562,6 +562,14 @@ _Aliases:_ `dumb`<br>
 _Usage:_ `lmgtfy {query}`<br>
 _Example:_ `lmgtfy is it legal to kill an ant???`<br>
 _Can only be used on a server:_ `no`<br>
+
+### `manga`
+
+_Description:_ `Finds manga on MyAnimeList`<br>
+_Aliases:_ `cartoon`, `man`<br>
+_Usage:_ `manga {manga_name}`<br>
+_Example:_ `manga Pokemon`<br>
+_Can only be used on a server:_ `no`
 
 ### `steam`
 
