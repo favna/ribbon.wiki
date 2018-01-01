@@ -30,7 +30,7 @@ _Description:_ `Checks the bot's ping to the Discord server`<br>
 _Usage:_ `ping`<br>
 _Can only be used on a server:_ `no`<br>
 
-## Fun and Games Commands
+## Fun Commands - Fun and Games to play with the bot
 
 ### `8ball`
 
@@ -60,7 +60,7 @@ _Can only be used on a server:_ `yes`<br>
 _Description:_ `Saves a pasta to your server's copypastas for using with !copypasta`<br>
 _Aliases:_ `cpadd`, `pastaadd`<br>
 _Usage:_ `copypastaadd {pasta_name} {pasta_content}`<br>
-_Example:_ `copypastaadd EA The 💰 intent 💰 is 💰 to 💰 provide 💰 players 💰 with 💰 a 💰 sense 💰 of 💰 pride 💰 and 💰 accomplishment 💰 for 💰 unlocking 💰 different 💰 heroes.`<br>
+_Example:_ `copypasta navy what the fuck did you just say to me ... (etc.)`<br>
 _Can only be used on a server:_ `yes`<br>
 _Extra Notes:_ It is possible to get pastas longer than 2000 characters, however due to restrictions set by Discord chat you'll have to request me to add your pasta manually on my server and this is not something I'll do infinitely so please request responsibly.
 
@@ -80,6 +80,14 @@ _Usage:_ `fight {fighterOne} {fighterTwo}`<br>
 _Example:_ `fight Favna Chuck Norris`<br>
 _Can only be used on a server:_ `no`<br>
 
+### `rps`
+
+_Description:_ `Play Rock Paper Scissors against random.org randomization`<br>
+_Aliases:_ `rockpaperscissors`<br>
+_Usage:_ `rps {hand}`<br>
+_Example:_ `rps rock`<br>
+_Can only be used on a server:_ `no`<br>
+
 ### `strawpoll`
 
 _Description:_ `Create a strawpoll of questions`<br>
@@ -89,15 +97,23 @@ _Example:_ `strawpoll "Best Anime Waifu?" "Pyrrha Nikos|Asuna Sakura"`<br>
 _Can only be used on a server:_ `no`<br>
 _Extra Notes:_ Recommend to wrap each argument in " " so you can use spaces!
 
-## Information commands
+## Info commands - Get Information on various things
 
 ### `avatar`
 
-_Description:_ `Gets the avatar from a member`<br>
+_Description:_ `Gets the avatar from a user`<br>
 _Aliases:_ `ava`<br>
-_Usage:_ `avatar {member}`<br>
-_Example_: `avatar Favna`<br>
+_Usage:_ `avatar {member name or ID} {image size (optional)}`<br>
+_Example_: `avatar Favna 2048`<br>
 _Can only be used on a server:_ `yes`
+
+### `discordbots`
+
+_Description:_ `Gets the stats from a Discord Bot on DiscordBotList`<br>
+_Aliases:_ `dbapi`, `db`<br>
+_Usage:_ `discordbots {discord Bot ID}`<br>
+_Example_: `discordbots 376520643862331396`<br>
+_Can only be used on a server:_ `no`
 
 ### `oxr`
 
@@ -138,7 +154,7 @@ _Usage:_ `weather {city}`<br>
 _Example_: `weather Amsterdam`<br>
 _Can only be used on a server:_ `no`
 
-## Quick Website Links
+## Link Commands - Quick Website Links
 
 ### `docs`
 
@@ -163,7 +179,7 @@ _Usage:_ `qrgen {url}`<br>
 _Example:_ `qrgen https://github.com/Favna/Ribbon/`<br>
 _Can only be used on a server:_ `no`<br>
 
-## Miscellaneous Commands
+## Misc Commands - Commands that cannot be categorized elsewhere
 
 ### `math`
 
@@ -196,7 +212,7 @@ _Usage:_ `zalgo {message}`<br>
 _Example:_ `zalgo HE COMES`<br>
 _Can only be used on a server:_ `no`<br>
 
-## Moderation
+## Moderation - Moderate your server
 
 ### `addrole`
 
@@ -266,6 +282,14 @@ _Usage:_ `listwarn {member}`<br>
 _Can only be used on a server:_ `yes` <br>
 _Extra Notes:_ Can only be used if you have the permission administrator
 
+### `lockdown`
+
+_Description:_ `Locks the current channel to just staff`<br>
+_Aliases:_ `lock`, `ld`<br>
+_Usage:_ `lockdown`<br>
+_Can only be used on a server:_ `yes` <br>
+_Extra Notes:_ Can only be used if you have the permission administrator
+
 ### `memberlogs`
 
 _Description:_ `Toggle member logs in the member-logs (or by you configured with setmemberlogs) channel`<br>
@@ -283,6 +307,16 @@ _Usage:_ `modlogs {option}`<br>
 _Example:_ `modlogs enable`<br>
 _Can only be used on a server:_ `yes` <br>
 _Extra Notes:_ Can only be used if you have the permission administrator
+
+### `nickall`
+
+_Description:_ `Assigns a nickname to a member. Use "clear" to remove the nickname`<br>
+_Aliases:_ `nick`<br>
+_Usage:_ `nickname {member} {nickname}`<br>
+_Example:_ `nickname favna pyrrha nikos`<br>
+_Can only be used on a server:_ `yes` <br>
+_Extra Notes:_ Can only be used if you have the permission to manage nicknames<br>
+_Extra Notes:_ Assign, remove, prefix/append with a nickname to all members. Use `clear` as argument to remove the nickname, `prefix` to add a prefix to every member (takes their current nickname if they have one or their username if they do not), `append` to do the same but append it instead of prefix.
 
 ### `nickname`
 
@@ -328,6 +362,14 @@ _Usage:_ `softban {member} {reason}`<br>
 _Can only be used on a server:_ `yes` <br>
 _Extra Notes:_ Can only be used if you have the permission to ban members
 
+### `unlock`
+
+_Description:_ `Unlocks the current channel`<br>
+_Aliases:_ `delock`, `ul`<br>
+_Usage:_ `unlock`<br>
+_Can only be used on a server:_ `yes` <br>
+_Extra Notes:_ Can only be used if you have the permission administrator
+
 ### `warn`
 
 _Description:_ `Warn a member with a specified amount of points`<br>
@@ -336,7 +378,7 @@ _Usage:_ `warn {member} {points} {reason}`<br>
 _Can only be used on a server:_ `yes` <br>
 _Extra Notes:_ Can only be used if you have the permission administrator
 
-## Music
+## Music Commands - Jam out to music 
 
 ### `defaultvolume`
 
@@ -403,7 +445,7 @@ _Usage:_ `volume`, `volume 7`, `volume up`, `volume down`<br>
 _Can only be used on a server:_ `yes` <br>
 _Extra Notes:_ The volume level ranges from 0-10. You may specify "up" or "down" to modify the volume level by 2.
 
-## NSFW<br>
+## NSFW Commands - Find NSFW content ( ͡° ͜ʖ ͡°)<br>
 > ***NSFW COMMANDS CAN ONLY BE USED IN CHANNELS PROPERLY MARKED AS NSFW IN ITS SETTINGS. PLEASE DO NOT USE THIS COMMAND TO LOOK UP ILLEGAL PORNOGRAPHY SUCH AS BUT NOT LIMITED TO CHILD PORN***
 
 ### `e621`
@@ -430,14 +472,6 @@ _Usage:_ `paheal {NSFW Query}`<br>
 _Example:_ `paheal Pyrrha_Nikos`<br>
 _Can only be used on a server:_ `yes`<br>
 
-### `rule34`
-
-_Description:_ `Find NSFW content on rule34`<br>
-_Aliases:_ `r34`<br>
-_Usage:_ `rule34 {NSFW Query}`<br>
-_Example:_ `rule34 Pyrrha_Nikos`<br>
-_Can only be used on a server:_ `yes`<br>
-
 ### `porngifs`
 
 _Description:_ `Find pornograpy gifs on Pornhub`<br>
@@ -454,7 +488,23 @@ _Usage:_ `pornvids {pornography query}`<br>
 _Example:_ `pornvids babe`<br>
 _Can only be used on a server:_ `yes`<br>
 
-## PokéDex Lookup Commands
+### `rule34`
+
+_Description:_ `Find NSFW content on rule34`<br>
+_Aliases:_ `r34`<br>
+_Usage:_ `rule34 {NSFW Query}`<br>
+_Example:_ `rule34 Pyrrha_Nikos`<br>
+_Can only be used on a server:_ `yes`<br>
+
+## Owner Commands - Owner only commands
+
+### `dbpost`
+
+_Description:_ `Post current server count to Discord Bots List`<br>
+_Usage:_ `dbpost`<br>
+_Can only be used on a server:_ `no`<br>
+
+## PokéDex Commands - Get information from the PokéDex
 
 ### `ability`
 
@@ -496,7 +546,6 @@ _Usage:_ `move {Pokémon Move Name}`<br>
 _Example:_ `move Dragon Dance`<br>
 _Can only be used on a server:_ `no`<br>
 
-
 ### `type`
 
 _Description:_ `Get type matchup for a given type or type combination`<br>
@@ -505,7 +554,7 @@ _Usage:_ `type {type1} {type2}` (the {type2} part is optional)<br>
 _Example:_ `type Dragon Flying`<br>
 _Can only be used on a server:_ `no`<br>
 
-## Web Searching Commands
+## Search Commands - Search the web
 
 ### `anime`
 
@@ -533,7 +582,7 @@ _Can only be used on a server:_ `no`
 
 ### `games`
 
-_Description:_ `Finds info on a game on Mobygames`<br>
+_Description:_ `Finds info on a game on IGDB (IndieGamesDoneBad)`<br>
 _Aliases:_ `game`, `moby`, `igdb`<br>
 _Usage:_ `games {gameName}`<br>
 _Example:_ `games Tales of Berseria`<br>
@@ -643,7 +692,6 @@ _Aliases:_ `load-command`, `loadcommand`<br>
 _Usage:_ `load {commandGroup}:{commandMemberName}`<br>
 _Example:_ `load search:github`<br>
 _Can only be used on a server:_ `yes`<br>
-
 
 ### `unload`
 
