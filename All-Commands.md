@@ -310,10 +310,10 @@ _Extra Notes:_ Can only be used if you have the permission administrator
 
 ### `nickall`
 
-_Description:_ `Assigns a nickname to a member. Use "clear" to remove the nickname`<br>
-_Aliases:_ `nick`<br>
-_Usage:_ `nickname {member} {nickname}`<br>
-_Example:_ `nickname favna pyrrha nikos`<br>
+_Description:_ `Modify the nickname for all guildmembers`<br>
+_Aliases:_ `na`, `massnick`, `nickmass`, `allnick`<br>
+_Usage:_ `nickall {[prefix/append/clear] new_nickname}`<br>
+_Example:_ `nickall AverageJoe`, `nickall prefix ༼ つ ◕_◕ ༽つ`<br>
 _Can only be used on a server:_ `yes` <br>
 _Extra Notes:_ Can only be used if you have the permission to manage nicknames<br>
 _Extra Notes:_ Assign, remove, prefix/append with a nickname to all members. Use `clear` as argument to remove the nickname, `prefix` to add a prefix to every member (takes their current nickname if they have one or their username if they do not), `append` to do the same but append it instead of prefix.
@@ -414,6 +414,13 @@ _Can only be used on a server:_ `yes` <br>
 _Description:_ `Resumes the currently playing song`<br>
 _Aliases:_ `go`, `continue`, `ale`, `loss`, `res`<br>
 _Usage:_ `resume`<br>
+_Can only be used on a server:_ `yes` <br>
+
+### `save`
+
+_Description:_ `Saves the queued songs for later`<br>
+_Aliases:_ `save-songs`, `save-song-list`, `ss`, `savequeue`<br>
+_Usage:_ `save`<br>
 _Can only be used on a server:_ `yes` <br>
 
 ### `skip`
