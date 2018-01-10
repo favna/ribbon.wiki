@@ -99,6 +99,14 @@ _Extra Notes:_ Recommend to wrap each argument in " " so you can use spaces!
 
 ## Info commands - Get Information on various things
 
+### `activity`
+
+_Description:_ `Gets the activity (presence) data from a member`<br>
+_Aliases:_ `act`, `presence`, `richpresence`<br>
+_Usage:_ `activity {member name or ID}`<br>
+_Example_: `activity Favna`<br>
+_Can only be used on a server:_ `yes`
+
 ### `avatar`
 
 _Description:_ `Gets the avatar from a user`<br>
