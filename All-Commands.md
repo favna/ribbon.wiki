@@ -396,6 +396,22 @@ _Usage:_ `defaultvolume {volume} or defaultvolume default`<br>
 _Can only be used on a server:_ `yes` <br>
 _Extra Notes:_ Can only be used if you have the permission administrator
 
+### `maxlength`
+
+_Description:_ `Shows or sets the max song length`<br>
+_Aliases:_ `max-duration`, `max-song-length`, `max-song-duration`<br>
+_Usage:_ `maxlength {[minutes|"default"]}`<br>
+_Can only be used on a server:_ `yes` <br>
+_Extra Notes:_ Can only be used if you have the permission administrator
+
+### `maxsongs`
+
+_Description:_ `Shows or sets the max songs per user`<br>
+_Aliases:_ `songcap`, `songmax`, `maxsong`<br>
+_Usage:_ `maxsongs {[amount|"default"]}`<br>
+_Can only be used on a server:_ `yes` <br>
+_Extra Notes:_ Can only be used if you have the permission administrator
+
 ### `pause`
 
 _Description:_ `Pauses the currently playing song`<br>
