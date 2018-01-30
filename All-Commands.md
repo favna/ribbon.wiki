@@ -678,7 +678,7 @@ _Can only be used on a server:_ `no`<br>
 ### `youtube`
 
 _Description:_ `Find videos on youtube`<br>
-_Aliases:_ `yt`, `tube`<br>
+_Aliases:_ `yt`, `tube`, `yts`<br>
 _Usage:_ `youtube {videoName}`<br>
 _Example:_ `youtube RWBY Volume 5`<br>
 _Can only be used on a server:_ `no`<br>
