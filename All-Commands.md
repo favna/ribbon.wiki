@@ -198,6 +198,14 @@ _Example:_ `math -10 - abs(-3) + 2^5`<br>
 _Can only be used on a server:_ `no`<br>
 _Extra Notes:_ For a reference on how to format the equation see [the documentation here](https://www.npmjs.com/package/scalc)
 
+
+### `randomhex`
+
+_Description:_ `Generate a random hexadecimal color`<br>
+_Aliases:_ `randhex`, `rhex`, `randomcolor`, `randcol`<br>
+_Example:_ `randomhex`<br>
+_Can only be used on a server:_ `no`<br>
+
 ### `say`
 
 _Description:_ `Deletes and then repeats your message`<br>
