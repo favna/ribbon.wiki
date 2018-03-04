@@ -146,6 +146,13 @@ _Aliases:_ `botinfo`, `info`<br>
 _Usage:_ `stats`<br>
 _Can only be used on a server:_ `no`
 
+### `time`
+
+_Description:_ `Gets the time in any given city`<br>
+_Aliases:_ `citytime`<br>
+_Usage:_ `time CityName`, `time London`<br>
+_Can only be used on a server:_ `no`
+
 ### `userinfo`
 
 _Description:_ `See discord info about any member`<br>
