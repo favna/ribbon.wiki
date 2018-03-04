@@ -1,3 +1,5 @@
+***Note: This page has been migrated here from it's counterpart at Discord-Self-Bot after its shutdown. It is not actively maintained as Ribbon is not tailored to be self-hosted. However for those who are interested in self-hosting Ribbon this page can get you started on this section.***
+
 # Google API keys
 
 In order to use the `!google`, `!image`, `!youtube` and `!time` commands you will need a Google API key and for the former two also a Custom Search Engine ID. This guide assumes that you have not created a Google API account at all.
