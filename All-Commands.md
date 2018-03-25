@@ -1,748 +1,1934 @@
-Note: I am listing these commands assuming your server's prefix is set to `!`. If you changed it then use your prefix instead. If you forgot your prefix you can always use `@ribbon#2325 prefix`
-
-Run any command by typing whatever commandPrefix you have set followed by the command. Ex: `!help`
-
-You can get detailed information on each command by typing `!help CommandName` where you replace CommandName with whatever the name of the command is.
-
-## Utility Commands
-
-### `help`
-
-_Description:_ `Displays a list of available commands, or detailed information for a specified command`<br>
-_Aliases:_ `commands`<br>
-_Usage:_ `help {command}`<br>
-_Example:_ `help` or `help prefix`<br>
-_Can only be used on a server:_ `no`<br>
-_Extra Notes:_ Using `!help {SomeOtherCommand}` will output the detailed information on that other command. Detailed information is very similar to what you will find here.
-
-### `prefix`
-
-_Description:_ `Shows or sets the command prefix`<br>
-_Usage:_ `prefix {New_Prefix}` or `prefix`<br>
-_Example:_ `prefix !`, `prefix default` to reset, `prefix none` to wipe prefix<br>
-_Can only be used on a server:_ `yes`<br>
-_Adminstrator exclusive:_ `yes`<br>
-_Extra Notes:_ Omitting `{New_Prefix}` will simply print your current one. Useful if you ever forget as you can also trigger this command by mentioning yourself followed by `prefix`
-
-### `ping`
-
-_Description:_ `Checks the bot's ping to the Discord server`<br>
-_Usage:_ `ping`<br>
-_Can only be used on a server:_ `no`<br>
-
-## Fun Commands - Fun and Games to play with the bot
-
-### `8ball`
-
-_Description:_ `Roll a magic 8ball`<br>
-_Aliases:_ `eightball`<br>
-_Usage:_ `8ball {question}`<br>
-_Example:_ `8ball is Favna a genius coder?`<br>
-_Can only be used on a server:_ `no`<br>
-
-### `coin`
-
-_Description:_ `Flips a coin`<br>
-_Aliases:_ `flip`<br>
-_Usage:_ `coin`<br>
-_Can only be used on a server:_ `no`<br>
-
-### `copypasta`
-
-_Description:_ `Sends one of the server's copypasta's to the chat. All pastas are stored in text format through the !copypastaadd command`<br>
-_Aliases:_ `cp`, `pasta`<br>
-_Usage:_ `copypasta {pasta_name}`<br>
-_Example:_ `copypasta navy`<br>
-_Can only be used on a server:_ `yes`<br>
-
-### `copypastaadd`
-
-_Description:_ `Saves a pasta to your server's copypastas for using with !copypasta`<br>
-_Aliases:_ `cpadd`, `pastaadd`<br>
-_Usage:_ `copypastaadd {pasta_name} {pasta_content}`<br>
-_Example:_ `copypasta navy what the fuck did you just say to me ... (etc.)`<br>
-_Can only be used on a server:_ `yes`<br>
-_Extra Notes:_ It is possible to get pastas longer than 2000 characters, however due to restrictions set by Discord chat you'll have to request me to add your pasta manually on my server and this is not something I'll do infinitely so please request responsibly.
-
-### `dice`
-
-_Description:_ `Rolls X amount of die with Y amount of eyes`<br>
-_Aliases:_ `xdicey`, `roll`, `dicey`, `die`<br>
-_Usage:_ `dice {sides_on_die} {amount_of_rolls}`<br>
-_Example:_ `dice 6 5`<br>
-_Can only be used on a server:_ `no`<br>
-
-### `fight`
-
-_Description:_ `Pit two things against each other in a fight to the death`<br>
-_Aliases:_ `combat`<br>
-_Usage:_ `fight {fighterOne} {fighterTwo}`<br>
-_Example:_ `fight Favna Chuck Norris`<br>
-_Can only be used on a server:_ `no`<br>
-
-### `rps`
-
-_Description:_ `Play Rock Paper Scissors against random.org randomization`<br>
-_Aliases:_ `rockpaperscissors`<br>
-_Usage:_ `rps {hand}`<br>
-_Example:_ `rps rock`<br>
-_Can only be used on a server:_ `no`<br>
-
-### `strawpoll`
-
-_Description:_ `Create a strawpoll of questions`<br>
-_Aliases:_ `straw`, `poll`<br>
-_Usage:_ `poll {Title} {Option1|Option2|.... OptionX}`<br>
-_Example:_ `strawpoll "Best Anime Waifu?" "Pyrrha Nikos|Asuna Sakura"`<br>
-_Can only be used on a server:_ `no`<br>
-_Extra Notes:_ Recommend to wrap each argument in " " so you can use spaces!
-
-## Info commands - Get Information on various things
-
-### `activity`
-
-_Description:_ `Gets the activity (presence) data from a member`<br>
-_Aliases:_ `act`, `presence`, `richpresence`<br>
-_Usage:_ `activity {member name or ID}`<br>
-_Example_: `activity Favna`<br>
-_Can only be used on a server:_ `yes`
-
-### `avatar`
-
-_Description:_ `Gets the avatar from a user`<br>
-_Aliases:_ `ava`<br>
-_Usage:_ `avatar {member name or ID} {image size (optional)}`<br>
-_Example_: `avatar Favna 2048`<br>
-_Can only be used on a server:_ `yes`
-
-### `discordbots`
-
-_Description:_ `Gets the stats from a Discord Bot on DiscordBotList`<br>
-_Aliases:_ `dbapi`, `db`<br>
-_Usage:_ `discordbots {discord Bot ID}`<br>
-_Example_: `discordbots 376520643862331396`<br>
-_Can only be used on a server:_ `no`
-
-### `oxr`
-
-_Description:_ `Currency converter - makes use of ISO 4217 standard currency codes`<br>
-_Aliases:_ `money,` `rate`, `convert`<br>
-_Usage:_ `oxr {amount} {currency_1} {currency_2}`<br>
-_Example:_ `oxr 50 USD EUR`<br>
-_Can only be used on a server:_ `no`<br>
-
-### `server`
-
-_Description:_ `Gets information about the current server`<br>
-_Aliases:_ `serverinfo`, `sinfo`<br>
-_Usage:_ `server {serverName ID (partial or full)}`<br>
-_Example_: `server Ribbon`<br>
-_Can only be used on a server:_ `yes`
-
-### `stats`
-
-_Description:_ `Gets statistics about Ribbon`<br>
-_Aliases:_ `botinfo`, `info`<br>
-_Usage:_ `stats`<br>
-_Can only be used on a server:_ `no`
-
-### `time`
-
-_Description:_ `Gets the time in any given city`<br>
-_Aliases:_ `citytime`<br>
-_Usage:_ `time CityName`, `time London`<br>
-_Can only be used on a server:_ `no`
-
-### `userinfo`
-
-_Description:_ `See discord info about any member`<br>
-_Aliases:_ `user`, `uinfo`<br>
-_Usage:_ `uinfo {member}`<br>
-_Example_: `userinfo Favna`<br>
-_Can only be used on a server:_ `yes`
-
-### `weather`
-
-_Description:_ `Get the weather information from a city`<br>
-_Aliases:_ `temp`<br>
-_Usage:_ `weather {city}`<br>
-_Example_: `weather Amsterdam`<br>
-_Can only be used on a server:_ `no`
-
-## Link Commands - Quick Website Links
-
-### `docs`
-
-_Description:_ `Gets info from something in the DJS docs`<br>
-_Aliases:_ `djsguide`, `guide`, `djs`<br>
-_Usage:_ `docs {Thing to find in DJS docs} {DJS docs version}`<br>
-_Example:_ `docs ClientUser`<br>
-_Can only be used on a server:_ `no`<br>
-
-### `invite`
-
-_Description:_ `Gives you invitation links`<br>
-_Aliases:_ `inv`, `links`, `shill`<br>
-_Usage:_ `invite`<br>
-_Can only be used on a server:_ `no`<br>
-
-### `qrgen`
-
-_Description:_ `Generates a QR code from a given string`<br>
-_Aliases:_ `qr`<br>
-_Usage:_ `qrgen {url}`<br>
-_Example:_ `qrgen https://github.com/Favna/Ribbon/`<br>
-_Can only be used on a server:_ `no`<br>
-
-## Misc Commands - Commands that cannot be categorized elsewhere
-
-### `math`
-
-_Description:_ `Calculate anything`<br>
-_Aliases:_ `calc`<br>
-_Usage:_ `math {equation to solve}`<br>
-_Example:_ `math -10 - abs(-3) + 2^5`<br>
-_Can only be used on a server:_ `no`<br>
-_Extra Notes:_ For a reference on how to format the equation see [the documentation here](https://www.npmjs.com/package/scalc)
-
-
-### `randomhex`
-
-_Description:_ `Generate a random hexadecimal color`<br>
-_Aliases:_ `randhex`, `rhex`, `randomcolor`, `randcol`<br>
-_Example:_ `randomhex`<br>
-_Can only be used on a server:_ `no`<br>
-
-### `say`
-
-_Description:_ `Deletes and then repeats your message`<br>
-_Aliases:_ `sayd`, `repeat`<br>
-_Usage:_ `say {message}`<br>
-_Example:_ `say Favna is a great coder!`<br>
-_Can only be used on a server:_ `no`<br>
-
-### `saywut`
-
-_Description:_ `Bust the last "say" user`<br>
-_Aliases:_ `saywot`, `saywat`<br>
-_Usage:_ `saywut`<br>
-_Can only be used on a server:_ `no`<br>
-
-### `zalgo`
-
-_Description:_ `F*ck up text using Zalgo`<br>
-_Usage:_ `zalgo {message}`<br>
-_Example:_ `zalgo HE COMES`<br>
-_Can only be used on a server:_ `no`<br>
-
-## Moderation - Moderate your server
-
-### `addrole`
-
-_Description:_ `Adds a role to a member`<br>
-_Aliases:_ `newrole`, `ar`<br>
-_Usage:_ `addrole {member} {role}`<br>
-_Can only be used on a server:_ `yes` <br>
-_Extra Notes:_ Can only be used if you have the permission to manage roles
-
-### `announce`
-
-_Description:_ `Make an announcement in the news channel`<br>
-_Aliases:_ `news`<br>
-_Usage:_ `announce {message}`<br>
-_Example:_ `announce John Appleseed reads the news`<br>
-_Can only be used on a server:_ `yes` <br>
-_Extra Notes:_ Can only be used if you have the permission administrator<br>
-_Extra Notes:_ Requires the server to have a channel named either "news" or "announcements"
-
-### `ban`
-
-_Description:_ `Bans a member from the server`<br>
-_Aliases:_ `b`, `banana`<br>
-_Usage:_ `ban {member} {reason}`<br>
-_Can only be used on a server:_ `yes` <br>
-_Extra Notes:_ Can only be used if you have the permission to ban members
-
-### `defaultrole`
-
-_Description:_ `Set a default role the bot will assign to any members joining after this command`<br>
-_Aliases:_ `defrole`<br>
-_Usage:_ `defaultrole {Role name or ID}`<br>
-_Example:_ `defaultrole Member`<br>
-_Can only be used on a server:_ `yes` <br>
-_Extra Notes:_ Can only be used if you have the permission administrator
-
-### `deletecommandmessages`
-
-_Description:_ `Configure whether the bot should delete command messages`<br>
-_Aliases:_ `dcm`<br>
-_Usage:_ `deletecommandmessages {option}`<br>
-_Example:_ `deletecommandmessages enable`<br>
-_Can only be used on a server:_ `yes` <br>
-_Extra Notes:_ Can only be used if you have the permission administrator
-
-### `delrole`
-
-_Description:_ `Deletes a role from a member`<br>
-_Aliases:_ `delrole`, `dr`, `remrole`, `removerole`<br>
-_Usage:_ `delrole {member} {role}`<br>
-_Can only be used on a server:_ `yes` <br>
-_Extra Notes:_ Can only be used if you have the permission to manage roles
-
-### `kick`
-
-_Description:_ `Kicks a member from the server`<br>
-_Aliases:_ `k`<br>
-_Usage:_ `kick {member} {reason}`<br>
-_Can only be used on a server:_ `yes` <br>
-_Extra Notes:_ Can only be used if you have the permission to kick members
-
-### `listwarn`
-
-_Description:_ `Lists the warning points given to a member`<br>
-_Aliases:_ `reqwarn`, `lw`, `rw`<br>
-_Usage:_ `listwarn {member}`<br>
-_Can only be used on a server:_ `yes` <br>
-_Extra Notes:_ Can only be used if you have the permission administrator
-
-### `lockdown`
-
-_Description:_ `Locks the current channel to just staff`<br>
-_Aliases:_ `lock`, `ld`<br>
-_Usage:_ `lockdown`<br>
-_Can only be used on a server:_ `yes` <br>
-_Extra Notes:_ Can only be used if you have the permission administrator
-
-### `memberlogs`
-
-_Description:_ `Toggle member logs in the member-logs (or by you configured with setmemberlogs) channel`<br>
-_Aliases:_ `tml`, `togglemember`<br>
-_Usage:_ `memberlogs {option}`<br>
-_Example:_ `memberlogs enable`<br>
-_Can only be used on a server:_ `yes` <br>
-_Extra Notes:_ Can only be used if you have the permission administrator
-
-### `modlogs`
-
-_Description:_ `Toggle mod logs in the mod-logs (or by you configured with setmodlogs) channel`<br>
-_Aliases:_ `togglemod`<br>
-_Usage:_ `modlogs {option}`<br>
-_Example:_ `modlogs enable`<br>
-_Can only be used on a server:_ `yes` <br>
-_Extra Notes:_ Can only be used if you have the permission administrator
-
-### `nickall`
-
-_Description:_ `Modify the nickname for all guildmembers`<br>
-_Aliases:_ `na`, `massnick`, `nickmass`, `allnick`<br>
-_Usage:_ `nickall {[prefix/append/clear] new_nickname}`<br>
-_Example:_ `nickall AverageJoe`, `nickall prefix ༼ つ ◕_◕ ༽つ`<br>
-_Can only be used on a server:_ `yes` <br>
-_Extra Notes:_ Can only be used if you have the permission to manage nicknames<br>
-_Extra Notes:_ Assign, remove, prefix/append with a nickname to all members. Use `clear` as argument to remove the nickname, `prefix` to add a prefix to every member (takes their current nickname if they have one or their username if they do not), `append` to do the same but append it instead of prefix.
-
-### `nickname`
-
-_Description:_ `Assigns a nickname to a member. Use "clear" to remove the nickname`<br>
-_Aliases:_ `nick`<br>
-_Usage:_ `nickname {member} {nickname}`<br>
-_Example:_ `nickname favna pyrrha nikos`<br>
-_Can only be used on a server:_ `yes` <br>
-_Extra Notes:_ Can only be used if you have the permission to manage nicknames
-
-### `purge`
-
-_Description:_ `Purge a certain amount of messages (between 1 and 99)`<br>
-_Aliases:_ `prune`, `delete`<br>
-_Usage:_ `purge {amount_of_messages}`<br>
-_Example:_ `purge 5`<br>
-_Can only be used on a server:_ `yes` <br>
-_Extra Notes:_ Can only be used if you have the permission to manage messages
-
-### `setmemberlogs`
-
-_Description:_ `Set the memberlogs channel used for logging member logs (such as people joining and leaving). Ensure to enable memberlogs with the "memberlogs" command.`<br>
-_Aliases:_ `setmember`<br>
-_Usage:_ `setmemberlogs {channel ID or channel Name (partial or full)}`<br>
-_Example:_ `setmemberlogs member-logs`<br>
-_Can only be used on a server:_ `yes` <br>
-_Extra Notes:_ Can only be used if you have the permission administrator
-
-### `setmodlogs`
-
-_Description:_ `Set the modlogs channel used for logging mod commands. Ensure to enable modlogs with the "modlogs" command.`<br>
-_Aliases:_ `setmod`<br>
-_Usage:_ `setmodlogs {channel ID or channel Name (partial or full)}`<br>
-_Example:_ `setmodlogs mod-logs`<br>
-_Can only be used on a server:_ `yes` <br>
-_Extra Notes:_ Can only be used if you have the permission administrator
-
-### `softban`
-
-_Description:_ `Kicks a member while also purging messages from the last 24 hours`<br>
-_Aliases:_ `sb`, `sban`<br>
-_Usage:_ `softban {member} {reason}`<br>
-_Can only be used on a server:_ `yes` <br>
-_Extra Notes:_ Can only be used if you have the permission to ban members
-
-### `unlock`
-
-_Description:_ `Unlocks the current channel`<br>
-_Aliases:_ `delock`, `ul`<br>
-_Usage:_ `unlock`<br>
-_Can only be used on a server:_ `yes` <br>
-_Extra Notes:_ Can only be used if you have the permission administrator
-
-### `warn`
-
-_Description:_ `Warn a member with a specified amount of points`<br>
-_Aliases:_ `warning`<br>
-_Usage:_ `warn {member} {points} {reason}`<br>
-_Can only be used on a server:_ `yes` <br>
-_Extra Notes:_ Can only be used if you have the permission administrator
-
-## Music Commands - Jam out to music 
-
-### `defaultvolume`
-
-_Description:_ `Shows or sets the default volume level`<br>
-_Aliases:_ `defvol`<br>
-_Usage:_ `defaultvolume {volume} or defaultvolume default`<br>
-_Can only be used on a server:_ `yes` <br>
-_Extra Notes:_ Can only be used if you have the permission administrator
-
-### `maxlength`
-
-_Description:_ `Shows or sets the max song length`<br>
-_Aliases:_ `max-duration`, `max-song-length`, `max-song-duration`<br>
-_Usage:_ `maxlength {[minutes|"default"]}`<br>
-_Can only be used on a server:_ `yes` <br>
-_Extra Notes:_ Can only be used if you have the permission administrator
-
-### `maxsongs`
-
-_Description:_ `Shows or sets the max songs per user`<br>
-_Aliases:_ `songcap`, `songmax`, `maxsong`<br>
-_Usage:_ `maxsongs {[amount|"default"]}`<br>
-_Can only be used on a server:_ `yes` <br>
-_Extra Notes:_ Can only be used if you have the permission administrator
-
-### `pause`
-
-_Description:_ `Pauses the currently playing song`<br>
-_Aliases:_ `shh`, `shhh`, `shhhh`, `shhhhh`, `hush`, `halt`<br>
-_Usage:_ `pause`<br>
-_Can only be used on a server:_ `yes` <br>
-
-### `play`
-
-_Description:_ `Adds a song to the queue`<br>
-_Aliases:_ `add`, `enqueue`, `start`, `join`<br>
-_Usage:_ `play {youtube video to play}`<br>
-_Can only be used on a server:_ `yes` <br>
-
-### `queue`
-
-_Description:_ `Lists the queued songs`<br>
-_Aliases:_ `songs`, `song-list`, `list`, `listqueue`<br>
-_Usage:_ `queue {page number}`<br>
-_Can only be used on a server:_ `yes` <br>
-
-### `resume`
-
-_Description:_ `Resumes the currently playing song`<br>
-_Aliases:_ `go`, `continue`, `ale`, `loss`, `res`<br>
-_Usage:_ `resume`<br>
-_Can only be used on a server:_ `yes` <br>
-
-### `save`
-
-_Description:_ `Saves the queued songs for later`<br>
-_Aliases:_ `save-songs`, `save-song-list`, `ss`, `savequeue`<br>
-_Usage:_ `save`<br>
-_Can only be used on a server:_ `yes` <br>
-
-### `skip`
-
-_Description:_ `Skips the song that is currently playing`<br>
-_Usage:_ `skip`<br>
-_Can only be used on a server:_ `yes` <br>
-
-### `status`
-
-_Description:_ `Shows the current status of the music`<br>
-_Aliases:_ `song`, `playing`, `current-song`, `now-playing`<br>
-_Usage:_ `status`<br>
-_Can only be used on a server:_ `yes` <br>
-
-
-### `stop`
-
-_Description:_ `Stops the music, wipes the queue and disconnects the bot from the voice channel`<br>
-_Aliases:_ `kill`, `stfu`, `quit`, `leave`, `disconnect`<br>
-_Usage:_ `stop`<br>
-_Can only be used on a server:_ `yes` <br>
-
-### `volume`
-
-_Description:_ `Changes the volume`<br>
-_Aliases:_ `set-volume`, `set-vol`, `vol`<br>
-_Usage:_ `volume`, `volume 7`, `volume up`, `volume down`<br>
-_Can only be used on a server:_ `yes` <br>
-_Extra Notes:_ The volume level ranges from 0-10. You may specify "up" or "down" to modify the volume level by 2.
-
-## NSFW Commands - Find NSFW content ( ͡° ͜ʖ ͡°)<br>
-> ***NSFW COMMANDS CAN ONLY BE USED IN CHANNELS PROPERLY MARKED AS NSFW IN ITS SETTINGS. PLEASE DO NOT USE THIS COMMAND TO LOOK UP ILLEGAL PORNOGRAPHY SUCH AS BUT NOT LIMITED TO CHILD PORN***
-
-### `e621`
-
-_Description:_ `Find NSFW content on e621`<br>
-_Aliases:_ `eee`<br>
-_Usage:_ `e621 {NSFW Query}`<br>
-_Example:_ `e621 Pyrrha_Nikos`<br>
-_Can only be used on a server:_ `yes`<br>
-
-### `gelbooru`
-
-_Description:_ `Find NSFW content on gelbooru`<br>
-_Aliases:_ `gel`, `booru`<br>
-_Usage:_ `gelbooru {NSFW Query}`<br>
-_Example:_ `gelbooru Pyrrha_Nikos`<br>
-_Can only be used on a server:_ `yes`<br>
-
-### `paheal`
-
-_Description:_ `Find NSFW content on paheal`<br>
-_Aliases:_ `pa`, `heal`<br>
-_Usage:_ `paheal {NSFW Query}`<br>
-_Example:_ `paheal Pyrrha_Nikos`<br>
-_Can only be used on a server:_ `yes`<br>
-
-### `porngifs`
-
-_Description:_ `Find pornograpy gifs on Pornhub`<br>
-_Aliases:_ `gifs`, `nsfwgifs`<br>
-_Usage:_ `porngifs {pornography query}`<br>
-_Example:_ `porngifs babe`<br>
-_Can only be used on a server:_ `yes`<br>
-
-### `pornvids`
-
-_Description:_ `Find pornograpy videos on Pornhub`<br>
-_Aliases:_ `porn`, `nsfwvids`<br>
-_Usage:_ `pornvids {pornography query}`<br>
-_Example:_ `pornvids babe`<br>
-_Can only be used on a server:_ `yes`<br>
-
-### `rule34`
-
-_Description:_ `Find NSFW content on rule34`<br>
-_Aliases:_ `r34`<br>
-_Usage:_ `rule34 {NSFW Query}`<br>
-_Example:_ `rule34 Pyrrha_Nikos`<br>
-_Can only be used on a server:_ `yes`<br>
-
-## Owner Commands - Owner only commands
-
-### `dbpost`
-
-_Description:_ `Post current server count to Discord Bots List`<br>
-_Usage:_ `dbpost`<br>
-_Can only be used on a server:_ `no`<br>
-
-## PokéDex Commands - Get information from the PokéDex
-
-### `ability`
-
-_Description:_ `Get the info on a Pokémon ability`<br>
-_Aliases:_ `abilities`, `abi`<br>
-_Usage:_ `ability {ability name}`<br>
-_Example:_ `ability Multiscale`<br>
-_Can only be used on a server:_ `no`<br>
-
-### `dex`
-
-_Description:_ `Get the info on a Pokémon`<br>
-_Aliases:_ `pokedex`, `dexfind`<br>
-_Usage:_ `dex {Pokemon Name}`<br>
-_Example:_ `dex Dragonite`<br>
-_Can only be used on a server:_ `no`<br>
-
-### `flavor`
-
-_Description:_ `Get all the available dex entries for a Pokémon`<br>
-_Aliases:_ `flavors`, `dexdata`, `dexentries`, `dextext`, `dextex`, `dexter`<br>
-_Usage:_ `flavor {Pokemon Name}`<br>
-_Example:_ `flavor Dragonite`<br>
-_Can only be used on a server:_ `no`<br>
-
-### `item`
-
-_Description:_ `Get the info on an item in Pokémon`<br>
-_Aliases:_ `it`, `bag`<br>
-_Usage:_ `item {Item Name}`<br>
-_Example:_ `item Life Orb`<br>
-_Can only be used on a server:_ `no`<br>
-
-### `move`
-
-_Description:_ `Get the info on a Pokémon move`<br>
-_Aliases:_ `attack`<br>
-_Usage:_ `move {Pokémon Move Name}`<br>
-_Example:_ `move Dragon Dance`<br>
-_Can only be used on a server:_ `no`<br>
-
-### `type`
-
-_Description:_ `Get type matchup for a given type or type combination`<br>
-_Aliases:_ `attack`<br>
-_Usage:_ `type {type1} {type2}` (the {type2} part is optional)<br>
-_Example:_ `type Dragon Flying`<br>
-_Can only be used on a server:_ `no`<br>
-
-## Search Commands - Search the web
-
-### `anime`
-
-_Description:_ `Finds anime on MyAnimeList`<br>
-_Aliases:_ `ani`, `mal`<br>
-_Usage:_ `anime {anime_name}`<br>
-_Example:_ `anime Pokemon`<br>
-_Can only be used on a server:_ `no`
-
-### `cydia`
-
-_Description:_ `Finds info on a Cydia package`<br>
-_Aliases:_ `cy`<br>
-_Usage:_ `cydia {packageName}`<br>
-_Example:_ `cydia anemone`<br>
-_Can only be used on a server:_ `no`
-
-### `define`
-
-_Description:_ `Gets the definition on a word on glosbe`<br>
-_Aliases:_ `def`<br>
-_Usage:_ `define {word}`<br>
-_Example:_ `define pixel`<br>
-_Can only be used on a server:_ `no`
-
-### `games`
-
-_Description:_ `Finds info on a game on IGDB (IndieGamesDoneBad)`<br>
-_Aliases:_ `game`, `moby`, `igdb`<br>
-_Usage:_ `games {gameName}`<br>
-_Example:_ `games Tales of Berseria`<br>
-_Can only be used on a server:_ `no`
-
-### `google`
-
-_Description:_ `Finds anything on google`<br>
-_Aliases:_ `search`, `g`<br>
-_Usage:_ `google {searchQuery}`<br>
-_Example:_ `google Pyrrha Nikos`<br>
-_Can only be used on a server:_ `no`<br>
-
-### `image`
-
-_Description:_ `Finds an image through google`<br>
-_Aliases:_ `img`, `i`<br>
-_Usage:_ `image {imageQuery}`<br>
-_Example:_ `image Pyrrha Nikos`<br>
-_Can only be used on a server:_ `no`<br>
-
-### `lmgtfy`
-
-_Description:_ `Produce a lmgtfy (let me google that for you) URL`<br>
-_Aliases:_ `dumb`<br>
-_Usage:_ `lmgtfy {query}`<br>
-_Example:_ `lmgtfy is it legal to kill an ant???`<br>
-_Can only be used on a server:_ `no`<br>
-
-### `manga`
-
-_Description:_ `Finds manga on MyAnimeList`<br>
-_Aliases:_ `cartoon`, `man`<br>
-_Usage:_ `manga {manga_name}`<br>
-_Example:_ `manga Pokemon`<br>
-_Can only be used on a server:_ `no`
-
-### `steam`
-
-_Description:_ `Finds a game on Steam`<br>
-_Aliases:_ `valve`<br>
-_Usage:_ `steam {steamGameName}`<br>
-_Example:_ `steam Tales of Berseria`<br>
-_Can only be used on a server:_ `no`<br>
-
-### `tmdb`
-
-_Description:_ `Finds movies and TV shows on TheMovieDB`<br>
-_Aliases:_ `movie`<br>
-_Usage:_ `tmdb {movie/tv show name}`<br>
-_Example:_ `tmdb Ocean's Eleven 2001`<br>
-_Can only be used on a server:_ `no`<br>
-
-### `urban`
-
-_Description:_ `Find definitions on urban dictionary`<br>
-_Aliases:_ `ub`, `ud`<br>
-_Usage:_ `urban {word}`<br>
-_Example:_ `urban ugt`<br>
-_Can only be used on a server:_ `no`<br>
-
-### `youtube`
-
-_Description:_ `Find videos on youtube`<br>
-_Aliases:_ `yt`, `tube`, `yts`<br>
-_Usage:_ `youtube {videoName}`<br>
-_Example:_ `youtube RWBY Volume 5`<br>
-_Can only be used on a server:_ `no`<br>
-
-## Command Management Commands
-
-### `groups`
-
-_Description:_ `List all command groups`<br>
-_Aliases:_ `list-groups`, `show-groups`, `showgroups`<br>
-_Usage:_ `groups`<br>
-_Can only be used on a server:_ `yes`<br>
-
-### `enable`
-
-_Description:_ `Enables a command or command group`<br>
-_Aliases:_ `enable-command`, `cmd-on,`, `command-on`, `enablecommand`, `cmdon`, `commandon`<br>
-_Usage:_ `enable {Name/ID (partial or whole) of a command or command group}`<br>
-_Example:_ `enable util`<br>
-_Can only be used on a server:_ `yes`<br>
-
-### `disable`
-
-_Description:_ `Disables a command or command group`<br>
-_Aliases:_ `disable-command`, `cmd-off,`, `command-off`, `disablecommand`, `cmdoff`, `commandoff`<br>
-_Usage:_ `disable {Name/ID (partial or whole) of a command or command group}`<br>
-_Example:_ `disable util`<br>
-_Can only be used on a server:_ `yes`<br>
-
-### `reload`
-
-_Description:_ `Reloads a command or command group`<br>
-_Aliases:_ `reload-command`, `reloadcommand`<br>
-_Usage:_ `reload {Name/ID (partial or whole) of a command or command group}`<br>
-_Example:_ `reload util`<br>
-_Can only be used on a server:_ `yes`<br>
-
-### `load`
-
-_Description:_ `Loads a new command`<br>
-_Aliases:_ `load-command`, `loadcommand`<br>
-_Usage:_ `load {commandGroup}:{commandMemberName}`<br>
-_Example:_ `load search:github`<br>
-_Can only be used on a server:_ `yes`<br>
-
-### `unload`
-
-_Description:_ `Unloads a command`<br>
-_Aliases:_ `unload-command`, `unloadcommand`<br>
-_Usage:_ `unload {Name/ID (partial or whole) of a command or command group}`<br>
-_Example:_ `unload google`<br>
-_Can only be used on a server:_ `yes`<br>
+These are all commands available in Ribbon. Documentation is generated by [JSDoc](https://github.com/jsdoc3/jsdoc) and [jsdoc-to-markdown](https://github.com/jsdoc2md/jsdoc-to-markdown).
+
+The default prefix is `!` and you can always use `@ribbon#2325 prefix` to find your guild's current prefix
+
+<a name="module_help"></a>
+
+## help ⇒ <code>MessagEmbed</code>
+Displays a list of available commands, or detailed information for a specified command  
+
+**Returns**: <code>[MessageEmbed]</code> - Multiple MessageEmbeds showing all commands  
+**Category**: Build-In  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| [all]|[command] | <code>string</code> | use `all` to view all regardless of permissions or specify a command to get additional info on that command |
+
+**Example**  
+```js
+help
+-OR-
+help prefix
+-OR-
+help all
+```
+
+<a name="module_prefix"></a>
+
+## prefix ⇒ <code>Message</code>
+Shows or sets the command prefix  
+
+Omitting the parameter will simply print your current one.
+
+**Returns**: <code>Message</code> - Message with the current or new prefix  
+**Category**: Build-In  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| [prefix] | <code>string</code> | new prefix to set |
+
+**Example**  
+```js
+prefix !
+-OR-
+prefix default
+-OR-
+prefix none
+```
+
+<a name="module_ping"></a>
+
+## ping ⇒ <code>Message</code>
+Checks the bot's ping to the Discord server
+
+**Returns**: <code>Message</code> - Reply message with the bot's ping  
+**Category**: Build-In
+
+## Modules
+
+<dl>
+<dt><a href="#module_kai">kai</a> ⇒ <code>MessageEmbed</code></dt>
+<dd><p>Custom Command exclusive to ChaosGamez server<br>A joke command to spite Kai<br><strong>Aliases</strong>: <code>.kai</code></p>
+</dd>
+<dt><a href="#module_favna">favna</a> ⇒ <code>MessageEmbed</code></dt>
+<dd><p>Custom Command exclusive to ChaosGamez server<br>A joke command to praise Favna<br><strong>Aliases</strong>: <code>.favna</code></p>
+</dd>
+<dt><a href="#module_8ball">8ball</a> ⇒ <code>MessageEmbed</code></dt>
+<dd><p>Rolls a magic 8 ball using your input<br><strong>Aliases</strong>: <code>eightball</code></p>
+</dd>
+<dt><a href="#module_coin">coin</a> ⇒ <code>MessageEmbed</code></dt>
+<dd><p>Filps a coinm call heads or tails!<br><strong>Aliases</strong>: <code>flip</code>, <code>coinflip</code></p>
+</dd>
+<dt><a href="#module_dice">dice</a> ⇒ <code>MessageEmbed</code></dt>
+<dd><p>Rolls some dice with some sides. Great for the DnD players!<br><strong>Aliases</strong>: <code>xdicey</code>, <code>roll</code>, <code>dicey</code>, <code>die</code></p>
+</dd>
+<dt><a href="#module_fight">fight</a> ⇒ <code>MessageEmbed</code></dt>
+<dd><p>Pit two things against each other in a fight to the death. Winner is determined with random.org randomization.<br><strong>Aliases</strong>: <code>combat</code></p>
+</dd>
+<dt><a href="#module_hug">hug</a> ⇒ <code>MessageEmbed</code></dt>
+<dd><p>Give someone a hug ❤!<br><strong>Aliases</strong>: <code>bearhug</code>, <code>embrace</code></p>
+</dd>
+<dt><a href="#module_kiss">kiss</a> ⇒ <code>MessageEmbed</code></dt>
+<dd><p>Give someone a kiss ❤!</p>
+</dd>
+<dt><a href="#module_rps">rps</a> ⇒ <code>MessageEmbed</code></dt>
+<dd><p>Play Rock Paper Scissors against random.org randomization<br><strong>Aliases</strong>: rockpaperscissors</p>
+</dd>
+<dt><a href="#module_slap">slap</a> ⇒ <code>MessageEmbed</code></dt>
+<dd><p>Slap a dumb person💢!<br><strong>Aliases</strong>: <code>bakaslap</code></p>
+</dd>
+<dt><a href="#module_strawpoll">strawpoll</a> ⇒ <code>MessageEmbed</code></dt>
+<dd><p>Create a strawpoll and find out what people really think (hopefully)<br><strong>Aliases</strong>: <code>straw</code>, <code>poll</code></p>
+</dd>
+<dt><a href="#module_Activity">Activity</a> ⇒ <code>MessageEmbed</code></dt>
+<dd><p>Gets the activity (presence) data from a member<br><strong>Aliases</strong>: <code>act</code>, <code>presence</code>, <code>richpresence</code></p>
+</dd>
+<dt><a href="#module_avatar">avatar</a> ⇒ <code>MessageEmbed</code></dt>
+<dd><p>Get the avatar from any member<br><strong>Aliases</strong>: <code>ava</code></p>
+</dd>
+<dt><a href="#module_discordbots">discordbots</a> ⇒ <code>MessageEmbed</code></dt>
+<dd><p>Gets the stats from a bot listed on DiscordBotList<br><strong>Aliases</strong>: <code>dbapi</code>, <code>db</code></p>
+</dd>
+<dt><a href="#module_invite">invite</a> ⇒ <code>MessageEmbed</code></dt>
+<dd><p>Gets the invite link for the bot<br><strong>Aliases</strong>: <code>inv</code>, <code>links</code>, <code>shill</code></p>
+</dd>
+<dt><a href="#module_server">server</a> ⇒ <code>MessageEmbed</code></dt>
+<dd><p>Gets information about the current server<br><strong>Aliases</strong>: <code>serverinfo</code>, <code>sinfo</code></p>
+</dd>
+<dt><a href="#module_stats">stats</a> ⇒ <code>MessageEmbed</code></dt>
+<dd><p>Statictics about Ribbon<br><strong>Aliases</strong>: <code>botinfo</code>, <code>info</code></p>
+</dd>
+<dt><a href="#module_userinfo">userinfo</a> ⇒ <code>MessageEmbed</code></dt>
+<dd><p>Get the info from a user<br><strong>Aliases</strong>: <code>user</code>, <code>uinfo</code></p>
+</dd>
+<dt><a href="#module_addrole">addrole</a> ⇒ <code>Message</code></dt>
+<dd><p>Add a role to member<br><strong>Aliases</strong>: <code>newrole</code>, <code>ar</code></p>
+</dd>
+<dt><a href="#module_announce">announce</a> ⇒ <code>Message</code></dt>
+<dd><p>Make an announcement to a channel named &quot;announcements&quot; or &quot;news&quot;<br><strong>Aliases</strong>: <code>news</code></p>
+</dd>
+<dt><a href="#module_ban">ban</a> ⇒ <code>MessageEmbed</code></dt>
+<dd><p>Ban a bad member<br><strong>Aliases</strong>: <code>b</code>, <code>banana</code></p>
+</dd>
+<dt><a href="#module_defaultrole">defaultrole</a> ⇒ <code>Message</code></dt>
+<dd><p>Sets a default role that should be assigned to all new joining members<br><strong>Aliases</strong>: <code>defrole</code></p>
+</dd>
+<dt><a href="#module_deletecommandmessages">deletecommandmessages</a> ⇒ <code>Message</code></dt>
+<dd><p>Configure whether the bot should delete command messages<br><strong>Aliases</strong>: <code>dcm</code></p>
+</dd>
+<dt><a href="#module_delrole">delrole</a> ⇒ <code>Message</code></dt>
+<dd><p>Delete the role of a member<br><strong>Aliases</strong>: <code>deleterole</code>, <code>dr</code>, <code>remrole</code>, <code>removerole</code></p>
+</dd>
+<dt><a href="#module_kick">kick</a> ⇒ <code>MessageEmbed</code></dt>
+<dd><p>Kicks a somewhat bad member<br><strong>Aliases</strong>: <code>k</code></p>
+</dd>
+<dt><a href="#module_listwarn">listwarn</a> ⇒ <code>MessageEmbed</code></dt>
+<dd><p>Show the amount of warning points a member has<br><strong>Aliases</strong>: <code>reqwarn</code>, <code>lw</code>, <code>rw</code></p>
+</dd>
+<dt><a href="#module_lockdown">lockdown</a> ⇒ <code>Message</code></dt>
+<dd><p>Lockdown a channel<br>NOTE: Once locked it will be locked to the <code>@everyone</code> role and depending on your permissions setup it may be that only people with the <code>administrator</code> role will have access to the channel.
+This may also mean that the bot won&#39;t have access if it doesn&#39;t have administrator role so you cannot use the <code>unlock</code> command until you give it that permission!<br><strong>Aliases</strong>: <code>lock</code>, <code>ld</code></p>
+</dd>
+<dt><a href="#module_memberlogs">memberlogs</a> ⇒ <code>Message</code></dt>
+<dd><p>Toggle member logs in the member-logs (or by you configured with setmemberlogs) channel<br><strong>Aliases</strong>: <code>tml</code>, <code>togglememberlogs</code></p>
+</dd>
+<dt><a href="#module_modlogs">modlogs</a> ⇒ <code>Message</code></dt>
+<dd><p>Toggle mod logs in the mod-logs (or by you configured with setmodlogs) channel<br><strong>Aliases</strong>: <code>togglemod</code></p>
+</dd>
+<dt><a href="#module_nickall">nickall</a> ⇒ <code>MessageEmbed</code></dt>
+<dd><p>Assign a nickname to every member on the server<br>Use <code>clear</code> to remove all nicknames<br>Use <code>prefix</code> to prefix all names with something<br>Use <code>append</code> to append all names with something<br>Note that if there are a lot of members on the server it will take a long time to nickname them all due to Discord limiting the amount of actions per minute<br><strong>Aliases</strong>: <code>na</code>, <code>massnick</code>, <code>nickmass</code>, <code>allnick</code></p>
+</dd>
+<dt><a href="#module_nickname">nickname</a> ⇒ <code>Message</code></dt>
+<dd><p>Nickname a single member<br><strong>Aliases</strong>: <code>nick</code></p>
+</dd>
+<dt><a href="#module_purge">purge</a> ⇒ <code>Message</code></dt>
+<dd><p>Quickly delete a certain amount of messages<br><strong>Aliases</strong>: <code>prune</code>, <code>delete</code></p>
+</dd>
+<dt><a href="#module_setmemberlogs">setmemberlogs</a> ⇒ <code>Message</code></dt>
+<dd><p>Sets the channel used for member logs<br><strong>Aliases</strong>: <code>setmember</code></p>
+</dd>
+<dt><a href="#module_setmodlogs">setmodlogs</a> ⇒ <code>Message</code></dt>
+<dd><p>Sets the channel used for mod logs<br><strong>Aliases</strong>: <code>setmod</code></p>
+</dd>
+<dt><a href="#module_softban">softban</a> ⇒ <code>MessageEmbed</code></dt>
+<dd><p>Bans a member deleting their messages and then unbans them allowing them to rejoin (no invite link is shared)<br>This is essentially a kick with the added effect of deleting all their past messages from the last 24 hours<br><strong>Aliases</strong>: <code>sb</code>, <code>sban</code></p>
+</dd>
+<dt><a href="#module_unlock">unlock</a> ⇒ <code>Message</code></dt>
+<dd><p>Unlock the channel<br>Only really useful if you previously locked the channel<br>Note that the bot does need to be able to be able to access this channel to unlock it (read permissions)<br><strong>Aliases</strong>: <code>delock</code>, <code>ul</code></p>
+</dd>
+<dt><a href="#module_warn">warn</a> ⇒ <code>MessageEmbed</code></dt>
+<dd><p>Gives a member warning points<br>Please note that the bot will not auto ban when the member has a certain amount of points!
+<strong>Aliases</strong>: <code>warning</code></p>
+</dd>
+<dt><a href="#module_defaultvolume">defaultvolume</a> ⇒ <code>Message</code></dt>
+<dd><p>Sets the server&#39;s default volume<br><strong>Aliases</strong>: <code>defvol</code></p>
+</dd>
+<dt><a href="#module_maxlength">maxlength</a> ⇒ <code>Message</code></dt>
+<dd><p>Set the maximum length (in minutes) of a video<br>Give no argument to show current amount of maximum songs<br>Use &quot;default&quot; as argument to set it back to the bot default<br><strong>Aliases</strong>: <code>max-duration</code>, <code>max-song-length</code>, <code>max-song-duration</code></p>
+</dd>
+<dt><a href="#module_maxsongs">maxsongs</a> ⇒ <code>Message</code></dt>
+<dd><p>The maximum amount of songs any member can queue<br>Give no argument to show current amount of maximum songs<br>Use &quot;default&quot; as argument to set it back to the bot default<br><strong>Aliases</strong>: <code>songcap</code>, <code>songmax</code>, <code>maxsong</code></p>
+</dd>
+<dt><a href="#module_pause">pause</a> ⇒ <code>Message</code></dt>
+<dd><p>Pauses the currently playing track<br>You need to be in a voice channel before you can use this command<br><strong>Aliases</strong>: <code>shh</code>, <code>shhh</code>, <code>shhhh</code>, <code>shhhhh</code>, <code>hush</code>, <code>halt</code></p>
+</dd>
+<dt><a href="#module_play">play</a> ⇒ <code>MessageEmbed</code></dt>
+<dd><p>Starts playing music<br>You need to be in a voice channel before you can use this command and Ribbon needs to be allowed to join that channel as well as speak in it<br>If music is already playing this will add to the queue or otherwise it will join your voice channel and start playing
+There are 3 ways to queue songs  </p>
+<ol>
+<li>Youtube Search Query  </li>
+<li>Youtube URL  </li>
+<li>Youtube video ID
+<strong>Aliases</strong>: <code>add</code>, <code>enqueue</code>, <code>start</code>, <code>join</code></li>
+</ol>
+</dd>
+<dt><a href="#module_queue">queue</a> ⇒ <code>MessageEmbed</code></dt>
+<dd><p>Shows the current queue of songs<br>Songs are paginated in sets of 5<br><strong>Aliases</strong>: <code>songs</code>, <code>song-list</code>, <code>list</code>, <code>listqueue</code></p>
+</dd>
+<dt><a href="#module_resume">resume</a> ⇒ <code>Message</code></dt>
+<dd><p>Resumes the song after pausing it<br>You need to be in a voice channel before you can use this command<br><strong>Aliases</strong>: <code>go</code>, <code>continue</code>, <code>ale</code>, <code>loss</code>, <code>res</code></p>
+</dd>
+<dt><a href="#module_save">save</a> ⇒ <code>MessageEmbed</code></dt>
+<dd><p>DMs the 10 upcoming songs from the queue to the user
+<strong>Aliases</strong>: <code>save-songs</code>, <code>save-song-list</code>, <code>ss</code>, <code>savequeue</code></p>
+</dd>
+<dt><a href="#module_skip">skip</a> ⇒ <code>Message</code></dt>
+<dd><p>Skips the currently playing song and jumps to the next in queue or stops if it is the last song of the queue<br>A vote to skip is started if there are 4 or more people in the voice channel with <code>(amount of members) / 3</code> as required amount of votes (bot doesn&#39;t count as a member)<br>Staff that can delete messages can force the skip by using <code>skip force</code><br>You need to be in a voice channel before you can use this command</p>
+</dd>
+<dt><a href="#module_status">status</a> ⇒ <code>MessageEmbed</code></dt>
+<dd><p>Gets status about the currently playing song<br><strong>Aliases</strong>: <code>song</code>, <code>playing</code>, <code>current-song</code>, <code>now-playing</code></p>
+</dd>
+<dt><a href="#module_stop">stop</a> ⇒ <code>Message</code></dt>
+<dd><p>Stops the current queue. Bot will automatically leave the channel after this command<br><strong>Aliases</strong>: <code>kill</code>, <code>stfu</code>, <code>quit</code>, <code>leave</code>, <code>disconnect</code></p>
+</dd>
+<dt><a href="#module_volume">volume</a> ⇒ <code>Message</code></dt>
+<dd><p>Changes the volume of the currently playing song<br>If you do not  give any parameter the bot will show the current volume<br>You need to be in a voice channel before you can use this command<br><strong>Aliases</strong>: <code>set-volume</code>, <code>set-vol</code>, <code>vol</code></p>
+</dd>
+<dt><a href="#module_e621">e621</a> ⇒ <code>MessageEmbed</code></dt>
+<dd><p>Gets a NSFW image from e621<br>Can only be used in NSFW marked channels!<br><strong>Aliases</strong>: <code>eee</code></p>
+</dd>
+<dt><a href="#module_gelbooru">gelbooru</a> ⇒ <code>MessageEmbed</code></dt>
+<dd><p>Gets a NSFW image from gelbooru<br>Can only be used in NSFW marked channels!<br><strong>Aliases</strong>: <code>gel</code>, <code>booru</code></p>
+</dd>
+<dt><a href="#module_paheal">paheal</a> ⇒ <code>MessageEmbed</code></dt>
+<dd><p>Gets a NSFW image from paheal<br>Can only be used in NSFW marked channels!<br><strong>Aliases</strong>: <code>pa</code>, <code>heal</code></p>
+</dd>
+<dt><a href="#module_porngifs">porngifs</a> ⇒ <code>MessageEmbed</code></dt>
+<dd><p>Gets a NSFW gif and webm from pornhub
+Can only be used in NSFW marked channels!<br><strong>Aliases</strong>: <code>nsfwgifs</code></p>
+</dd>
+<dt><a href="#module_pornvids">pornvids</a> ⇒ <code>MessageEmbed</code></dt>
+<dd><p>Gets a NSFW video from pornhub
+Can only be used in NSFW marked channels!<br><strong>Aliases</strong>: <code>porn</code>, <code>nsfwvids</code></p>
+</dd>
+<dt><a href="#module_rule34">rule34</a> ⇒ <code>MessageEmbed</code></dt>
+<dd><p>Gets a NSFW image from rule34<br>Can only be used in NSFW marked channels!<br><strong>Aliases</strong>: <code>r34</code></p>
+</dd>
+<dt><a href="#module_checkguilds">checkguilds</a> ⇒ <code>Message</code></dt>
+<dd><p>Owner Only - lists all guilds the bot is in</p>
+</dd>
+<dt><a href="#module_dbpost">dbpost</a> ⇒ <code>Message</code></dt>
+<dd><p>Owners only - posts current guild count to discordbotlist</p>
+</dd>
+<dt><a href="#module_eshopfetch">eshopfetch</a> ⇒ <code>Message</code></dt>
+<dd><p>Fetch the latest data for the eshop command</p>
+</dd>
+<dt><a href="#module_tagmember">tagmember</a> ⇒ <code>Message</code></dt>
+<dd><p>Tags a member by ID<br>Primarily meant for mobile and when members have annoying untaggable names</p>
+</dd>
+<dt><a href="#module_dex">dex</a> ⇒ <code>MessageEmbed</code></dt>
+<dd><p>Gets information about a Pokémon from Dexter<br>Note that different forms are supported. Generally you want to write it all as 1 word with the form appended. For example <code>necrozmaduskmane</code> or <code>metagrossmega</code><br><strong>Aliases</strong>: <code>pokedex</code>, <code>dexfind</code>, <code>df</code>, <code>rotom</code></p>
+</dd>
+<dt><a href="#module_flavor">flavor</a> ⇒ <code>MessageEmbed</code></dt>
+<dd><p>Gets flavor text from a Pokémon<br>Different forms are supported. Generally you want to write it all as 1 word with the form appended. For example <code>necrozmaduskmane</code> or <code>metagrossmega</code><br>Due to message limit size it fetches as many entries possible starting with generation 7 going downwards<br><strong>Aliases</strong>: <code>flavors</code>, <code>dexdata</code>, <code>dexentries</code>, <code>dextext</code>, <code>dextex</code>, <code>dexter</code></p>
+</dd>
+<dt><a href="#module_item">item</a> ⇒ <code>MessageEmbed</code></dt>
+<dd><p>Gets information about an item in Pokémon
+For item names existing of multiple words (for example <code>life orb</code>) you can either type it with or without the space<br><strong>Aliases</strong>: <code>it</code>, <code>bag</code></p>
+</dd>
+<dt><a href="#module_ability">ability</a> ⇒ <code>MessageEmbed</code></dt>
+<dd><p>Gets information on an ability in Pokémon<br><strong>Aliases</strong>: <code>abilities</code>, <code>abi</code></p>
+</dd>
+<dt><a href="#module_move">move</a> ⇒ <code>MessageEmbed</code></dt>
+<dd><p>Gets information about a move in Pokémon<br>For move names existing of multiple words (for example <code>dragon dance</code>) you can either type it with or without the space<br><strong>Aliases</strong>: <code>attack</code></p>
+</dd>
+<dt><a href="#module_type">type</a> ⇒ <code>MessageEmbed</code></dt>
+<dd><p>Gets the type matchup of any 1 or 2 types<br><strong>Aliases</strong>: <code>matchup</code>, <code>weakness</code>, <code>advantage</code></p>
+</dd>
+<dt><a href="#module_anime">anime</a> ⇒ <code>MessageEmbed</code></dt>
+<dd><p>Gets information about any anime from MyAnimeList<br><strong>Aliases</strong>: <code>ani</code>, <code>mal</code></p>
+</dd>
+<dt><a href="#module_cydia">cydia</a> ⇒ <code>MessageEmbed</code></dt>
+<dd><p>Gets info from a package on Cydia, only supports default repositories<br>Also listens to the pattern of <code>[[SomePackageName]]</code> as is custom on the /r/jailbreak subreddit and <a href="https://discord.gg/jb">its discord server</a><br><strong>Aliases</strong>: <code>cy</code></p>
+</dd>
+<dt><a href="#module_define">define</a> ⇒ <code>MessageEmbed</code></dt>
+<dd><p>Define a word using glosbe<br><strong>Aliases</strong>: <code>def</code>, <code>dict</code></p>
+</dd>
+<dt><a href="#module_docs">docs</a> ⇒ <code>MessageEmbed</code></dt>
+<dd><p>Get an entry from the Discord.JS documentation<br><strong>Aliases</strong>: <code>djsguide</code>, <code>guide</code>, <code>djs</code></p>
+</dd>
+<dt><a href="#module_eshop">eshop</a> ⇒ <code>MessageEmbed</code></dt>
+<dd><p>Gets information about a game in the Nintendo Switch eShop<br><strong>Aliases</strong>: <code>shop</code></p>
+</dd>
+<dt><a href="#module_games">games</a> ⇒ <code>MessageEmbed</code></dt>
+<dd><p>Gets information about a game using IndieGamesDoneBad (IGDB)<br><strong>Aliases</strong>: <code>game</code>, <code>moby</code>, <code>igdb</code></p>
+</dd>
+<dt><a href="#module_google">google</a> ⇒ <code>Message</code></dt>
+<dd><p>Gets information through google<br>Note: prioritizes Knowledge Graphs for better searching<br><strong>Aliases</strong>: <code>search</code>, <code>g</code></p>
+</dd>
+<dt><a href="#module_image">image</a> ⇒ <code>MessageEmbed</code></dt>
+<dd><p>Gets an image through Google Images<br><strong>Aliases</strong>: <code>img</code>, <code>i</code></p>
+</dd>
+<dt><a href="#module_lmgtfy">lmgtfy</a> ⇒ <code>Message</code></dt>
+<dd><p>Transform some query into a LMGTFY (Let Me Google That For You) url<br><strong>Aliases</strong>: <code>dumb</code></p>
+</dd>
+<dt><a href="#module_manga">manga</a> ⇒ <code>MessageEmbed</code></dt>
+<dd><p>Gets information about any manga from MyAnimeList<br><strong>Aliases</strong>: <code>cartoon</code>, <code>man</code></p>
+</dd>
+<dt><a href="#module_steam">steam</a> ⇒ <code>MessageEmbed</code></dt>
+<dd><p>Gets information about a game using Steam<br><strong>Aliases</strong>: <code>valve</code></p>
+</dd>
+<dt><a href="#module_tmdb">tmdb</a> ⇒ <code>MessageEmbed</code></dt>
+<dd><p>Find information about a movie using TheMovieDatabase<br><strong>Aliases</strong>: <code>movie</code></p>
+</dd>
+<dt><a href="#module_urban">urban</a> ⇒ <code>MessageEmbed</code></dt>
+<dd><p>Define a word using UrbanDictionary<br><strong>Aliases</strong>: <code>ub</code>, <code>ud</code></p>
+</dd>
+<dt><a href="#module_youtube">youtube</a> ⇒ <code>MessageEmbed</code></dt>
+<dd><p>Find a video on YouTube<br>By default returns MessageEmbed. use <code>yts</code> to return just the URL and have in-client playback<br><strong>Aliases</strong>: <code>yt</code>, <code>tube</code>, <code>yts</code></p>
+</dd>
+<dt><a href="#module_twitchmonitors">twitchmonitors</a> ⇒ <code>Message</code></dt>
+<dd><p>Configure which streamers to monitor<br><strong>Aliases</strong>: <code>monitors</code>, <code>monitor</code>, <code>twitchmonitor</code></p>
+</dd>
+<dt><a href="#module_twitchoutput">twitchoutput</a> ⇒ <code>Message</code></dt>
+<dd><p>Configures the channel in which twitch notifications are send<br><strong>Aliases</strong>: <code>output</code>, <code>twitchout</code>, <code>twitchchannel</code></p>
+</dd>
+<dt><a href="#module_twitchtoggle">twitchtoggle</a> ⇒ <code>Message</code></dt>
+<dd><p>Killswitch for Twitch notifications<br><strong>Aliases</strong>:</p>
+</dd>
+<dt><a href="#module_copypasta">copypasta</a> ⇒ <code>MessageEmbed</code></dt>
+<dd><p>Gets one of the server&#39;s stored copypastas<br>Note: It is possible to get copypastas with more than 2000 characters. Ask me to add it through my server!<br><strong>Aliases</strong>: <code>cp</code>, <code>pasta</code></p>
+</dd>
+<dt><a href="#module_copypastaadd">copypastaadd</a> ⇒ <code>Message</code></dt>
+<dd><p>Adds a new copypasta for your server<br><strong>Aliases</strong>: <code>cpadd</code>, <code>pastaadd</code></p>
+</dd>
+<dt><a href="#module_math">math</a> ⇒ <code>MessageEmbed</code></dt>
+<dd><p>Take the effort out of calculations and let the bot do it for you<br><strong>Aliases</strong>: <code>calc</code></p>
+</dd>
+<dt><a href="#module_oxr">oxr</a> ⇒ <code>MessageEmbed</code></dt>
+<dd><p>Convert one currency to another<br>Note: bitcoin is BTC, Ethereum is ETH, Litecoin is LTC<br>For a full list of supported currencies see <a href="https://docs.openexchangerates.org/docs/supported-currencies">this url</a><br><strong>Aliases</strong>: <code>money</code>, <code>rate</code>, <code>convert</code></p>
+</dd>
+<dt><a href="#module_qrgen">qrgen</a> ⇒ <code>MessageEmbed</code></dt>
+<dd><p>Generates a QR code from text (like a URL)<br><strong>Aliases</strong>: <code>qr</code></p>
+</dd>
+<dt><a href="#module_randomhex">randomhex</a> ⇒ <code>MessageEmbed</code></dt>
+<dd><p>Generates a random color<br><strong>Aliases</strong>: <code>randhex</code>, <code>rhex</code>, <code>randomcolor</code>, <code>randomcol</code></p>
+</dd>
+<dt><a href="#module_say">say</a> ⇒ <code>Message</code></dt>
+<dd><p>Repeats a message and deletes your message<br><strong>Aliases</strong>: <code>sayd</code>, <code>repeat</code></p>
+</dd>
+<dt><a href="#module_saywut">saywut</a> ⇒ <code>MessageEmbed</code></dt>
+<dd><p>Bust the last &quot;say&quot; user<br><strong>Aliases</strong>: <code>saywat</code>, <code>saywot</code></p>
+</dd>
+<dt><a href="#module_time">time</a> ⇒ <code>MessageEmbed</code></dt>
+<dd><p>Gets the current time in any place<br>Uses Google&#39;s geocoding to determine the correct location therefore supports any location indication, country, city or even as exact as a street.<br><strong>Aliases</strong>: <code>citytime</code></p>
+</dd>
+<dt><a href="#module_weather">weather</a> ⇒ <code>MessageEmbed</code></dt>
+<dd><p>Get the current weather forecast in any city<br>Potentially you&#39;ll have to specify city if the city is in multiple countries, i.e. <code>weather amsterdam</code> will not be the same as <code>weather amsterdam missouri</code><br><strong>Aliases</strong>: <code>temp</code>, <code>forecast</code>, <code>fc</code>, <code>wth</code></p>
+</dd>
+<dt><a href="#module_zalgo">zalgo</a> ⇒ <code>Message</code></dt>
+<dd><p>Create zalgo-fied text from your input</p>
+</dd>
+</dl>
+
+<a name="module_kai"></a>
+
+## kai ⇒ <code>MessageEmbed</code>
+Custom Command exclusive to ChaosGamez server  
+A joke command to spite Kai  
+**Aliases**: `.kai`
+
+**Returns**: <code>MessageEmbed</code> - A MessageEmbed with a spiteful image and a mention to kai. Also deletes the other kai spites 🤔  
+<a name="module_favna"></a>
+
+## favna ⇒ <code>MessageEmbed</code>
+Custom Command exclusive to ChaosGamez server  
+A joke command to praise Favna  
+**Aliases**: `.favna`
+
+**Returns**: <code>MessageEmbed</code> - A MessageEmbed with the joke text  
+**Category**: custom  
+<a name="module_8ball"></a>
+
+## 8ball ⇒ <code>MessageEmbed</code>
+Rolls a magic 8 ball using your input  
+**Aliases**: `eightball`
+
+**Returns**: <code>MessageEmbed</code> - Your question and its answer  
+**Category**: games  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| question | <code>string</code> | Question you want the 8 ball to answer |
+
+**Example**  
+```js
+8ball is Favna a genius coder?
+```
+<a name="module_coin"></a>
+
+## coin ⇒ <code>MessageEmbed</code>
+Filps a coinm call heads or tails!  
+**Aliases**: `flip`, `coinflip`
+
+**Returns**: <code>MessageEmbed</code> - The side the coin landed on  
+**Category**: games  
+<a name="module_dice"></a>
+
+## dice ⇒ <code>MessageEmbed</code>
+Rolls some dice with some sides. Great for the DnD players!  
+**Aliases**: `xdicey`, `roll`, `dicey`, `die`
+
+**Returns**: <code>MessageEmbed</code> - The eyes rolled for each dice as well as the total of all rolls  
+**Category**: games  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| DiceSides | <code>string</code> | The amount of sides the dice should have |
+| AmountOfRolls | <code>string</code> | The amount of dice to roll |
+
+**Example**  
+```js
+dice 5 6
+```
+<a name="module_fight"></a>
+
+## fight ⇒ <code>MessageEmbed</code>
+Pit two things against each other in a fight to the death. Winner is determined with random.org randomization.  
+**Aliases**: `combat`
+
+**Returns**: <code>MessageEmbed</code> - Result of the combat  
+**Category**: games  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| FighterOne | <code>string</code> | The first combatant |
+| FighterTwo | <code>string</code> | The second combatant |
+
+**Example**  
+```js
+fight Pyrrha Ruby
+```
+<a name="module_hug"></a>
+
+## hug ⇒ <code>MessageEmbed</code>
+Give someone a hug ❤!  
+**Aliases**: `bearhug`, `embrace`
+
+**Returns**: <code>MessageEmbed</code> - The hug and a cute image ❤  
+**Category**: games  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| [MemberToHug] | <code>member</code> | Name of the member you want to give a hug |
+
+**Example**  
+```js
+hug Pyrrha
+```
+<a name="module_kiss"></a>
+
+## kiss ⇒ <code>MessageEmbed</code>
+Give someone a kiss ❤!
+
+**Returns**: <code>MessageEmbed</code> - The kiss and a cute image ❤  
+**Category**: games  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| [MemberToKiss] | <code>member</code> | Name of the member you want to give a kiss |
+
+**Example**  
+```js
+kiss Pyrrha
+```
+<a name="module_rps"></a>
+
+## rps ⇒ <code>MessageEmbed</code>
+Play Rock Paper Scissors against random.org randomization  
+**Aliases**: rockpaperscissors
+
+**Returns**: <code>MessageEmbed</code> - Result of the conflict  
+**Category**: games  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| HandToPlay | <code>string</code> | The hand that you want to play |
+
+**Example**  
+```js
+rps Rock
+```
+<a name="module_slap"></a>
+
+## slap ⇒ <code>MessageEmbed</code>
+Slap a dumb person💢!  
+**Aliases**: `bakaslap`
+
+**Returns**: <code>MessageEmbed</code> - The slap and an image  
+**Category**: games  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| [MemberToSlap] | <code>member</code> | Name of the member you want to slap |
+
+**Example**  
+```js
+slap Cinder
+```
+<a name="module_strawpoll"></a>
+
+## strawpoll ⇒ <code>MessageEmbed</code>
+Create a strawpoll and find out what people really think (hopefully)  
+**Aliases**: `straw`, `poll`
+
+**Returns**: <code>MessageEmbed</code> - Poll url, title, options and preview image  
+**Category**: games  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| Question | <code>string</code> | The question that the strawpoll needs to answer. Recommended to wrap in `" "` (or `' '`) to allow spaces |
+| Options | <code>string</code> | The options the strawpoll should have. Recommended to wrap in `" "` (or `' '`) to allow spaces. Splits on every `|` |
+
+**Example**  
+```js
+strawpoll "Best Anime Waifu?" "Pyrrha Nikos|Ruby Rose"
+```
+<a name="module_Activity"></a>
+
+## Activity ⇒ <code>MessageEmbed</code>
+Gets the activity (presence) data from a member  
+**Aliases**: `act`, `presence`, `richpresence`
+
+**Returns**: <code>MessageEmbed</code> - Activity from that member  
+**Category**: info  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| member | <code>member</code> | Member to get the activity for |
+
+**Example**  
+```js
+activity Favna
+```
+<a name="module_avatar"></a>
+
+## avatar ⇒ <code>MessageEmbed</code>
+Get the avatar from any member  
+**Aliases**: `ava`
+
+**Returns**: <code>MessageEmbed</code> - The avatar image and a direct link to it  
+**Category**: info  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| MemberName | <code>member</code> | Member to get the avatar from |
+| [ImageSize] | <code>member</code> | Optional: Size of the avatar to get. Defaults to 1024 |
+
+**Example**  
+```js
+avatar Favna
+```
+<a name="module_discordbots"></a>
+
+## discordbots ⇒ <code>MessageEmbed</code>
+Gets the stats from a bot listed on DiscordBotList  
+**Aliases**: `dbapi`, `db`
+
+**Returns**: <code>MessageEmbed</code> - Info about a bot  
+**Category**: info  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| BotID | <code>string</code> | the user ID of the bot you want to get info about |
+
+**Example**  
+```js
+discordbots 376520643862331396
+```
+<a name="module_invite"></a>
+
+## invite ⇒ <code>MessageEmbed</code>
+Gets the invite link for the bot  
+**Aliases**: `inv`, `links`, `shill`
+
+**Returns**: <code>MessageEmbed</code> - Invite link along with other links  
+**Category**: info  
+<a name="module_server"></a>
+
+## server ⇒ <code>MessageEmbed</code>
+Gets information about the current server  
+**Aliases**: `serverinfo`, `sinfo`
+
+**Returns**: <code>MessageEmbed</code> - Info about the server  
+**Category**: info  
+<a name="module_stats"></a>
+
+## stats ⇒ <code>MessageEmbed</code>
+Statictics about Ribbon  
+**Aliases**: `botinfo`, `info`
+
+**Returns**: <code>MessageEmbed</code> - Ribbon's statistics  
+**Category**: info  
+<a name="module_userinfo"></a>
+
+## userinfo ⇒ <code>MessageEmbed</code>
+Get the info from a user  
+**Aliases**: `user`, `uinfo`
+
+**Returns**: <code>MessageEmbed</code> - Info about that member  
+**Category**: info  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| AnyMember | <code>member</code> | Member you want to get info about |
+
+**Example**  
+```js
+userinfo Favna
+```
+<a name="module_addrole"></a>
+
+## addrole ⇒ <code>Message</code>
+Add a role to member  
+**Aliases**: `newrole`, `ar`
+
+**Returns**: <code>Message</code> - Confirmation the role was added  
+**Category**: moderation  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| AnyMember | <code>member</code> | Member to give a role |
+| AnyRole | <code>role</code> | Role to give |
+
+**Example**  
+```js
+addrole Favna Member
+```
+<a name="module_announce"></a>
+
+## announce ⇒ <code>Message</code>
+Make an announcement to a channel named "announcements" or "news"  
+**Aliases**: `news`
+
+**Returns**: <code>Message</code> - Announcement you wrote in the announcement / news channel  
+**Category**: moderation  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| Announcement | <code>string</code> | The announcement you want to make |
+
+**Example**  
+```js
+announce Pokemon Switch has released!
+```
+<a name="module_ban"></a>
+
+## ban ⇒ <code>MessageEmbed</code>
+Ban a bad member  
+**Aliases**: `b`, `banana`
+
+**Returns**: <code>MessageEmbed</code> - Log of the ban  
+**Category**: moderation  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| AnyMember | <code>member</code> | The member to ban from the server |
+| TheReason | <code>string</code> | Reason for this banishment. Include `--no-delete` anywhere in the reason to prevent the bot from deleting the banned member's messages |
+
+**Example**  
+```js
+ban MultiMegaMander
+```
+<a name="module_defaultrole"></a>
+
+## defaultrole ⇒ <code>Message</code>
+Sets a default role that should be assigned to all new joining members  
+**Aliases**: `defrole`
+
+**Returns**: <code>Message</code> - Confirmation the setting was stored  
+**Category**: moderation  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| AnyRole | <code>role</code> | Role to assign to all new joining members |
+
+**Example**  
+```js
+defaultrole Member
+```
+<a name="module_deletecommandmessages"></a>
+
+## deletecommandmessages ⇒ <code>Message</code>
+Configure whether the bot should delete command messages  
+**Aliases**: `dcm`
+
+**Returns**: <code>Message</code> - Confirmation the setting was stored  
+**Category**: moderation  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| Option | <code>boolean</code> | True or False |
+
+**Example**  
+```js
+deletecommandmessages enable
+```
+<a name="module_delrole"></a>
+
+## delrole ⇒ <code>Message</code>
+Delete the role of a member  
+**Aliases**: `deleterole`, `dr`, `remrole`, `removerole`
+
+**Returns**: <code>Message</code> - Confirmation the role was removed  
+**Category**: moderation  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| AnyMember | <code>member</code> | The member to remove a role from |
+| AnyRole | <code>role</code> | The role to remove |
+
+**Example**  
+```js
+delrole Favna Member
+```
+<a name="module_kick"></a>
+
+## kick ⇒ <code>MessageEmbed</code>
+Kicks a somewhat bad member  
+**Aliases**: `k`
+
+**Returns**: <code>MessageEmbed</code> - Log of the kick  
+**Category**: moderation  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| AnyMember | <code>member</code> | The member to kick from the server |
+| TheReason | <code>string</code> | Reason for this kick. |
+
+**Example**  
+```js
+kick ThunderKai
+```
+<a name="module_listwarn"></a>
+
+## listwarn ⇒ <code>MessageEmbed</code>
+Show the amount of warning points a member has  
+**Aliases**: `reqwarn`, `lw`, `rw`
+
+**Returns**: <code>MessageEmbed</code> - The warnings that member has  
+**Category**: moderation  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| AnyMember | <code>member</code> | The member of whom to list the warning points |
+
+**Example**  
+```js
+listwarn Biscuit
+```
+<a name="module_lockdown"></a>
+
+## lockdown ⇒ <code>Message</code>
+Lockdown a channel  
+NOTE: Once locked it will be locked to the `@everyone` role and depending on your permissions setup it may be that only people with the `administrator` role will have access to the channel.
+This may also mean that the bot won't have access if it doesn't have administrator role so you cannot use the `unlock` command until you give it that permission!  
+**Aliases**: `lock`, `ld`
+
+**Returns**: <code>Message</code> - Confirmation the channel was locked  
+**Category**: moderation  
+<a name="module_memberlogs"></a>
+
+## memberlogs ⇒ <code>Message</code>
+Toggle member logs in the member-logs (or by you configured with setmemberlogs) channel  
+**Aliases**: `tml`, `togglememberlogs`
+
+**Returns**: <code>Message</code> - Confirmation the setting was stored  
+**Category**: moderation  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| Option | <code>boolean</code> | True or False |
+
+**Example**  
+```js
+memberlogs enable
+```
+<a name="module_modlogs"></a>
+
+## modlogs ⇒ <code>Message</code>
+Toggle mod logs in the mod-logs (or by you configured with setmodlogs) channel  
+**Aliases**: `togglemod`
+
+**Returns**: <code>Message</code> - Confirmation the setting was stored  
+**Category**: moderation  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| Option | <code>boolean</code> | True or False |
+
+**Example**  
+```js
+modlogs enable
+```
+<a name="module_nickall"></a>
+
+## nickall ⇒ <code>MessageEmbed</code>
+Assign a nickname to every member on the server  
+Use `clear` to remove all nicknames  
+Use `prefix` to prefix all names with something  
+Use `append` to append all names with something  
+Note that if there are a lot of members on the server it will take a long time to nickname them all due to Discord limiting the amount of actions per minute  
+**Aliases**: `na`, `massnick`, `nickmass`, `allnick`
+
+**Returns**: <code>MessageEmbed</code> - Log of the nicknaming  
+**Category**: moderation  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| Nickname | <code>string</code> | Nickname to assign |
+
+**Example**  
+```js
+nickall prefix ༼ つ ◕_◕ ༽つ  
+OR-  
+nickall append ( ͡° ͜ʖ ͡°)  
+-OR-  
+nickall clear  
+-OR-  
+nickall Ribbon
+```
+<a name="module_nickname"></a>
+
+## nickname ⇒ <code>Message</code>
+Nickname a single member  
+**Aliases**: `nick`
+
+**Returns**: <code>Message</code> - Confirmation the nickname was assigned  
+**Category**: moderation  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| AnyMember | <code>member</code> | Member to give a nickname |
+| NewNickname | <code>string</code> | Nickname to assign |
+
+**Example**  
+```js
+nick Muffin Cupcake
+```
+<a name="module_purge"></a>
+
+## purge ⇒ <code>Message</code>
+Quickly delete a certain amount of messages  
+**Aliases**: `prune`, `delete`
+
+**Returns**: <code>Message</code> - Confirmation of the amount of messages deleted - will self delete after 1 second.  
+**Category**: moderation  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| MessageAmount | <code>number</code> | The amount of messages to delete, between 1 and 99 |
+
+**Example**  
+```js
+purge 10
+```
+<a name="module_setmemberlogs"></a>
+
+## setmemberlogs ⇒ <code>Message</code>
+Sets the channel used for member logs  
+**Aliases**: `setmember`
+
+**Returns**: <code>Message</code> - Confirmation the setting was stored  
+**Category**: moderation  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| LogChannel | <code>channel</code> | The channel to use for member logs |
+
+**Example**  
+```js
+setmemberlogs logs
+```
+<a name="module_setmodlogs"></a>
+
+## setmodlogs ⇒ <code>Message</code>
+Sets the channel used for mod logs  
+**Aliases**: `setmod`
+
+**Returns**: <code>Message</code> - Confirmation the setting was stored  
+**Category**: moderation  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| LogChannel | <code>channel</code> | The channel to use for mod logs |
+
+**Example**  
+```js
+setmodlogs logs
+```
+<a name="module_softban"></a>
+
+## softban ⇒ <code>MessageEmbed</code>
+Bans a member deleting their messages and then unbans them allowing them to rejoin (no invite link is shared)  
+This is essentially a kick with the added effect of deleting all their past messages from the last 24 hours  
+**Aliases**: `sb`, `sban`
+
+**Returns**: <code>MessageEmbed</code> - A MessageEmbed with a log of the softban  
+**Category**: moderation  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| AnyMember | <code>member</code> | The member to softban from the server |
+| TheReason | <code>string</code> | Reason for this softban. |
+
+**Example**  
+```js
+softban ImmortalZypther
+```
+<a name="module_unlock"></a>
+
+## unlock ⇒ <code>Message</code>
+Unlock the channel  
+Only really useful if you previously locked the channel  
+Note that the bot does need to be able to be able to access this channel to unlock it (read permissions)  
+**Aliases**: `delock`, `ul`
+
+**Returns**: <code>Message</code> - Confirmation the channel is unlocked  
+**Category**: moderation  
+<a name="module_warn"></a>
+
+## warn ⇒ <code>MessageEmbed</code>
+Gives a member warning points  
+Please note that the bot will not auto ban when the member has a certain amount of points!
+**Aliases**: `warning`
+
+**Returns**: <code>MessageEmbed</code> - A MessageEmbed with a log of the warning  
+**Category**: moderation  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| AnyMember | <code>member</code> | The member to give warning points |
+| WarningPoints | <code>number</code> | The amount of warning points to give |
+| TheReason | <code>string</code> | Reason for warning |
+
+**Example**  
+```js
+warn Biscuit
+```
+<a name="module_defaultvolume"></a>
+
+## defaultvolume ⇒ <code>Message</code>
+Sets the server's default volume  
+**Aliases**: `defvol`
+
+**Returns**: <code>Message</code> - Confirmation the setting was stored  
+**Category**: music  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| VolumeToSet | <code>number/&quot;show&quot;</code> | The volume to set or use "show" to show current default volume |
+
+**Example**  
+```js
+defaultvolume 2
+```
+<a name="module_maxlength"></a>
+
+## maxlength ⇒ <code>Message</code>
+Set the maximum length (in minutes) of a video  
+Give no argument to show current amount of maximum songs  
+Use "default" as argument to set it back to the bot default  
+**Aliases**: `max-duration`, `max-song-length`, `max-song-duration`
+
+**Returns**: <code>Message</code> - Confirmation the setting was stored  
+**Category**: music  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| [MaxVideoLength] | <code>number/&quot;default&quot;</code> | New maximum length in minutes |
+
+**Example**  
+```js
+maxlength 10
+```
+<a name="module_maxsongs"></a>
+
+## maxsongs ⇒ <code>Message</code>
+The maximum amount of songs any member can queue  
+Give no argument to show current amount of maximum songs  
+Use "default" as argument to set it back to the bot default  
+**Aliases**: `songcap`, `songmax`, `maxsong`
+
+**Returns**: <code>Message</code> - Confirmation the setting was stored  
+**Category**: music  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| [NumberOfSongs] | <code>number/&quot;default&quot;</code> | New maximum number of songs |
+
+**Example**  
+```js
+maxsongs 2
+```
+<a name="module_pause"></a>
+
+## pause ⇒ <code>Message</code>
+Pauses the currently playing track  
+You need to be in a voice channel before you can use this command  
+**Aliases**: `shh`, `shhh`, `shhhh`, `shhhhh`, `hush`, `halt`
+
+**Returns**: <code>Message</code> - Confirmation the music was paused  
+**Category**: music  
+<a name="module_play"></a>
+
+## play ⇒ <code>MessageEmbed</code>
+Starts playing music  
+You need to be in a voice channel before you can use this command and Ribbon needs to be allowed to join that channel as well as speak in it  
+If music is already playing this will add to the queue or otherwise it will join your voice channel and start playing
+There are 3 ways to queue songs  
+1. Youtube Search Query  
+2. Youtube URL  
+3. Youtube video ID
+**Aliases**: `add`, `enqueue`, `start`, `join`
+
+**Returns**: <code>MessageEmbed</code> - Title, duration and thumbnail of the video  
+**Category**: music  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| Video | <code>string</code> | One of the options linking to a video to play |
+
+**Example**  
+```js
+play
+```
+<a name="module_queue"></a>
+
+## queue ⇒ <code>MessageEmbed</code>
+Shows the current queue of songs  
+Songs are paginated in sets of 5  
+**Aliases**: `songs`, `song-list`, `list`, `listqueue`
+
+**Returns**: <code>MessageEmbed</code> - List of queued songs with their duration and total duration of the queue  
+**Category**: music  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| [Page] | <code>string</code> | Page to show |
+
+**Example**  
+```js
+queue 2
+```
+<a name="module_resume"></a>
+
+## resume ⇒ <code>Message</code>
+Resumes the song after pausing it  
+You need to be in a voice channel before you can use this command  
+**Aliases**: `go`, `continue`, `ale`, `loss`, `res`
+
+**Returns**: <code>Message</code> - Confirmation the song is resumed  
+**Category**: music  
+<a name="module_save"></a>
+
+## save ⇒ <code>MessageEmbed</code>
+DMs the 10 upcoming songs from the queue to the user
+**Aliases**: `save-songs`, `save-song-list`, `ss`, `savequeue`
+
+**Returns**: <code>MessageEmbed</code> - Titles, durations and total queue duration sent in a DM  
+**Category**: music  
+<a name="module_skip"></a>
+
+## skip ⇒ <code>Message</code>
+Skips the currently playing song and jumps to the next in queue or stops if it is the last song of the queue  
+A vote to skip is started if there are 4 or more people in the voice channel with `(amount of members) / 3` as required amount of votes (bot doesn't count as a member)  
+Staff that can delete messages can force the skip by using `skip force`  
+You need to be in a voice channel before you can use this command
+
+**Returns**: <code>Message</code> - Confirmation the song was skipped  
+**Category**: music  
+**Example**  
+```js
+skip  
+-OR-
+skip force
+```
+<a name="module_status"></a>
+
+## status ⇒ <code>MessageEmbed</code>
+Gets status about the currently playing song  
+**Aliases**: `song`, `playing`, `current-song`, `now-playing`
+
+**Returns**: <code>MessageEmbed</code> - Title, URL of and progress into the song  
+**Category**: music  
+<a name="module_stop"></a>
+
+## stop ⇒ <code>Message</code>
+Stops the current queue. Bot will automatically leave the channel after this command  
+**Aliases**: `kill`, `stfu`, `quit`, `leave`, `disconnect`
+
+**Returns**: <code>Message</code> - Sad face about stopping the music  
+**Category**: music  
+<a name="module_volume"></a>
+
+## volume ⇒ <code>Message</code>
+Changes the volume of the currently playing song  
+If you do not  give any parameter the bot will show the current volume  
+You need to be in a voice channel before you can use this command  
+**Aliases**: `set-volume`, `set-vol`, `vol`
+
+**Returns**: <code>Message</code> - Confirmation of the change of volume  
+**Category**: music  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| [Volume] | <code>number</code> | The new volume to set |
+
+**Example**  
+```js
+volume 2
+```
+<a name="module_e621"></a>
+
+## e621 ⇒ <code>MessageEmbed</code>
+Gets a NSFW image from e621  
+Can only be used in NSFW marked channels!  
+**Aliases**: `eee`
+
+**Returns**: <code>MessageEmbed</code> - Score, Link and preview of the image  
+**Category**: nsfw  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| Query | <code>string</code> | Something you want to find |
+
+**Example**  
+```js
+e621 pyrrha_nikos
+```
+<a name="module_gelbooru"></a>
+
+## gelbooru ⇒ <code>MessageEmbed</code>
+Gets a NSFW image from gelbooru  
+Can only be used in NSFW marked channels!  
+**Aliases**: `gel`, `booru`
+
+**Returns**: <code>MessageEmbed</code> - Score, Link and preview of the image  
+**Category**: nsfw  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| Query | <code>string</code> | Something you want to find |
+
+**Example**  
+```js
+gelbooru pyrrha_nikos
+```
+<a name="module_paheal"></a>
+
+## paheal ⇒ <code>MessageEmbed</code>
+Gets a NSFW image from paheal  
+Can only be used in NSFW marked channels!  
+**Aliases**: `pa`, `heal`
+
+**Returns**: <code>MessageEmbed</code> - Score, Link and preview of the image  
+**Category**: nsfw  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| Query | <code>string</code> | Something you want to find |
+
+**Example**  
+```js
+paheal pyrrha_nikos
+```
+<a name="module_porngifs"></a>
+
+## porngifs ⇒ <code>MessageEmbed</code>
+Gets a NSFW gif and webm from pornhub
+Can only be used in NSFW marked channels!  
+**Aliases**: `nsfwgifs`
+
+**Returns**: <code>MessageEmbed</code> - Webm link and embeds gif  
+**Category**: nsfw  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| Query | <code>string</code> | Something you want to find |
+
+**Example**  
+```js
+porngifs babe
+```
+<a name="module_pornvids"></a>
+
+## pornvids ⇒ <code>MessageEmbed</code>
+Gets a NSFW video from pornhub
+Can only be used in NSFW marked channels!  
+**Aliases**: `porn`, `nsfwvids`
+
+**Returns**: <code>MessageEmbed</code> - URL, duration and embedded thumbnail  
+**Category**: nsfw  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| Query | <code>string</code> | Something you want to find |
+
+**Example**  
+```js
+pornvids babe
+```
+<a name="module_rule34"></a>
+
+## rule34 ⇒ <code>MessageEmbed</code>
+Gets a NSFW image from rule34  
+Can only be used in NSFW marked channels!  
+**Aliases**: `r34`
+
+**Returns**: <code>MessageEmbed</code> - Score, Link and preview of the image  
+**Category**: nsfw  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| Query | <code>string</code> | Something you want to find |
+
+**Example**  
+```js
+rule34 pyrrha_nikos
+```
+<a name="module_checkguilds"></a>
+
+## checkguilds ⇒ <code>Message</code>
+Owner Only - lists all guilds the bot is in
+
+**Returns**: <code>Message</code> - Amount and list of guilds in code blocks  
+**Category**: owner  
+<a name="module_dbpost"></a>
+
+## dbpost ⇒ <code>Message</code>
+Owners only - posts current guild count to discordbotlist
+
+**Returns**: <code>Message</code> - Confirmation the update was made  
+**Category**: owner  
+<a name="module_eshopfetch"></a>
+
+## eshopfetch ⇒ <code>Message</code>
+Fetch the latest data for the eshop command
+
+**Returns**: <code>Message</code> - Confirmation the data was fetched  
+**Category**: owner  
+<a name="module_tagmember"></a>
+
+## tagmember ⇒ <code>Message</code>
+Tags a member by ID  
+Primarily meant for mobile and when members have annoying untaggable names
+
+**Returns**: <code>Message</code> - Mention of the member wrapped between carets  
+**Category**: owner  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| AnyMember | <code>member</code> | Member to make a mention to |
+
+**Example**  
+```js
+tagmember ☜(⌒▽⌒)☞guy
+```
+<a name="module_dex"></a>
+
+## dex ⇒ <code>MessageEmbed</code>
+Gets information about a Pokémon from Dexter  
+Note that different forms are supported. Generally you want to write it all as 1 word with the form appended. For example `necrozmaduskmane` or `metagrossmega`  
+**Aliases**: `pokedex`, `dexfind`, `df`, `rotom`
+
+**Returns**: <code>MessageEmbed</code> - Lots of information about the pokemon  
+**Category**: pokemon  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| PokemonName | <code>string</code> | The name of the pokemon you want to find |
+
+**Example**  
+```js
+dex dragonite
+```
+<a name="module_flavor"></a>
+
+## flavor ⇒ <code>MessageEmbed</code>
+Gets flavor text from a Pokémon  
+Different forms are supported. Generally you want to write it all as 1 word with the form appended. For example `necrozmaduskmane` or `metagrossmega`  
+Due to message limit size it fetches as many entries possible starting with generation 7 going downwards  
+**Aliases**: `flavors`, `dexdata`, `dexentries`, `dextext`, `dextex`, `dexter`
+
+**Returns**: <code>MessageEmbed</code> - Flavor texts for the pokemon  
+**Category**: pokemon  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| PokemonName | <code>string</code> | The name of the pokemon you want to get flavor text for |
+
+**Example**  
+```js
+flavor dragonite
+```
+<a name="module_item"></a>
+
+## item ⇒ <code>MessageEmbed</code>
+Gets information about an item in Pokémon
+For item names existing of multiple words (for example `life orb`) you can either type it with or without the space  
+**Aliases**: `it`, `bag`
+
+**Returns**: <code>MessageEmbed</code> - Description and external links for the item  
+**Category**: pokemon  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| ItemName | <code>string</code> | Name of the item to find |
+
+**Example**  
+```js
+item assault vest
+```
+<a name="module_ability"></a>
+
+## ability ⇒ <code>MessageEmbed</code>
+Gets information on an ability in Pokémon  
+**Aliases**: `abilities`, `abi`
+
+**Returns**: <code>MessageEmbed</code> - Description and external links for the ability  
+**Category**: pokémon  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| AbilityName | <code>string</code> | The name of the ability you want to find |
+
+**Example**  
+```js
+ability multiscale
+```
+<a name="module_move"></a>
+
+## move ⇒ <code>MessageEmbed</code>
+Gets information about a move in Pokémon  
+For move names existing of multiple words (for example `dragon dance`) you can either type it with or without the space  
+**Aliases**: `attack`
+
+**Returns**: <code>MessageEmbed</code> - Details about the move  
+**Category**: pokémon  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| MoveName | <code>string</code> | The move you want to find |
+
+**Example**  
+```js
+move dragon dance
+```
+<a name="module_type"></a>
+
+## type ⇒ <code>MessageEmbed</code>
+Gets the type matchup of any 1 or 2 types  
+**Aliases**: `matchup`, `weakness`, `advantage`
+
+**Returns**: <code>MessageEmbed</code> - All weaknesses, advantages  
+**Category**: pokémon  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| Types | <code>string</code> | One or two types to find the matchup for |
+
+**Example**  
+```js
+type dragon flying
+```
+<a name="module_anime"></a>
+
+## anime ⇒ <code>MessageEmbed</code>
+Gets information about any anime from MyAnimeList  
+**Aliases**: `ani`, `mal`
+
+**Returns**: <code>MessageEmbed</code> - Information about the requested anime  
+**Category**: searches  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| AnyAnime | <code>string</code> | anime to look up |
+
+**Example**  
+```js
+anime Yu-Gi-Oh Dual Monsters
+```
+<a name="module_cydia"></a>
+
+## cydia ⇒ <code>MessageEmbed</code>
+Gets info from a package on Cydia, only supports default repositories  
+Also listens to the pattern of `[[SomePackageName]]` as is custom on the /r/jailbreak subreddit and [its discord server](https://discord.gg/jb)  
+**Aliases**: `cy`
+
+**Returns**: <code>MessageEmbed</code> - Information about the tweak  
+**Category**: searches  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| TweakName | <code>string</code> | Name of the tweak to find |
+
+**Example**  
+```js
+cydia Anemone
+```
+<a name="module_define"></a>
+
+## define ⇒ <code>MessageEmbed</code>
+Define a word using glosbe  
+**Aliases**: `def`, `dict`
+
+**Returns**: <code>MessageEmbed</code> - Possible definitions for that word  
+**Category**: searches  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| Word | <code>string</code> | the word you want to define |
+
+**Example**  
+```js
+define Google
+```
+<a name="module_docs"></a>
+
+## docs ⇒ <code>MessageEmbed</code>
+Get an entry from the Discord.JS documentation  
+**Aliases**: `djsguide`, `guide`, `djs`
+
+**Returns**: <code>MessageEmbed</code> - Info about the entry from the library  
+**Category**: searches  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| DocEntry | <code>string</code> | The entry from the docs you want to get info about |
+
+**Example**  
+```js
+docs ClientUser
+```
+<a name="module_eshop"></a>
+
+## eshop ⇒ <code>MessageEmbed</code>
+Gets information about a game in the Nintendo Switch eShop  
+**Aliases**: `shop`
+
+**Returns**: <code>MessageEmbed</code> - Information about the requested game  
+**Category**: searches  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| GameName | <code>string</code> | Game that you want to find in the eShop |
+
+**Example**  
+```js
+eshop Breath of The Wild
+```
+<a name="module_games"></a>
+
+## games ⇒ <code>MessageEmbed</code>
+Gets information about a game using IndieGamesDoneBad (IGDB)  
+**Aliases**: `game`, `moby`, `igdb`
+
+**Returns**: <code>MessageEmbed</code> - Information about the requested game  
+**Category**: searches  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| GameName | <code>string</code> | The name of any game that you want to find |
+
+**Example**  
+```js
+games Tales of Berseria
+```
+<a name="module_google"></a>
+
+## google ⇒ <code>Message</code>
+Gets information through google  
+Note: prioritizes Knowledge Graphs for better searching  
+**Aliases**: `search`, `g`
+
+**Returns**: <code>Message</code> - Result of your search  
+**Category**: searches  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| SearchQuery | <code>string</code> | Thing to find on google |
+
+**Example**  
+```js
+google Pyrrha Nikos
+```
+<a name="module_image"></a>
+
+## image ⇒ <code>MessageEmbed</code>
+Gets an image through Google Images  
+**Aliases**: `img`, `i`
+
+**Returns**: <code>MessageEmbed</code> - Embedded image and search query  
+**Category**: searches  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| ImageQuery | <code>string</code> | Image to find on google images |
+
+**Example**  
+```js
+image Pyrrha Nikos
+```
+<a name="module_lmgtfy"></a>
+
+## lmgtfy ⇒ <code>Message</code>
+Transform some query into a LMGTFY (Let Me Google That For You) url  
+**Aliases**: `dumb`
+
+**Returns**: <code>Message</code> - lmgfty'ed url  
+**Category**: searches  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| SearchQuery | <code>string</code> | The dumb sh*t people need to use google for |
+
+**Example**  
+```js
+lmgtfy is it legal to kill an ant???
+```
+<a name="module_manga"></a>
+
+## manga ⇒ <code>MessageEmbed</code>
+Gets information about any manga from MyAnimeList  
+**Aliases**: `cartoon`, `man`
+
+**Returns**: <code>MessageEmbed</code> - Information about the requested manga  
+**Category**: searches  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| AnyManga | <code>string</code> | manga to look up |
+
+**Example**  
+```js
+manga Yu-Gi-Oh
+```
+<a name="module_steam"></a>
+
+## steam ⇒ <code>MessageEmbed</code>
+Gets information about a game using Steam  
+**Aliases**: `valve`
+
+**Returns**: <code>MessageEmbed</code> - Information about the requested game  
+**Category**: searches  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| GameName | <code>string</code> | The name of any game that you want to find |
+
+**Example**  
+```js
+steam Tales of Berseria
+```
+<a name="module_tmdb"></a>
+
+## tmdb ⇒ <code>MessageEmbed</code>
+Find information about a movie using TheMovieDatabase  
+**Aliases**: `movie`
+
+**Returns**: <code>MessageEmbed</code> - Information about the requested movie  
+**Category**: searches  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| MovieName | <code>string</code> | Name of the movie you want to find |
+
+**Example**  
+```js
+tmdb Pokemon 2000
+```
+<a name="module_urban"></a>
+
+## urban ⇒ <code>MessageEmbed</code>
+Define a word using UrbanDictionary  
+**Aliases**: `ub`, `ud`
+
+**Returns**: <code>MessageEmbed</code> - Top definition for the requested phrase  
+**Category**: searches  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| PhraseQuery | <code>string</code> | Phrase that you want to define |
+
+**Example**  
+```js
+urban Everclear
+```
+<a name="module_youtube"></a>
+
+## youtube ⇒ <code>MessageEmbed</code>
+Find a video on YouTube  
+By default returns MessageEmbed. use `yts` to return just the URL and have in-client playback  
+**Aliases**: `yt`, `tube`, `yts`
+
+**Returns**: <code>MessageEmbed</code> - Title, Channel, Publication Date and Description of the video  
+**Category**: searches  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| VideoQuery | <code>string</code> | Video to find on YouTube |
+
+**Example**  
+```js
+youtube Voldemort Origins of the heir
+```
+<a name="module_twitchmonitors"></a>
+
+## twitchmonitors ⇒ <code>Message</code>
+Configure which streamers to monitor  
+**Aliases**: `monitors`, `monitor`, `twitchmonitor`
+
+**Returns**: <code>Message</code> - Confirmation the setting was stored  
+**Category**: streamwatch  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| AnyMembers | <code>string</code> | List of members to monitor space delimited |
+
+**Example**  
+```js
+twitchmonitors techagent favna
+```
+<a name="module_twitchoutput"></a>
+
+## twitchoutput ⇒ <code>Message</code>
+Configures the channel in which twitch notifications are send  
+**Aliases**: `output`, `twitchout`, `twitchchannel`
+
+**Returns**: <code>Message</code> - Confirmation the setting was stored  
+**Category**: streamwatch  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| AnyChannel | <code>channel</code> | Channel to output notifs to |
+
+**Example**  
+```js
+twitchoutput #twitch-notifications
+```
+<a name="module_twitchtoggle"></a>
+
+## twitchtoggle ⇒ <code>Message</code>
+Killswitch for Twitch notifications  
+**Aliases**:
+
+**Returns**: <code>Message</code> - Confirmation the setting was stored  
+**Category**: streamwatch  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| Option | <code>boolean</code> | True or False |
+
+**Example**  
+```js
+twitchtoggle enable
+```
+<a name="module_copypasta"></a>
+
+## copypasta ⇒ <code>MessageEmbed</code>
+Gets one of the server's stored copypastas  
+Note: It is possible to get copypastas with more than 2000 characters. Ask me to add it through my server!  
+**Aliases**: `cp`, `pasta`
+
+**Returns**: <code>MessageEmbed</code> - Copypasta content. In a normal message if more than 1024 characters  
+**Category**: utility  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| PastaName | <code>string</code> | Name of the copypasta to send |
+
+**Example**  
+```js
+copypasta navy
+```
+<a name="module_copypastaadd"></a>
+
+## copypastaadd ⇒ <code>Message</code>
+Adds a new copypasta for your server  
+**Aliases**: `cpadd`, `pastaadd`
+
+**Returns**: <code>Message</code> - Confirmation the copypasta was added  
+**Category**: utility  
+
+| Param | Type |
+| --- | --- |
+| PasteName | <code>string</code> | 
+| PastaContent | <code>string</code> | 
+
+**Example**  
+```js
+copypastaadd lipsum Lorem ipsum dolor sit amet. 
+```
+<a name="module_math"></a>
+
+## math ⇒ <code>MessageEmbed</code>
+Take the effort out of calculations and let the bot do it for you  
+**Aliases**: `calc`
+
+**Returns**: <code>MessageEmbed</code> - Your equation and its answer  
+**Category**: utility  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| Equation | <code>string</code> | The equation to solve |
+
+**Example**  
+```js
+math (PI - 1) * 3
+```
+<a name="module_oxr"></a>
+
+## oxr ⇒ <code>MessageEmbed</code>
+Convert one currency to another  
+Note: bitcoin is BTC, Ethereum is ETH, Litecoin is LTC  
+For a full list of supported currencies see [this url](https://docs.openexchangerates.org/docs/supported-currencies)  
+**Aliases**: `money`, `rate`, `convert`
+
+**Returns**: <code>MessageEmbed</code> - Input and output currency's and the amount your input is worth in both  
+**Category**: utility  
+
+| Param | Type |
+| --- | --- |
+| MoneyAmount | <code>number</code> | 
+| OriginCurrency | <code>string</code> | 
+| TargetCurrency | <code>string</code> | 
+
+**Example**  
+```js
+ox 1 EUR USD
+```
+<a name="module_qrgen"></a>
+
+## qrgen ⇒ <code>MessageEmbed</code>
+Generates a QR code from text (like a URL)  
+**Aliases**: `qr`
+
+**Returns**: <code>MessageEmbed</code> - Embedded QR code and original image URL  
+**Category**: utility  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| URL | <code>string</code> | URL you want to encode into a QR image |
+
+**Example**  
+```js
+qrgen https://favna.xyz/ribbon
+```
+<a name="module_randomhex"></a>
+
+## randomhex ⇒ <code>MessageEmbed</code>
+Generates a random color  
+**Aliases**: `randhex`, `rhex`, `randomcolor`, `randomcol`
+
+**Returns**: <code>MessageEmbed</code> - Color of embed matches generated color  
+**Category**: utility  
+<a name="module_say"></a>
+
+## say ⇒ <code>Message</code>
+Repeats a message and deletes your message  
+**Aliases**: `sayd`, `repeat`
+
+**Returns**: <code>Message</code> - Your message said by the bot  
+**Category**: utility  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| Text | <code>string</code> | Message you want to have repeated |
+
+**Example**  
+```js
+say Favna is a great coder!
+```
+<a name="module_saywut"></a>
+
+## saywut ⇒ <code>MessageEmbed</code>
+Bust the last "say" user  
+**Aliases**: `saywat`, `saywot`
+
+**Returns**: <code>MessageEmbed</code> - Info on who used the "say" command last  
+**Category**: utility  
+<a name="module_time"></a>
+
+## time ⇒ <code>MessageEmbed</code>
+Gets the current time in any place  
+Uses Google's geocoding to determine the correct location therefore supports any location indication, country, city or even as exact as a street.  
+**Aliases**: `citytime`
+
+**Returns**: <code>MessageEmbed</code> - Current date, current time, country and DST offset  
+**Category**: utility  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| Location | <code>string</code> | Place where you want to get the current time for |
+
+**Example**  
+```js
+time Amsterdam
+```
+<a name="module_weather"></a>
+
+## weather ⇒ <code>MessageEmbed</code>
+Get the current weather forecast in any city  
+Potentially you'll have to specify city if the city is in multiple countries, i.e. `weather amsterdam` will not be the same as `weather amsterdam missouri`  
+**Aliases**: `temp`, `forecast`, `fc`, `wth`
+
+**Returns**: <code>MessageEmbed</code> - Various statistics about the current forecast  
+**Category**: utility  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| CityName | <code>string</code> | Name of the city to get the weather forecast for |
+
+**Example**  
+```js
+weather Amsterdam
+```
+<a name="module_zalgo"></a>
+
+## zalgo ⇒ <code>Message</code>
+Create zalgo-fied text from your input
+
+**Returns**: <code>Message</code> - Your text zalgo-fied  
+**Category**: utility  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| SomeText | <code>string</code> | Your input to transform with Zalgo |
+
+**Example**  
+```js
+zalgo HE COMES 
+```
+
+<a name="module_groups"></a>
+
+## groups ⇒ <code>Message</code>
+Shows all command groups
+
+**Returns**: <code>Message</code> - Reply message list of groups  
+**Category**: Command-Management
+
+<a name="module_enable"></a>
+
+## enable ⇒ <code>Message</code>
+Enables a command or command group  
+**Aliases**: `enable-command`, `cmd-on`, `command-on`, `enablecommand`, `cmdon`, `commandon`
+
+**Returns**: <code>Message</code>
+**Category**: Command-Management  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| Name/ID (partial or whole) of a command or command group | <code>string</code> | Command or Command Group to enable |
+
+**Example**  
+```js
+enable userinfo
+```
+
+<a name="module_disable"></a>
+
+## disable ⇒ <code>Message</code>
+Disables a command or command group  
+**Aliases**: `disable-command`, `cmd-off`, `command-off`, `disablecommand`, `cmdoff`, `commandoff`
+
+**Returns**: <code>Message</code>
+**Category**: Command-Management  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| Name/ID (partial or whole) of a command or command group | <code>string</code> | Command or Command Group to disable |
+
+**Example**  
+```js
+disable userinfo
+```
+
+<a name="module_reload"></a>
+
+## reload ⇒ <code>Message</code>
+Reloads a command or command group  
+**Aliases**: `reload-command`, `reloadcommand`
+
+**Returns**: <code>Message</code>
+**Category**: Command-Management  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| Name/ID (partial or whole) of a command or command group | <code>string</code> | Command or Command Group to reload |
+
+**Example**  
+```js
+reload userinfo
+```
+
+<a name="module_load"></a>
+
+## load ⇒ <code>Message</code>
+Loads a new command  
+**Aliases**: `load-command`, `loadcommand`
+
+**Returns**: <code>Message</code>
+**Category**: Command-Management  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| commandGroup:commandMemberName | <code>string</code> | Command to load |
+
+**Example**  
+```js
+load searches:github
+```
+
+<a name="module_unload"></a>
+
+## unload ⇒ <code>Message</code>
+Unloads a command  
+**Aliases**: `unload-command`, `unloadcommand`
+
+**Returns**: <code>Message</code>
+**Category**: Command-Management  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| Name/ID (partial or whole) of a command | <code>string</code> | Command to unload |
+
+**Example**  
+```js
+unload searches:google
+```
+
+* * *
+
+&copy; 2017-2018 Jeroen Claassens (Favna)
