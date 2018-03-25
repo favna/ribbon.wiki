@@ -29,6 +29,7 @@ Want to add Ribbon to your server? [Click Here](https://discord.now.sh/376520643
   "discordbotsAPIKey": "",
   "spotifyID": "",
   "spotifySecret": "",
-  "timezonedbkey": ""
+  "timezonedbkey": "",
+  "twitchclientid": ""
 }
 ```
