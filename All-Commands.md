@@ -113,6 +113,9 @@ Build-In PingCommand - Checks the bot's ping to the Discord server
 <dt><a href="#module_randomcol">randomcol</a> ⇒ <code>MessageEmbed</code></dt>
 <dd><p>Extra RandomCol - Generates a random color<br>Providing a color hex will display that color, providing none will generate a random one<br><strong>Aliases</strong>: <code>randhex</code>, <code>rhex</code>, <code>randomcolor</code>, <code>randcol</code>, <code>randomhex</code></p>
 </dd>
+<dt><a href="#module_remind">remind</a> ⇒ <code>Message</code></dt>
+<dd><p>Extra RemindCommand - Set a reminder and the bot will remind you<br>Works by reminding you after a given amount of minutes, hours or days in the format of <code>5m</code>, <code>2h</code> or <code>1d</code><br><strong>Aliases</strong>: <code>remindme</code>, <code>reminder</code></p>
+</dd>
 <dt><a href="#module_say">say</a> ⇒ <code>Message</code></dt>
 <dd><p>Extra Say - Repeats a message and deletes your message<br><strong>Aliases</strong>: <code>sayd</code>, <code>repeat</code></p>
 </dd>
@@ -664,6 +667,25 @@ randomcol
 randomcol #990000  
 -OR-  
 randomcol 36B56e
+```
+<a name="module_remind"></a>
+
+## remind ⇒ <code>Message</code>
+Extra RemindCommand - Set a reminder and the bot will remind you  
+Works by reminding you after a given amount of minutes, hours or days in the format of `5m`, `2h` or `1d`  
+**Aliases**: `remindme`, `reminder`
+
+**Returns**: <code>Message</code> - Confirmation the reminder was stored  
+**Category**: extra  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| Time | <code>string</code> | Amount of time you want to be reminded in |
+| Reminder | <code>string</code> | Thing you want the bot to remind you of |
+
+**Example**  
+```js
+remind 1h To continue developing Ribbon
 ```
 <a name="module_say"></a>
 
@@ -1775,6 +1797,11 @@ If you want to get the shiny sprite displayed add the `--shiny` at the end of th
 
 **Returns**: <code>MessageEmbed</code> - Lots of information about the pokemon  
 **Category**: pokemon  
+**Body**: FuseJS will take away the need to use matcher and allow for far more consistent results  
+**Todo**
+
+- [ ] Implement FuseJS in Pokedex
+
 
 | Param | Type | Description |
 | --- | --- | --- |
@@ -1795,6 +1822,11 @@ If you want to get the shiny sprite displayed add the `--shiny` at the end of th
 
 **Returns**: <code>MessageEmbed</code> - Flavor texts for the pokemon  
 **Category**: pokemon  
+**Body**: FuseJS will take away the need to use matcher and allow for far more consistent results  
+**Todo**
+
+- [ ] Implement FuseJS in Flavor
+
 
 | Param | Type | Description |
 | --- | --- | --- |
@@ -1813,6 +1845,11 @@ For item names existing of multiple words (for example `life orb`) you can eithe
 
 **Returns**: <code>MessageEmbed</code> - Description and external links for the item  
 **Category**: pokemon  
+**Body**: FuseJS will take away the need to use matcher and allow for far more consistent results  
+**Todo**
+
+- [ ] Implement FuseJS in Item
+
 
 | Param | Type | Description |
 | --- | --- | --- |
@@ -1830,6 +1867,11 @@ Pokémon AbilityCommand - Gets information on an ability in Pokémon
 
 **Returns**: <code>MessageEmbed</code> - Description and external links for the ability  
 **Category**: pokémon  
+**Body**: FuseJS will take away the need to use matcher and allow for far more consistent results  
+**Todo**
+
+- [ ] Implement FuseJS in Ability
+
 
 | Param | Type | Description |
 | --- | --- | --- |
@@ -1848,6 +1890,11 @@ For move names existing of multiple words (for example `dragon dance`) you can e
 
 **Returns**: <code>MessageEmbed</code> - Details about the move  
 **Category**: pokémon  
+**Body**: FuseJS will take away the need to use matcher and allow for far more consistent results  
+**Todo**
+
+- [ ] Implement FuseJS in Move
+
 
 | Param | Type | Description |
 | --- | --- | --- |
