@@ -141,7 +141,7 @@ Build-In PingCommand - Checks the bot's ping to the Discord server
 <dd><p>Games DiceCommand - Rolls some dice with some sides. Great for the DnD players!<br><strong>Aliases</strong>: <code>xdicey</code>, <code>roll</code>, <code>dicey</code>, <code>die</code></p>
 </dd>
 <dt><a href="#module_dndc">dndc</a> ⇒ <code>MessageEmbed</code></dt>
-<dd><p>Games DndCCommand - Flips a coin<br><strong>Aliases</strong>: <code>coinflip</code>, <code>dndc</code></p>
+<dd><p>Games DndCCommand - Flips a coin<br><strong>Aliases</strong>: <code>coinflip</code>, <code>dndc</code>, <code>dcoin</code></p>
 </dd>
 <dt><a href="#module_fight">fight</a> ⇒ <code>MessageEmbed</code></dt>
 <dd><p>Games FightCommand - Pit two things against each other in a fight to the death. Winner is determined with random.org randomization.<br><strong>Aliases</strong>: <code>combat</code></p>
@@ -192,7 +192,7 @@ Build-In PingCommand - Checks the bot's ping to the Discord server
 <dd><p>Leaderboards OverwatchCommand - Shows Player Stats for a given BattleNet BattleTag<br><strong>Aliases</strong>: <code>owstats</code></p>
 </dd>
 <dt><a href="#module_rocketleague">rocketleague</a> ⇒ <code>MessageEmbed</code></dt>
-<dd><p>Leaderboards RocketLeagueCommand - Shows Player Stats / Leaderboard from Rocket League<br><strong>Aliases</strong>: <code>rlstats</code>, <code>rocketstats</code></p>
+<dd><p>Leaderboards RocketLeagueCommand - Shows Rocket League Leaderboard<br><strong>Aliases</strong>: <code>rlstats</code>, <code>rocketstats</code></p>
 </dd>
 <dt><a href="#module_showdown">showdown</a> ⇒ <code>MessageEmbed</code></dt>
 <dd><p>Leaderboards ShowdownCommand - Show the top ranking players in your tier of choice<br><strong>Aliases</strong>: <code>showdownlb</code>, <code>pokelb</code></p>
@@ -295,13 +295,13 @@ There are 3 ways to queue songs  </p>
 <strong>Aliases</strong>: <code>save-songs</code>, <code>save-song-list</code>, <code>ss</code>, <code>savequeue</code></p>
 </dd>
 <dt><a href="#module_skip">skip</a> ⇒ <code>Message</code></dt>
-<dd><p>Music SkipSongCommand - Skips the currently playing song and jumps to the next in queue or stops if it is the last song of the queue<br>A vote to skip is started if there are 4 or more people in the voice channel with <code>(amount of members) / 3</code> as required amount of votes (bot doesn&#39;t count as a member)<br>Staff that can delete messages can force the skip by using <code>skip force</code><br>You need to be in a voice channel before you can use this command</p>
+<dd><p>Music SkipSongCommand - Skips the currently playing song and jumps to the next in queue or stops if it is the last song of the queue<br>A vote to skip is started if there are 4 or more people in the voice channel with <code>(amount of members) / 3</code> as required amount of votes (bot doesn&#39;t count as a member)<br>Staff that can delete messages can force the skip by using <code>skip force</code><br>You need to be in a voice channel before you can use this command<br><strong>Aliases</strong>: <code>next</code></p>
 </dd>
 <dt><a href="#module_status">status</a> ⇒ <code>MessageEmbed</code></dt>
 <dd><p>Music MusicStatusCommand - Gets status about the currently playing song<br><strong>Aliases</strong>: <code>song</code>, <code>playing</code>, <code>current-song</code>, <code>now-playing</code></p>
 </dd>
 <dt><a href="#module_stop">stop</a> ⇒ <code>Message</code></dt>
-<dd><p>Music StopMusicCommand - Stops the current queue. Bot will automatically leave the channel after this command<br><strong>Aliases</strong>: <code>kill</code>, <code>stfu</code>, <code>quit</code>, <code>leave</code>, <code>disconnect</code></p>
+<dd><p>Music StopMusicCommand - Stops the current queue. Bot will automatically leave the channel after this command<br>A vote to skip is started if there are 4 or more people in the voice channel with <code>(amount of members) / 3</code> as required amount of votes (bot doesn&#39;t count as a member)<br>Staff that can delete messages can force the skip by using <code>skip force</code><br>You need to be in a voice channel before you can use this command<br><strong>Aliases</strong>: <code>kill</code>, <code>stfu</code>, <code>quit</code>, <code>leave</code>, <code>disconnect</code></p>
 </dd>
 <dt><a href="#module_volume">volume</a> ⇒ <code>Message</code></dt>
 <dd><p>Music ChangeVolumeCommand - Changes the volume of the currently playing song<br>If you do not  give any parameter the bot will show the current volume<br>You need to be in a voice channel before you can use this command<br><strong>Aliases</strong>: <code>set-volume</code>, <code>set-vol</code>, <code>vol</code></p>
@@ -816,7 +816,7 @@ dice 5 6
 
 ## dndc ⇒ <code>MessageEmbed</code>
 Games DndCCommand - Flips a coin  
-**Aliases**: `coinflip`, `dndc`
+**Aliases**: `coinflip`, `dndc`, `dcoin`
 
 **Returns**: <code>MessageEmbed</code> - Side the coin landed on  
 **Category**: games  
@@ -1061,19 +1061,14 @@ overwatch Camoflouge#1267
 <a name="module_rocketleague"></a>
 
 ## rocketleague ⇒ <code>MessageEmbed</code>
-Leaderboards RocketLeagueCommand - Shows Player Stats / Leaderboard from Rocket League    
+Leaderboards RocketLeagueCommand - Shows Rocket League Leaderboard      
 **Aliases**: `rlstats`, `rocketstats`
 
-**Returns**: <code>MessageEmbed</code> - T.B.D. - Will be added later  
+**Returns**: <code>MessageEmbed</code> - Top 10 ranking players by their amount of wins  
 **Category**: leaderboards  
-
-| Param | Type | Description |
-| --- | --- | --- |
-| T.B.D. | <code>string</code> | Will be added later |
-
 **Example**  
 ```js
-T.B.D
+rocketleague
 ```
 <a name="module_showdown"></a>
 
@@ -1583,7 +1578,8 @@ Music SaveQueueCommand - DMs the 10 upcoming songs from the queue to the user
 Music SkipSongCommand - Skips the currently playing song and jumps to the next in queue or stops if it is the last song of the queue  
 A vote to skip is started if there are 4 or more people in the voice channel with `(amount of members) / 3` as required amount of votes (bot doesn't count as a member)  
 Staff that can delete messages can force the skip by using `skip force`  
-You need to be in a voice channel before you can use this command
+You need to be in a voice channel before you can use this command  
+**Aliases**: `next`
 
 **Returns**: <code>Message</code> - Confirmation the song was skipped  
 **Category**: music  
@@ -1610,6 +1606,9 @@ Music MusicStatusCommand - Gets status about the currently playing song
 
 ## stop ⇒ <code>Message</code>
 Music StopMusicCommand - Stops the current queue. Bot will automatically leave the channel after this command  
+A vote to skip is started if there are 4 or more people in the voice channel with `(amount of members) / 3` as required amount of votes (bot doesn't count as a member)  
+Staff that can delete messages can force the skip by using `skip force`  
+You need to be in a voice channel before you can use this command  
 **Aliases**: `kill`, `stfu`, `quit`, `leave`, `disconnect`
 
 **Returns**: <code>Message</code> - Sad face about stopping the music  
