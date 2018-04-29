@@ -20,7 +20,8 @@ If you want to host your own instance of Ribbon you will need to add a bunch of 
 
 ```bash
 export ribbontoken="" # Primary Bot Token
-export googleapikey="" # Duplicate of bot token
+export stripetoken="" # Duplicate of bot token
+export googleapikey="" # API Key for Google Cloud Platform
 export imagekey="" # Image Search Engine key
 export searchkey="" # Search Engine Key
 export oxrkey="" # OXR App ID
