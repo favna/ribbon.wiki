@@ -16,23 +16,23 @@ Want to add Ribbon to your server? [Click Here](https://discord.now.sh/376520643
 
 # Authentication Keys
 
-If you want to host your own instance of Ribbon you will need to add a bunch of keys to your environment variables. I will not aid you in how to add these as it varies per operating system. Google is your friend. These are the names of the keys to set
+If you want to host your own instance of Ribbon's code you will need to add a `.env` file in the `src` folder. This file is read by [dotenv](https://www.npmjs.com/package/dotenv) and the variables are then accessed through NodeJS's `process.env`. The list below will show the minimal structure of the file. Ideally only `ribbontoken` and `googleapikey` are absolutely required, but I would recommend duplicating your bot token into `stripetoken` as well for easier running of the bot.
 
-```bash
-export ribbontoken="" # Primary Bot Token
-export stripetoken="" # Duplicate of bot token
-export googleapikey="" # API Key for Google Cloud Platform
-export imagekey="" # Image Search Engine key
-export searchkey="" # Search Engine Key
-export oxrkey="" # OXR App ID
-export moviedbkey="" # TheMovieDB API Key
-export steamkey="" # Steam API Key
-export igdbkey="" # IGDB API Key
-export discordbotskey="" # Discordbots.org API Key
-export spotifyid="" # Spotify App ID
-export spotifysecret="" # Spotify App Secret
-export timezonedbkey="" # Timezonedb API Key
-export twitchclientid="" # Twitch Client ID
-export osukey="" # OSU API Key
-export rocketleaguekey="" # Rocketleaguestats API Key
+```coffee
+ribbontoken="Primary Bot Token" 
+stripetoken="Duplicate of above or development bot token" 
+googleapikey="API Key for Google Cloud Platform"
+imagekey="Image Search Engine key"
+searchkey="Search Engine Key"
+oxrkey="OXR App ID"
+moviedbkey="TheMovieDB API Key"
+steamkey="Steam API Key"
+igdbkey="IGDB API Key"
+discordbotskey="Discordbots.org API Key"
+spotifyid="Spotify App ID"
+spotifysecret="Spotify App Secret"
+timezonedbkey="Timezonedb API Key"
+twitchclientid="Twitch Client ID"
+osukey="OSU API Key"
+rocketleaguekey="Rocketleaguestats API Key"
 ```
