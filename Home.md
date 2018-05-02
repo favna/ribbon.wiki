@@ -20,7 +20,8 @@ If you want to host your own instance of Ribbon's code you will need to add a `.
 
 ```coffee
 ribbontoken="Primary Bot Token" 
-stripetoken="Duplicate of above or development bot token" 
+stripetoken="Duplicate of above or development bot token"
+ribbonlogchannel="ID of a channel the bot can log its errors to"
 googleapikey="API Key for Google Cloud Platform"
 imagekey="Image Search Engine key"
 searchkey="Search Engine Key"
@@ -35,4 +36,9 @@ timezonedbkey="Timezonedb API Key"
 twitchclientid="Twitch Client ID"
 osukey="OSU API Key"
 rocketleaguekey="Rocketleaguestats API Key"
+DEFAULT_VOLUME=1
+MAX_LENGTH=10
+MAX_SONGS=3
+PAGINATED_ITEMS=5
+PASSES=5
 ```
