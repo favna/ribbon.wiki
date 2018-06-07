@@ -144,6 +144,9 @@ Build-In PingCommand - Checks the bot's ping to the Discord server
 <dt><a href="#module_time">time</a> ⇒ <code>MessageEmbed</code></dt>
 <dd><p>Extra Time - Gets the current time in any place<br>Uses Google&#39;s Geocoding to determine the correct location therefore supports any location indication, country, city or even as exact as a street.<br><strong>Aliases</strong>: <code>citytime</code></p>
 </dd>
+<dt><a href="#module_translate">translate</a> ⇒ <code>MessageEmbed</code></dt>
+<dd><p>Extra TranslateCommand - Translate any word from any language to any other language<br>Language specifications can be either 1 or 2 letter ISO 639 or full names<br><strong>Aliases</strong>: <code>tr</code></p>
+</dd>
 <dt><a href="#module_weather">weather</a> ⇒ <code>MessageEmbed</code></dt>
 <dd><p>Extra Weather - Get the current weather forecast in any city<br>Potentially you&#39;ll have to specify city if the city is in multiple countries, i.e. <code>weather amsterdam</code> will not be the same as <code>weather amsterdam missouri</code><br><strong>Aliases</strong>: <code>temp</code>, <code>forecast</code>, <code>fc</code>, <code>wth</code></p>
 </dd>
@@ -187,7 +190,7 @@ Build-In PingCommand - Checks the bot's ping to the Discord server
 <dt><a href="#module_strawpoll">strawpoll</a> ⇒ <code>MessageEmbed</code></dt>
 <dd><p>Games StrawpollCommand - Create a strawpoll and find out what people really think (hopefully)<br>Has a very specific syntax! Be sure to adapt the example!<br><strong>Aliases</strong>: <code>straw</code>, <code>poll</code></p>
 </dd>
-<dt><a href="#module_Activity">Activity</a> ⇒ <code>MessageEmbed</code></dt>
+<dt><a href="#module_activity">activity</a> ⇒ <code>MessageEmbed</code></dt>
 <dd><p>Info ActivityCommand - Gets the activity (presence) data from a member<br><strong>Aliases</strong>: <code>act</code>, <code>presence</code>, <code>richpresence</code></p>
 </dd>
 <dt><a href="#module_avatar">avatar</a> ⇒ <code>MessageEmbed</code></dt>
@@ -299,7 +302,7 @@ Build-In PingCommand - Checks the bot's ping to the Discord server
 <dd><p>Moderation TimerListCommand - List all stored timed messages in the current guild<br><strong>Aliases</strong>: <code>tl</code>, <code>timelist</code></p>
 </dd>
 <dt><a href="#module_timerremove">timerremove</a> ⇒ <code>MessageEmbed</code></dt>
-<dd><p>Moderation TimerRemoveCommand - Remove a specified timed message<br><strong>Aliases</strong>: <code>tr</code>, <code>timeremove</code>, <code>timerdelete</code>, <code>timedelete</code></p>
+<dd><p>Moderation TimerRemoveCommand - Remove a specified timed message<br><strong>Aliases</strong>: <code>timeremove</code>, <code>timerdelete</code>, <code>timedelete</code></p>
 </dd>
 <dt><a href="#module_unknownmessages">unknownmessages</a> ⇒ <code>MessageEmbed</code></dt>
 <dd><p>Moderation UnknownMessagesCommand - Toggle Unknown Command messages on or off<br><strong>Aliases</strong>: <code>unknowns</code>, <code>unkmsg</code></p>
@@ -932,6 +935,26 @@ Uses Google's Geocoding to determine the correct location therefore supports any
 ```js
 time Amsterdam
 ```
+<a name="module_translate"></a>
+
+## translate ⇒ <code>MessageEmbed</code>
+Extra TranslateCommand - Translate any word from any language to any other language  
+Language specifications can be either 1 or 2 letter ISO 639 or full names  
+**Aliases**: `tr`
+
+**Returns**: <code>MessageEmbed</code> - The input and output of the translation  
+**Category**: extra  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| FromLanguage | <code>StringResolvable</code> | The language to translate from |
+| ToLanguage | <code>StringResolvable</code> | The language to translate to |
+| Text | <code>StringResolvable</code> | The word or text to translate |
+
+**Example**  
+```js
+translate en nl Hello World
+```
 <a name="module_weather"></a>
 
 ## weather ⇒ <code>MessageEmbed</code>
@@ -1151,9 +1174,9 @@ Has a very specific syntax! Be sure to adapt the example!
 ```js
 strawpoll "Best Anime Waifu?" "Pyrrha Nikos|Ruby Rose"
 ```
-<a name="module_Activity"></a>
+<a name="module_activity"></a>
 
-## Activity ⇒ <code>MessageEmbed</code>
+## activity ⇒ <code>MessageEmbed</code>
 Info ActivityCommand - Gets the activity (presence) data from a member  
 **Aliases**: `act`, `presence`, `richpresence`
 
@@ -1750,7 +1773,7 @@ Moderation TimerListCommand - List all stored timed messages in the current guil
 
 ## timerremove ⇒ <code>MessageEmbed</code>
 Moderation TimerRemoveCommand - Remove a specified timed message  
-**Aliases**: `tr`, `timeremove`, `timerdelete`, `timedelete`
+**Aliases**: `timeremove`, `timerdelete`, `timedelete`
 
 **Returns**: <code>MessageEmbed</code> - Confirmation the timed message was removed  
 **Category**: moderation  
