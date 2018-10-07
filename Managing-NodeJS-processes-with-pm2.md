@@ -29,7 +29,7 @@ Example of the processes being listed with the `pm2 list` command:
 2. type this command:
 
 ```
-yarn global add pm2@latest
+npm i -g pm2@latest
 ```
 Note: On linux and MacOS you may have to add `sudo`
 
@@ -69,7 +69,7 @@ Booting up with operating system is probably the most useful feature that PM2 ca
 
 ### Windows
 
-1. Install pm2-windows-service as npm package through the commands `yarn global add pm2-windows-service`
+1. Install pm2-windows-service as npm package through the commands `npm i -g pm2-windows-service`
 
 2. Installing and Uninstalling the service
 
