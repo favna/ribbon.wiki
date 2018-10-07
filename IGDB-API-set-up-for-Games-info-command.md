@@ -2,13 +2,13 @@
 
 # IGDB API key
 
-In order to use the `$games` command you will need an IGDB API key.
+In order to use the `games` command you will need an IGDB API key.
 
 Follow these steps to obtain this key:
 
 ## Preparing
 
-1. Open the `auth.json` file in the `src` folder of the bot's code in a text editor of choice (Recommended [VS Code](https://code.visualstudio.com/download) or [Notepad++](https://notepad-plus-plus.org/download/v7.5.1.html))
+1. Open the `.env` file in the `src` folder of the bot's code in a text editor of choice (Recommended [VS Code](https://code.visualstudio.com/download) or [Notepad++](https://notepad-plus-plus.org/download/v7.5.1.html))
 
 2. Open a webbrowser
 
@@ -36,6 +36,6 @@ Follow these steps to obtain this key:
 
 ![key](https://favna.s-ul.eu/W12Tb0Jk.png)
 
-10. Paste your API key at the `igdbAPIKey` in the `auth.json` file
+10. Paste your API key at the `igdbkey` in the `.env` file
 
 **After this the games command will work**
