@@ -40,6 +40,7 @@ kitsuid="AWQO5J657S"
 kitsukey="NzYxODA5NmY0ODRjYTRmMzQ2YjMzNzNmZmFhNjY5ZGRmYjZlMzViN2VkZDIzMGUwYjM5ZjQ5NjAwZGI4ZTc5MHJlc3RyaWN0SW5kaWNlcz1wcm9kdWN0aW9uX21lZGlhJmZpbHRlcnM9Tk9UK2FnZVJhdGluZyUzQVIxOA=="
 pubgkey="key for https://developer.playbattlegrounds.com/apps?locale=en"
 trnkey="key for https://overwatchtracker.com/"
+IGDB_API_KEY="IGDB API Key"
 DEFAULT_VOLUME=3
 MAX_LENGTH=10
 MAX_SONGS=3
