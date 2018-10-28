@@ -20,7 +20,7 @@ If you want to host your own instance of Ribbon's code you will need to add a `.
 
 ```coffee
 ribbontoken="Primary Bot Token" 
-stripetoken="Duplicate of above or development bot token"
+bowtoken="Duplicate of above or development bot token"
 ribbonlogchannel="ID of a channel the bot can log its errors to"
 googleapikey="API Key for Google Cloud Platform"
 imagekey="Image Search Engine key"
@@ -28,7 +28,6 @@ searchkey="Search Engine Key"
 oxrkey="OXR App ID"
 moviedbkey="TheMovieDB API Key"
 steamkey="Steam API Key"
-igdbkey="IGDB API Key"
 discordbotskey="Discordbots.org API Key"
 spotifyid="Spotify App ID"
 spotifysecret="Spotify App Secret"
