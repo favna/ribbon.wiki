@@ -1,5 +1,3 @@
-***Note: This page has been migrated here from it's counterpart at Discord-Self-Bot after its shutdown. It is not actively maintained as Ribbon is not tailored to be self-hosted. However for those who are interested in self-hosting Ribbon this page can get you started on this section.***
-
 # Process Manager 2 - Advanced, production process manager for Node.js
 
 [![PM2Logo](https://raw.githubusercontent.com/pm2-hive/pm2-hive.github.io/6aacedb6e023cc494c66864c9963c4446b58d64e/images/pm2-logo-update.png)](http://pm2.keymetrics.io/)
@@ -29,7 +27,7 @@ Example of the processes being listed with the `pm2 list` command:
 2. type this command:
 
 ```
-npm i -g pm2@latest
+yarn global add pm2
 ```
 Note: On linux and MacOS you may have to add `sudo`
 
@@ -44,23 +42,7 @@ Note: On linux and MacOS you may have to add `sudo`
 3. Start your process with the command `pm2 start <process_file>`. For example for the selfbot:
 
 ```
-pm2 start app.js
-```
-
-#### Additional notes
-
-`pm2 start` can take some optional arguments, but only 2 of them are really applicable in most cases. If you are interested in the full list of options you can [check out PM2's documentation here](http://pm2.keymetrics.io/docs/usage/)
-
-1. The `--name` argument: Using the `--name` string argument you can pass a specific name that you want your application to show up ass when listing it with `pm2 list` or `pm2 monit`. An example is:
-
-```
-pm2 start app.js --name selfbot
-```
-
-2. The `--watch` argument: Using hte `--watch` boolean argument you can tell pm2 to automatically restart the process if it detects a file being changed in the process folder. It is defaulted to `false`. An example is:
-
-```
-pm2 start app.js --name selfbot --watch
+pm2 start ecosystem.config.js
 ```
 
 ## Setting up booting with operating system
@@ -69,7 +51,7 @@ Booting up with operating system is probably the most useful feature that PM2 ca
 
 ### Windows
 
-1. Install pm2-windows-service as npm package through the commands `npm i -g pm2-windows-service`
+1. Install pm2-windows-service as npm package through the commands `yarn global add pm2-windows-service`
 
 2. Installing and Uninstalling the service
 

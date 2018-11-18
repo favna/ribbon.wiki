@@ -1,5 +1,3 @@
-***Note: This page has been migrated here from it's counterpart at Discord-Self-Bot after its shutdown. It is not actively maintained as Ribbon is not tailored to be self-hosted. However for those who are interested in self-hosting Ribbon this page can get you started on this section.***
-
 # Timezonedb API
 
 In order to use the `time` command you will need a TimezoneDB API key and a Google API key. This guide assumes that you have not created a Timezonedb account before, however it will not address Google API key as that can be found on its own page: [[Google API Setup]]
@@ -24,7 +22,7 @@ Follow these steps to obtain this key:
 
 6. Copy your API Key
 
-7. Paste this ID at `timezonedbkey` in the `.env` file
+7. Paste this ID at `TIMEZONE_DB_API_KEY` in the `.env` file
 
 8. If your bot is currently running then restart it
 

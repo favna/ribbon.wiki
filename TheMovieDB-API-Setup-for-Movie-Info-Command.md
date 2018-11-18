@@ -2,13 +2,13 @@
 
 # TheMovieDB API
 
-In order to use the $tmdb command you will need a MovieDatabase API key. This guide assumes that you have not created a TheMovieDatabase account before.
+In order to use the `tmdb` and `tvdb` commands you will need a MovieDatabase API key. This guide assumes that you have not created a TheMovieDatabase account before.
 
 Follow these steps to obtain this key:
 
 ## Preparing
 
-1. Open the `auth.json` file in the `src` folder of the bot's code in a text editor of choice (Recommended [VS Code](https://code.visualstudio.com/download) or [Notepad++](https://notepad-plus-plus.org/download/v7.5.1.html))
+1. Open the `.env` file in the `src` folder of the bot's code in a text editor of choice (Recommended [VS Code](https://code.visualstudio.com/download) or [Notepad++](https://notepad-plus-plus.org/download/v7.5.1.html))
 
 2. Open a webbrowser
 
@@ -36,7 +36,7 @@ Follow these steps to obtain this key:
 |--------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------|
 | Type of Use                                                              | Personal                                                                                                                                 |
 | Application Name                                                         | Discord Bot                                                                                                                              |
-| Application URL                                                          | https://www.github.com/Favna/discord-self-bot                                                                                            |
+| Application URL                                                          | https://www.github.com/Favna/ribbon                                                                                            |
 | Application Summary                                                      | This API key will be used for my bot on the Discord chatting application                                                                 |
 | First Name                                                               | Your first name                                                                                                                          |
 | Last Name                                                                | Your last name                                                                                                                           |
@@ -53,6 +53,6 @@ Follow these steps to obtain this key:
 
 11. Copy your API Key (v3 Auth)
 
-12. Paste this key at the `TheMovieDBV3ApiKey` in the `auth.json` file
+12. Paste this key at the `MOVIEDB_API_KEY` in the `.env` file
 
-**After this TheMovieDatabase look up command will work!**
+**After this TheMovieDatabase look up commands will work!**

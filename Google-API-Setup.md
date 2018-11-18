@@ -1,5 +1,3 @@
-***Note: This page has been migrated here from it's counterpart at Discord-Self-Bot after its shutdown. It is not actively maintained as Ribbon is not tailored to be self-hosted. However for those who are interested in self-hosting Ribbon this page can get you started on this section.***
-
 # Google API keys
 
 In order to use the `google`, `image`, `youtube`, `weather`, `time` and `translate` commands you will need a Google API key and, for the first two of those, also a Custom Search Engine ID. This guide assumes that you have not created a Google API account at all. 
@@ -26,7 +24,7 @@ Follow these steps to obtain these keys:
 3. Create a new project by clicking create
 4. Give your project a name, choose whether you want to receive email updates, agree with the google Terms of Service and click Create.
 5. Click Create Credentials and select API key
-6. Copy the API key. In `.env` paste behind `googleapikey:`
+6. Copy the API key. In `.env` paste behind `GOOGLE_API_KEY:`
 7. Do not restrict the key. It doesn't work well with Discord if you do.
 
 ## Ensuring the proper API's are enabled
@@ -67,6 +65,6 @@ API example when enabled:<br>
 
 
 8. Click Search Engine ID
-9. Copy the ID and paste it in either `imagekey` or `searchkey` depending on which you are setting up
+9. Copy the ID and paste it in either `IMAGE_KEY` or `SEARCH_KEY` depending on which you are setting up
 10. ***(Optional)*** If you are setting up your GCSE with which you want to be able to find images make sure you set `Image Search` to on. If you only intend to have 1 GCSE then this will always have to be toggled on.
 11. ***(Optional)*** For Image Engine GCSE you could click `Add` under `Sites to Search` and enter a url such as `www.imgur.com` or `www.deviantart.com`. This will prioritize such sites for the results. This is fully optional.

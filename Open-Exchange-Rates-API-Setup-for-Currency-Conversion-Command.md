@@ -1,5 +1,3 @@
-***Note: This page has been migrated here from it's counterpart at Discord-Self-Bot after its shutdown. It is not actively maintained as Ribbon is not tailored to be self-hosted. However for those who are interested in self-hosting Ribbon this page can get you started on this section.***
-
 # OpenExchangeRates API
 
 In order to use the $money command you will need a OpenExchangeRates API key. This guide assumes that you have not created an OXR account before.
@@ -24,6 +22,6 @@ Follow these steps to obtain this key:
 
 6. Copy your App ID by clicking the copy icon right of the box
 
-7. Paste this ID at `oxrkey` in the `.env` file
+7. Paste this ID at `OXR_API_KEY` in the `.env` file
 
 **After this Money conversion command will work!**

@@ -1,5 +1,3 @@
-***Note: This page has been migrated here from it's counterpart at Discord-Self-Bot after its shutdown. It is not actively maintained as Ribbon is not tailored to be self-hosted. However for those who are interested in self-hosting Ribbon this page can get you started on this section.***
-
 # Darksky API
 
 In order to use the `weather` command you will need a Darksky API key and a Google API key. This guide assumes that you have not created a Darksky account before, however it will not address Google API key as that can be found on its own page: [[Google API Setup]]
@@ -24,7 +22,7 @@ Follow these steps to obtain this key:
 
 6. Copy your "Secret Key"
 
-7. Paste this ID at `darkskykey` in the `.env` file
+7. Paste this ID at `DARK_SKY_API_KEY` in the `.env` file
 
 8. If your bot is currently running then restart it
 

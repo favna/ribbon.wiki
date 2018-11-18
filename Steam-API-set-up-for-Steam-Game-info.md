@@ -1,8 +1,6 @@
-***Note: This page has been migrated here from it's counterpart at Discord-Self-Bot after its shutdown. It is not actively maintained as Ribbon is not tailored to be self-hosted. However for those who are interested in self-hosting Ribbon this page can get you started on this section.***
-
 # Steam API key
 
-In order to use the `$steam` command you will need a Steam API key.
+In order to use the `steam` command you will need a Steam API key.
 
 Follow these steps to obtain this key:
 

@@ -2,14 +2,13 @@ _**PLEASE NOTE: I DO NOT RECOMMEND SELF HOSTING RIBBON AND IT IS LIKELY THAT THE
 
 _**SECOND NOTE: These instructions have been ported from my [Discord-Self-Bot project]() and aim to help users set up any dependencies for self hosting.**_
 
-
 # Instructions
 
 ## Required software to run this bot
 
 If you already have all of the software mentioned here you can skip this section!
 
-* [NodeJS version =>8.0 <=11.0](https://nodejs.org/en/download/)
+* [NodeJS version 8.X or higher](https://nodejs.org/en/download/)
 
   * When installing make sure `Add to PATH` is enabled
 
@@ -71,18 +70,11 @@ If you cannot get yarn installed through these means please refer to the yarn in
     ```sh
     npm i -g windows-build-tools node-gyp node-pre-gyp
     ```
-  - Download GTK through one of these URLs: [Win32](http://ftp.gnome.org/pub/GNOME/binaries/win32/gtk+/2.24/gtk+-bundle_2.24.10-20120208_win32.zip) or [Win64](http://ftp.gnome.org/pub/GNOME/binaries/win64/gtk+/2.22/gtk+-bundle_2.22.1-20101229_win64.zip), respectively whether you have a 32 or 64 bits NodeJS installation
-
-  - Unzip the GTK zip to `C:\GTK` (you'll have to create that folder). It is extremely important that it in exactly this folder!
-
-  - Download libjpeg-turbo, again choose the version that matches your NodeJS version: [Win32](https://sourceforge.net/projects/libjpeg-turbo/files/1.5.3/libjpeg-turbo-1.5.3-vc.exe/download) or [Win64](https://sourceforge.net/projects/libjpeg-turbo/files/1.5.3/libjpeg-turbo-1.5.3-vc64.exe/download)
-
-  - Install libjpeg-turbo to the default location (`C:\libjpeg-turbo` or `C:\libjpeg-turbo64`)
 
 * **Ubuntu**: Open a terminal window and run these command:
 
   ```sh
-  sudo apt-get update && sudo apt-get install -y libcairo2-dev libjpeg-dev libpango1.0-dev libgif-dev build-essential g++
+  sudo apt-get update && sudo apt-get install -y build-essential g++
   ```
 
   ```sh
@@ -100,7 +92,7 @@ If you cannot get yarn installed through these means please refer to the yarn in
   - Next we need some build dependencies, we can install these using Homebrew
 
     ```sh
-    brew install pkg-config cairo libpng jpeg giflib
+    brew install pkg-config
     ```
 
   - lastly this command
@@ -109,19 +101,11 @@ If you cannot get yarn installed through these means please refer to the yarn in
     sudo npm i -g node-gyp node-pre-gyp
     ```
 
-4. ***Cloning (aka Downloading) the bot***
+4. __***Setting up node packages***__
 
-   * The recommended way to get the bot source code is by cloning the repository. Navigate to a folder where you can consistently access the bot and run this command:
+   * This bot makes use of various node packages. Node packages are kind of like programming libraries and DiscordJS and DiscordJS-Commando. To install all the required packages for this bot enter the folder you got in step 3 and run `yarn`
 
-```sh
-git clone https://github.com/Favna/Discord-Self-Bot
-```
-
-5. __***Setting up node packages***__
-
-   * This bot makes use of various node packages. Node packages are kind of like programming libraries and DiscordJS and DiscordJS-Commando. To install all the required packages for this bot enter the folder you got in step 3 and run `yarn install`
-
-   * If after `yarn install` you get an error related to sqlite please make sure of the following
+   * If after `yarn` you get an error related to sqlite please make sure of the following
 
       * That python is installed and set in the PATH
 
@@ -131,7 +115,7 @@ git clone https://github.com/Favna/Discord-Self-Bot
 
       * Join the server and ask for support
 
-   * If `yarn install` gives any errors please first try reading the error message and googling on it before panicking!!
+   * If `yarn` gives any errors please first try reading the error message and googling on it before panicking!!
 
 ## Setting up the authentication keys file (.env)
 
@@ -139,7 +123,7 @@ git clone https://github.com/Favna/Discord-Self-Bot
 
 2. Copy the template data from [The authentication keys section](https://github.com/Favna/Ribbon/wiki#authentication-keys)
 
-3. Fill in any other details. `ribbontoken`, `ribbonlogchannel` are a must and `googleapikey`, `searchkey` and `imagekey` are very strongly recommended.
+3. Fill in any other details. `BOT_TOKEN`, `ISSUE_LOG_CHANNEL_ID` are a must and `GOOGLE_API_KEY`, `SEARCH_KEY` and `IMAGE_KEY` are very strongly recommended.
 
 # Starting the bot
 
@@ -155,4 +139,4 @@ It may be required to also install Python 3:
 
    * When installing, [make sure to select "Add to PATH" on Windows](https://favna.s-ul.eu/CdY9Wgd4.png).
 
-* On MacOS if you have trouble with `yarn install` you may need to verify that you have Xcode and Command Line Tools available. If you are running an older version of MacOS (not High Sierra or whatever is most recent at time of reading) and can absolutely not upgrade for whatever reason please see this article on how to install the Command Line Tools manually. This however is on you as you really should update your OS and install Xcode! https://apple.stackexchange.com/questions/75684/installing-xcode-via-command-line
+* On MacOS if you have trouble with `yarn` you may need to verify that you have XCode and Command Line Tools available. If you are running an older version of MacOS (not Mojave or whatever is most recent at time of reading) and can absolutely not upgrade for whatever reason please see this article on how to install the Command Line Tools manually. This however is on you as you really should update your OS and install XCode! https://apple.stackexchange.com/questions/75684/installing-xcode-via-command-line

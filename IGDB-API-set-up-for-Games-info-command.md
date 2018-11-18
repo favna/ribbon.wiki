@@ -1,5 +1,3 @@
-***Note: This page has been migrated here from it's counterpart at Discord-Self-Bot after its shutdown. It is not actively maintained as Ribbon is not tailored to be self-hosted. However for those who are interested in self-hosting Ribbon this page can get you started on this section.***
-
 # IGDB API key
 
 In order to use the `games` command you will need an IGDB API key.
@@ -36,6 +34,6 @@ Follow these steps to obtain this key:
 
 ![key](https://favna.s-ul.eu/W12Tb0Jk.png)
 
-10. Paste your API key at the `igdbkey` in the `.env` file
+10. Paste your API key at the `IGDB_API_KEY` in the `.env` file
 
 **After this the games command will work**
