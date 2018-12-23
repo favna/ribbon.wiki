@@ -943,6 +943,18 @@ Automod SlowmodeCommand - Toggle slowmode on this server
 ```js
 slowmode enable
 ```
+<a name="module_bank"></a>
+
+## bank
+Casino BankCommand - View your vault content
+
+**Aliases**: `vault`
+
+**Category**: casino  
+**Example**  
+```js
+bank
+```
 <a name="module_chips"></a>
 
 ## chips
@@ -982,6 +994,23 @@ Casino DailyCommand - Receive your daily 500 chips top up
 **Aliases**: `topup`, `bonus`
 
 **Category**: casino  
+<a name="module_deposit"></a>
+
+## deposit
+Casino DepositCommand - Deposit chips into your vault
+
+**Aliases**: `depo`
+
+**Category**: casino  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| ChipsAmount | <code>number</code> | The amount of chips to deposit |
+
+**Example**  
+```js
+deposit 100
+```
 <a name="module_give"></a>
 
 ## give
@@ -1066,6 +1095,23 @@ Casino WheelOfFortuneCommand - Gamble your chips at the wheel of fortune
 **Example**  
 ```js
 wof 5
+```
+<a name="module_withdraw"></a>
+
+## withdraw
+Casino WithdrawCommand} - Withdraw chips from your vault
+
+**Aliases**: `wdraw`
+
+**Category**: casino  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| ChipsAmount | <code>number</code> | The amount of chips to withdraw |
+
+**Example**  
+```js
+withdraw 100
 ```
 <a name="module_favna"></a>
 
@@ -2514,6 +2560,23 @@ Songs are paginated in sets of 5
 **Example**  
 ```js
 queue 2
+```
+<a name="module_record"></a>
+
+## record
+Music RecordCommand - Start recording voice chat
+
+**Aliases**: `rec`, `startrec`
+
+**Category**: music  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| AnyMembers | <code>string</code> | List of members to monitor, space delimited |
+
+**Example**  
+```js
+record favna ribbon biscuit
 ```
 <a name="module_resume"></a>
 
