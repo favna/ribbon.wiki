@@ -30,9 +30,9 @@ Follow these steps to obtain this key:
 
 8. Sign in to the resulting page
 
-9. At the right side you'll see a box titled `credentials` and in there a line starting with `Key`. Copy this key.
+9. At the right side you'll see a box titled `credentials`. Copy the value of `key` in the API v3 box.
 
-![key](https://favna.s-ul.eu/W12Tb0Jk.png)
+![key](https://storage.googleapis.com/data-sunlight-146313.appspot.com/ribbon/docs/igdb-api-key.png)
 
 10. Paste your API key at the `IGDB_API_KEY` in the `.env` file
 
