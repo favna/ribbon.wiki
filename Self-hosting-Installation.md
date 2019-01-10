@@ -59,7 +59,7 @@ If you cannot get yarn installed through these means please refer to the yarn in
 
 ### Setting up build tools and dependencies for compiling various packages
 
-    *The process for this step depends heavily on your operating system. Please follow the section that applies to yours.*
+_**The process for this step depends heavily on your operating system. Please follow the section that applies to yours.**_
 
 * **Windows**:
 
