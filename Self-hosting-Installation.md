@@ -92,7 +92,7 @@ sudo apt-get update && sudo apt-get install -y build-essential g++
 2. Then run this command:
 
 ```
-curl -o ~/.yarnpath.sh https://storage.googleapis.com/data-sunlight-146313.appspot.com/ribbon/.yarnpath.sh | bash
+curl -o ~/.yarnpath.sh https://storage.googleapis.com/data-sunlight-146313.appspot.com/ribbon/docs/.yarnpath.sh | bash
 ```
 
 3. In your `~/.bashrc`, `~/.zshrc`, `~/.profile` or similar file add 
@@ -124,7 +124,7 @@ brew install pkg-config
 3. Then run this command:
 
 ```
-curl -o ~/.yarnpath.sh https://storage.googleapis.com/data-sunlight-146313.appspot.com/ribbon/.yarnpath.sh | bash
+curl -o ~/.yarnpath.sh https://storage.googleapis.com/data-sunlight-146313.appspot.com/ribbon/docs/.yarnpath.sh | bash
 ```
 
 4. In your `~/.bashrc`, `~/.zshrc`, `~/.profile` or similar file add 
