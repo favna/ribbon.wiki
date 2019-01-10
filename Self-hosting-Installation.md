@@ -29,9 +29,7 @@ If you already have all of the software mentioned here you can skip this section
 
 * On Ubuntu press the hotkey `control + H` to enable viewing hidden files
 
-* On Windows open your file explorer and in the Ribbon g to "View" then check the boxes for "File Name Extensions" and "Hidden Items". You can also achieve this with the sequential shortkey keys of `Alt -> V -> H -> H` and `Alt -> V -> H -> F`. Otherwise, this GIF shows the process:
-
-![filenamextensions](https://favna.s-ul.eu/pbuJB2vw.gif)
+* On Windows open your file explorer and in the Ribbon g to "View" then check the boxes for "File Name Extensions" and "Hidden Items". You can also achieve this with the sequential shortkey keys of `Alt -> V -> H -> H` and `Alt -> V -> H -> F`.
 
 ## Setting up dependencies
 
