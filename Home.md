@@ -1,4 +1,4 @@
-![Banner](https://favna.s-ul.eu/Jg9DabF4.png)
+[[[https://storage.googleapis.com/data-sunlight-146313.appspot.com/website-header-backdrops/ribbon.png|alt="Ribbon Logo"|height=300px]]](https://github.com/Favna/Ribbon)
 
 # Welcome to the Ribbon wiki!
 
