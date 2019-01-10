@@ -37,13 +37,11 @@ Note: On linux and MacOS you may have to add `sudo`
 
 1. Open a terminal window
 
-2. Navigate to the folder of your NodeJS process (i.e. in the case of the my selfbot that will be the `src` folder)
+2. Navigate to Ribbon's root folder
 
-3. Start your process with the command `pm2 start <process_file>`. For example for the selfbot:
+3. Compile the TypeScript code with `gulp build`
 
-```
-pm2 start ecosystem.config.js
-```
+4. Start the bot with `yarn serve`, or if you want to test if everything worked correctly start in development mode using the `TEST_TOKEN` environment variable using `yarn serve:dev`
 
 ## Setting up booting with operating system
 
