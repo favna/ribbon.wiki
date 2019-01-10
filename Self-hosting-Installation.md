@@ -1,20 +1,18 @@
 _**PLEASE NOTE: I DO NOT RECOMMEND SELF HOSTING RIBBON AND IT IS LIKELY THAT THESE INSTRUCTIONS BECOME OUTDATED THROUGH TIME. THIS ALSO ONLY COVERS A BASIC SET UP AS I EXPECT ANYONE WANTING TO SELF HOST RIBBON TO BE A WELL VERSED BOT HOST!!**_
 
-_**SECOND NOTE: These instructions have been ported from my [Discord-Self-Bot project]() and aim to help users set up any dependencies for self hosting.**_
-
 # Instructions
 
 ## Required software to run this bot
 
 If you already have all of the software mentioned here you can skip this section!
 
-* [NodeJS version 8.X or higher](https://nodejs.org/en/download/)
+* [NodeJS version 10.X or higher](https://nodejs.org/en/download/)
 
   * When installing make sure `Add to PATH` is enabled
 
   * It is recommended to install to the default location
 
-  * The bot does not run with NodeJS versions lower than 8.0. If you are running any lower version please update.
+  * The bot does not run with NodeJS versions lower than 10.0. If you are running any lower version please update.
 
 * [Git](https://git-scm.com/downloads)
 
@@ -39,13 +37,13 @@ If you already have all of the software mentioned here you can skip this section
 
 Now we're getting into the actual downloading and installation of the bot.
 
-1. _**Lets start by confirming that NodeJS and NPM installed correctly.**_
+### Confirming that NodeJS and NPM installed correctly
 
-   * Open a command prompt / terminal and run the commands `node --version` and `npm --v`. These commands should return a version between 8.0 and 8.9.9 (so lower than 9.0) for Node and 5.3.0 or higher for npm, depending on when you followed this guide. If you have the correct version installed continue, otherwise please ensure you had the "Current" version selected on the NodeJS download site.
+   * Open a command prompt / terminal and run the commands `node --version` and `npm --v`. These commands should return a version a of 10.0.0 or higher for Node and 5.3.0 or higher for npm, depending on when you followed this guide. If you have the correct version installed continue, otherwise please ensure you had the "Current" version selected on the NodeJS download site.
 
-2. __***Installing yarn***__
+### Installing yarn
 
-   *It is highly recommended to use yarn to manage all node packages as it is much more efficient and much faster than npm, while achieving the exact same goal and using the exact same registry.*
+   *It is highly recommended to use yarn to manage all node packages as it is much more efficient and much faster than npm, while achieving the exact same goal.*
 
 To install yarn open a terminal and run the following command: 
 
@@ -61,47 +59,89 @@ sudo npm i -g yarn
 
 If you cannot get yarn installed through these means please refer to the yarn installation documentation for alternative methods: https://yarnpkg.com/en/docs/install
 
-3. __***Setting up build tools and dependencies for compiling various packages***__
+### Setting up build tools and dependencies for compiling various packages
 
     *The process for this step depends heavily on your operating system. Please follow the section that applies to yours.*
 
-* **Windows**: Open an administrative ***powershell*** (***not command prompt***) and run this command:
+* **Windows**:
 
-    ```sh
-    npm i -g windows-build-tools node-gyp node-pre-gyp
-    ```
+1. Open an administrative ***powershell*** (***not command prompt***) and run this command:
 
-* **Ubuntu**: Open a terminal window and run these command:
+```sh
+yarn global bin
+```
 
-  ```sh
-  sudo apt-get update && sudo apt-get install -y build-essential g++
-  ```
+2. Open your environment variables (Windows + Pause, Advanced Settings, Environment Variables under system double click PATH)
 
-  ```sh
-  sudo npm i -g node-gyp node-pre-gyp
-  ```
+3. Create a new entry filling in the value from the previous command.
+
+4. Reboot your PC if you get errors about not having access to some command, such as node-gyp
+
+5. Back in your powershell run this command:
+
+```sh
+yarn global add windows-build-tools node-gyp gulp-cli ts-node typescript pm2
+```
+
+* **Ubuntu**: 
+
+1. Open a terminal window and run this command:
+
+```sh
+sudo apt-get update && sudo apt-get install -y build-essential g++
+```
+
+2. Then run this command:
+
+```
+curl -o ~/.yarnpath.sh https://storage.googleapis.com/data-sunlight-146313.appspot.com/ribbon/.yarnpath.sh | bash
+```
+
+3. In your `~/.bashrc`, `~/.zshrc`, `~/.profile` or similar file add 
+
+```sh
+source ~/.yarnpath.sh
+```
+
+4. Run this command in your terminal:
+
+```sh
+yarn global add node-gyp gulp-cli ts-node typescript pm2
+```
 
 * **MacOS**: Open a terminal window and run this command:
 
-  - First lets install homebrew, the missing package manager for MacOS and the thing that makes our life much easier
+1. Install homebrew
 
-    ```sh
-    /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
-    ```
+```sh
+/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+```
 
-  - Next we need some build dependencies, we can install these using Homebrew
+2. Install necessary build dependencies
 
-    ```sh
-    brew install pkg-config
-    ```
+```sh
+brew install pkg-config
+```
 
-  - lastly this command
+3. Then run this command:
 
-    ```sh
-    sudo npm i -g node-gyp node-pre-gyp
-    ```
+```
+curl -o ~/.yarnpath.sh https://storage.googleapis.com/data-sunlight-146313.appspot.com/ribbon/.yarnpath.sh | bash
+```
 
-4. __***Setting up node packages***__
+4. In your `~/.bashrc`, `~/.zshrc`, `~/.profile` or similar file add 
+
+```sh
+source ~/.yarnpath.sh
+```
+
+5. Run this command in your terminal:
+
+```sh
+yarn global add node-gyp gulp-cli ts-node typescript pm2
+```
+
+### Setting up node packages
 
    * This bot makes use of various node packages. Node packages are kind of like programming libraries and DiscordJS and DiscordJS-Commando. To install all the required packages for this bot enter the folder you got in step 3 and run `yarn`
 
