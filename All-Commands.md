@@ -175,6 +175,18 @@ Server admins can disable this command entirely by using the <code>rmt off</code
 <p>A joke command to spite Kai. Server admins can disable this command entirely by using the <code>rmt off</code> command</p>
 <p><strong>Aliases</strong>: <code>.kai</code></p>
 </dd>
+<dt><a href="#module_docs">docs</a></dt>
+<dd><p>Docs DjsDocsCommand - Get an entry from the Discord.JS documentation</p>
+<p><strong>Aliases</strong>: <code>djsguide</code>, <code>guide</code>, <code>djs</code></p>
+</dd>
+<dt><a href="#module_yarn">yarn</a></dt>
+<dd><p>Docs MDNCommand - Responds with JS documentation pulled from Mozilla Developer Network</p>
+<p><strong>Aliases</strong>: <code>npm</code>, <code>npm-package</code></p>
+</dd>
+<dt><a href="#module_yarn">yarn</a></dt>
+<dd><p>Docs YarnCommand - Responds with information on a NodeJS package using the Yarn package registry</p>
+<p><strong>Aliases</strong>: <code>npm</code>, <code>npm-package</code></p>
+</dd>
 <dt><a href="#module_copypasta">copypasta</a></dt>
 <dd><p>Extra CopyPastaCommand - Sends a copypasta to the chat</p>
 <p>Note: It is possible to get copypastas with more than 2000 characters. Ask me to add it through my server!</p>
@@ -523,6 +535,19 @@ Only really useful if you previously locked the channel</p>
 <dd><p>Music DefaultVolumeCommand - Sets the server&#39;s default volume</p>
 <p><strong>Aliases</strong>: <code>defvol</code></p>
 </dd>
+<dt><a href="#module_launch">launch</a></dt>
+<dd><p>Music LaunchMusicCommand - Starts playing music</p>
+<p>You need to be in a voice channel before you can use this command and Ribbon needs to be allowed to join that channel as well as speak in it.
+If music is already playing this will add to the queue or otherwise it will join your voice channel and start playing.
+There are 4 ways to queue songs.</p>
+<ol>
+<li>YouTube Search Query</li>
+<li>YouTube video URL</li>
+<li>YouTube playlist URL</li>
+<li>YouTube video ID</li>
+</ol>
+<p><strong>Aliases</strong>: <code>add</code>, <code>enqueue</code>, <code>start</code>, <code>join</code>, <code>play</code></p>
+</dd>
 <dt><a href="#module_maxlength">maxlength</a></dt>
 <dd><p>Music MaxLengthCommand - Set the maximum length (in minutes) of a video</p>
 <p>Give no argument to show current amount of maximum songs. Use &quot;default&quot; as argument to set it back to Ribbon&#39;s
@@ -539,19 +564,6 @@ Only really useful if you previously locked the channel</p>
 <dd><p>Music PauseSongCommand - Pauses the currently playing track</p>
 <p>You need to be in a voice channel before you can use this command</p>
 <p><strong>Aliases</strong>: <code>shh</code>, <code>shhh</code>, <code>shhhh</code>, <code>shhhhh</code>, <code>hush</code>, <code>halt</code></p>
-</dd>
-<dt><a href="#module_play">play</a></dt>
-<dd><p>Music PlaySongCommand - Starts playing music</p>
-<p>You need to be in a voice channel before you can use this command and Ribbon needs to be allowed to join that channel as well as speak in it.
-If music is already playing this will add to the queue or otherwise it will join your voice channel and start playing.
-There are 4 ways to queue songs.</p>
-<ol>
-<li>YouTube Search Query</li>
-<li>YouTube video URL</li>
-<li>YouTube playlist URL</li>
-<li>YouTube video ID</li>
-</ol>
-<p><strong>Aliases</strong>: <code>add</code>, <code>enqueue</code>, <code>start</code>, <code>join</code></p>
 </dd>
 <dt><a href="#module_queue">queue</a></dt>
 <dd><p>Music ViewQueueCommand - Shows the current queue of songs</p>
@@ -641,6 +653,9 @@ You need to be in a voice channel before you can use this command</p>
 <dd><p>Owner TagMemberCommand - Tags a member by ID</p>
 <p>Primarily meant for mobile and when members have annoying untaggable names</p>
 </dd>
+<dt><a href="#module_unknowncommand">unknowncommand</a></dt>
+<dd><p>Owner UnknownCommandCommand - Runs when an unknown command is used</p>
+</dd>
 <dt><a href="#module_dex">dex</a></dt>
 <dd><p>Pokémon DexCommand - Gets information about a Pokémon from Dexter.</p>
 <p>Different forms are supported. Generally you want to write it all as 1 word with the form appended. For example
@@ -708,10 +723,6 @@ By default only <code>name</code> is used as argument and the supertype is set t
 <dt><a href="#module_define">define</a></dt>
 <dd><p>Searches DefineCommand - Define a word using glosbe</p>
 <p><strong>Aliases</strong>: <code>def</code>, <code>dict</code></p>
-</dd>
-<dt><a href="#module_docs">docs</a></dt>
-<dd><p>Searches DocsCommand - Get an entry from the Discord.JS documentation</p>
-<p><strong>Aliases</strong>: <code>djsguide</code>, <code>guide</code>, <code>djs</code></p>
 </dd>
 <dt><a href="#module_eshop">eshop</a></dt>
 <dd><p>Searches EShopCommand - Gets information about a game in the Nintendo Switch eShop</p>
@@ -1261,6 +1272,58 @@ A joke command to spite Kai. Server admins can disable this command entirely by 
 **Aliases**: `.kai`
 
 **Category**: custom  
+<a name="module_docs"></a>
+
+## docs
+Docs DjsDocsCommand - Get an entry from the Discord.JS documentation
+
+**Aliases**: `djsguide`, `guide`, `djs`
+
+**Category**: docs  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| DocEntry | <code>string</code> | The entry from the docs you want to get info about |
+| [version] | <code>string</code> | The Doc version to pick, one of `stable`, `master` or `commando` |
+
+**Example**  
+```nginx
+docs ClientUser
+```
+<a name="module_yarn"></a>
+
+## yarn
+Docs MDNCommand - Responds with JS documentation pulled from Mozilla Developer Network
+
+**Aliases**: `npm`, `npm-package`
+
+**Category**: docs  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| pkg | <code>string</code> | The package to find |
+
+**Example**  
+```nginx
+yarn awesome-querystring
+```
+<a name="module_yarn"></a>
+
+## yarn
+Docs YarnCommand - Responds with information on a NodeJS package using the Yarn package registry
+
+**Aliases**: `npm`, `npm-package`
+
+**Category**: docs  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| pkg | <code>string</code> | The package to find |
+
+**Example**  
+```nginx
+yarn awesome-querystring
+```
 <a name="module_copypasta"></a>
 
 ## copypasta
@@ -2555,6 +2618,31 @@ Music DefaultVolumeCommand - Sets the server's default volume
 ```nginx
 defaultvolume 2
 ```
+<a name="module_launch"></a>
+
+## launch
+Music LaunchMusicCommand - Starts playing music
+
+You need to be in a voice channel before you can use this command and Ribbon needs to be allowed to join that channel as well as speak in it.
+If music is already playing this will add to the queue or otherwise it will join your voice channel and start playing.
+There are 4 ways to queue songs.
+1. YouTube Search Query
+2. YouTube video URL
+3. YouTube playlist URL
+4. YouTube video ID
+
+**Aliases**: `add`, `enqueue`, `start`, `join`, `play`
+
+**Category**: music  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| Video | <code>string</code> | One of the options linking to a video to play |
+
+**Example**  
+```nginx
+play final fantasy one winged angel
+```
 <a name="module_maxlength"></a>
 
 ## maxlength
@@ -2605,31 +2693,6 @@ You need to be in a voice channel before you can use this command
 **Aliases**: `shh`, `shhh`, `shhhh`, `shhhhh`, `hush`, `halt`
 
 **Category**: music  
-<a name="module_play"></a>
-
-## play
-Music PlaySongCommand - Starts playing music
-
-You need to be in a voice channel before you can use this command and Ribbon needs to be allowed to join that channel as well as speak in it.
-If music is already playing this will add to the queue or otherwise it will join your voice channel and start playing.
-There are 4 ways to queue songs.
-1. YouTube Search Query
-2. YouTube video URL
-3. YouTube playlist URL
-4. YouTube video ID
-
-**Aliases**: `add`, `enqueue`, `start`, `join`
-
-**Category**: music  
-
-| Param | Type | Description |
-| --- | --- | --- |
-| Video | <code>string</code> | One of the options linking to a video to play |
-
-**Example**  
-```nginx
-play
-```
 <a name="module_queue"></a>
 
 ## queue
@@ -2896,6 +2959,12 @@ Primarily meant for mobile and when members have annoying untaggable names
 ```nginx
 tagmember ☜(⌒▽⌒)☞guy
 ```
+<a name="module_unknowncommand"></a>
+
+## unknowncommand
+Owner UnknownCommandCommand - Runs when an unknown command is used
+
+**Category**: owner  
 <a name="module_dex"></a>
 
 ## dex
@@ -3123,24 +3192,6 @@ Searches DefineCommand - Define a word using glosbe
 **Example**  
 ```nginx
 define Google
-```
-<a name="module_docs"></a>
-
-## docs
-Searches DocsCommand - Get an entry from the Discord.JS documentation
-
-**Aliases**: `djsguide`, `guide`, `djs`
-
-**Category**: searches  
-
-| Param | Type | Description |
-| --- | --- | --- |
-| DocEntry | <code>string</code> | The entry from the docs you want to get info about |
-| [version] | <code>string</code> | The Doc version to pick, one of `stable`, `master` or `commando` |
-
-**Example**  
-```nginx
-docs ClientUser
 ```
 <a name="module_eshop"></a>
 
