@@ -167,12 +167,12 @@ Server admins can disable this command entirely by using the <code>rmt off</code
 <p><strong>Aliases</strong>: <code>npm</code>, <code>npm-package</code></p>
 </dd>
 <dt><a href="#module_copypasta">copypasta</a></dt>
-<dd><p>Extra CopyPastaCommand - Sends a copypasta to the chat</p>
+<dd><p>Extra CopypastaCommand - Sends a copypasta to the chat</p>
 <p>Note: It is possible to get copypastas with more than 2000 characters. Ask me to add it through my server!</p>
 <p><strong>Aliases</strong>: <code>cp</code>, <code>pasta</code>, <code>tag</code></p>
 </dd>
 <dt><a href="#module_copypastaadd">copypastaadd</a></dt>
-<dd><p>Extra CopyPastaAddCommand - Adds a new copypasta for your server</p>
+<dd><p>Extra CopypastaAddCommand - Adds a new copypasta for your server</p>
 <p><strong>Aliases</strong>: <code>cpadd</code>, <code>pastaadd</code>, <code>tagadd</code>, <code>newtag</code></p>
 </dd>
 <dt><a href="#module_copypastalist">copypastalist</a></dt>
@@ -180,7 +180,7 @@ Server admins can disable this command entirely by using the <code>rmt off</code
 <p><strong>Aliases</strong>: <code>cplist</code>, <code>copylist</code>, <code>pastalist</code>, <code>taglist</code></p>
 </dd>
 <dt><a href="#module_copypastaremove">copypastaremove</a></dt>
-<dd><p>Extra CopyPastaRemoveCommand - Remove a specified copypasta</p>
+<dd><p>Extra CopypastaRemoveCommand - Remove a specified copypasta</p>
 <p>Use the copypastalist command to find the ID for deleting</p>
 <p><strong>Aliases</strong>: <code>cpremove</code>, <code>copypastadelete</code>, <code>cpdelete</code>, <code>cpd</code>, <code>cpr</code>, <code>pastadelete</code>, <code>pasteremove</code>, <code>tagdelete</code>, <code>tagremove</code></p>
 </dd>
@@ -370,16 +370,16 @@ Server admins can disable this command entirely by using the <code>rmt off</code
 <p><strong>Aliases</strong>: <code>countdownmsg</code>, <code>countdownmessage</code>, <code>countdown</code>, <code>cam</code>, <code>cdadd</code></p>
 </dd>
 <dt><a href="#module_countdownlist">countdownlist</a></dt>
-<dd><p>Moderation CountDownList - List all stored countdown messages in the current guild</p>
+<dd><p>Moderation CountdownList - List all stored countdown messages in the current guild</p>
 <p><strong>Aliases</strong>: <code>cl</code>, <code>cdlist</code></p>
 </dd>
 <dt><a href="#module_countdownremove">countdownremove</a></dt>
-<dd><p>Moderation CountDownRemove - Remove a specified countdown</p>
+<dd><p>Moderation CountdownRemove - Remove a specified countdown</p>
 <p>Use the countdownlist command to find the ID for deleting</p>
 <p><strong>Aliases</strong>: <code>cdremove</code>, <code>countdowndelete</code>, <code>cddelete</code>, <code>cdd</code>, <code>cdr</code></p>
 </dd>
 <dt><a href="#module_defaultrole">defaultrole</a></dt>
-<dd><p>Moderation DefaultroleCommand - Sets a default role that should be assigned to all new joining members</p>
+<dd><p>Moderation DefaultRoleCommand - Sets a default role that should be assigned to all new joining members</p>
 <p><strong>Aliases</strong>: <code>defrole</code></p>
 </dd>
 <dt><a href="#module_deletecommandmessages">deletecommandmessages</a></dt>
@@ -393,6 +393,13 @@ Server admins can disable this command entirely by using the <code>rmt off</code
 <dt><a href="#module_delrole">delrole</a></dt>
 <dd><p>Moderation DeleteRoleCommand - Delete the role of a member</p>
 <p><strong>Aliases</strong>: <code>deleterole</code>, <code>dr</code>, <code>remrole</code>, <code>removerole</code></p>
+</dd>
+<dt><a href="#module_i18n">i18n</a></dt>
+<dd><p>Moderation I18nCommand - Sets the guild language</p>
+<p>This affects various parts of the responses of the bot, primarily the help prompts.
+Any data returned from external sources is not translated.</p>
+<p>Current supported languages are &#39;en&#39; for English and &#39;nl&#39; for Dutch</p>
+<p><strong>Aliases</strong>: <code>language</code>, <code>lang</code>, <code>lng</code></p>
 </dd>
 <dt><a href="#module_joinmessages">joinmessages</a></dt>
 <dd><p>Moderation JoinMessagesCommand - Toggle whether Ribbon should send special greeting messages when members join</p>
@@ -458,14 +465,6 @@ until manually unmuted.</p>
 <dd><p>Moderation SetAnnounceCommand - Set the channel for the announce command</p>
 <p><strong>Aliases</strong>: <code>sa</code>, <code>setannouncement</code>, <code>setannouncements</code></p>
 </dd>
-<dt><a href="#module_setnonexplicitblock">setnonexplicitblock</a></dt>
-<dd><p>Moderation SetNonExplicitBlockCommand - Toggle whether the bot should block non explicit commands or not</p>
-<p>Some commands can potentially give NSFW results, however they do not show NSFW images (for example, certain definitions on Urban Dictionary).
-    These type of commands are considered non explicit, as opposed to full nsfw commands.
-    By default these commands are blocked outside of NSFW channels, however at staff
-    digression they can be allowed outside of NSFW channels by toggling this option off</p>
-<p><strong>Aliases</strong>: <code>sub</code>, <code>sneb</code>, <code>seb</code>, <code>allowub</code></p>
-</dd>
 <dt><a href="#module_softban">softban</a></dt>
 <dd><p>Moderation SoftbanCommand - Bans a member deleting their messages and then unbans them allowing them to rejoin
     (no invite link is shared)</p>
@@ -473,7 +472,7 @@ until manually unmuted.</p>
 <p><strong>Aliases</strong>: <code>sb</code>, <code>sban</code></p>
 </dd>
 <dt><a href="#module_tempban">tempban</a></dt>
-<dd><p>Moderation TempBanCommand - Temporary bans a member, then unbans them when the timer expires</p>
+<dd><p>Moderation TempbanCommand - Temporary bans a member, then unbans them when the timer expires</p>
 <p>Given amount of minutes, hours or days in the format of <code>5m</code>, <code>2h</code> or <code>1d</code></p>
 <p><strong>Aliases</strong>: <code>tb</code>, <code>rottenbanana</code></p>
 </dd>
@@ -565,7 +564,7 @@ There are 4 ways to queue songs.</p>
 </dd>
 <dt><a href="#module_queue">queue</a></dt>
 <dd><p>Music ShuffleCommand - Shuffles the current queue</p>
-<p>Shuffles using a <a href="https://en.wikipedia.org/wiki/Fisher–Yates_shuffle#The_modern_algorithm">modern version of the Fisher-Yates shuffle
+<p>Shuffles using a <a href="https://en.wikipedia.org/wiki/Fisher%E2%80%93Yates_shuffle#The_modern_algorithm">modern version of the Fisher-Yates shuffle
     algorithm</a></p>
 <p><strong>Aliases</strong>: <code>remix</code>, <code>mixtape</code></p>
 </dd>
@@ -628,10 +627,6 @@ You need to be in a voice channel before you can use this command</p>
 </dd>
 <dt><a href="#module_dbpost">dbpost</a></dt>
 <dd><p>Owner DBPostCommand - Posts current guild count to discordbotlist</p>
-</dd>
-<dt><a href="#module_eshopfetch">eshopfetch</a></dt>
-<dd><p>Owner EShopFetchCommand - Fetch the latest data for the eShop command</p>
-<p><strong>Aliases</strong>: <code>efetch</code></p>
 </dd>
 <dt><a href="#module_tagmember">tagmember</a></dt>
 <dd><p>Owner TagMemberCommand - Tags a member by ID</p>
@@ -1315,7 +1310,7 @@ yarn awesome-querystring
 <a name="module_copypasta"></a>
 
 ## copypasta
-Extra CopyPastaCommand - Sends a copypasta to the chat
+Extra CopypastaCommand - Sends a copypasta to the chat
 
 Note: It is possible to get copypastas with more than 2000 characters. Ask me to add it through my server!
 
@@ -1334,7 +1329,7 @@ copypasta navy
 <a name="module_copypastaadd"></a>
 
 ## copypastaadd
-Extra CopyPastaAddCommand - Adds a new copypasta for your server
+Extra CopypastaAddCommand - Adds a new copypasta for your server
 
 **Aliases**: `cpadd`, `pastaadd`, `tagadd`, `newtag`
 
@@ -1360,7 +1355,7 @@ Extra CopyPastaListCommand - Gets all copypastas available to the server
 <a name="module_copypastaremove"></a>
 
 ## copypastaremove
-Extra CopyPastaRemoveCommand - Remove a specified copypasta
+Extra CopypastaRemoveCommand - Remove a specified copypasta
 
 Use the copypastalist command to find the ID for deleting
 
@@ -2085,7 +2080,7 @@ countdownadd 2018-12-31T18:00 #general New years day!
 <a name="module_countdownlist"></a>
 
 ## countdownlist
-Moderation CountDownList - List all stored countdown messages in the current guild
+Moderation CountdownList - List all stored countdown messages in the current guild
 
 **Aliases**: `cl`, `cdlist`
 
@@ -2093,7 +2088,7 @@ Moderation CountDownList - List all stored countdown messages in the current gui
 <a name="module_countdownremove"></a>
 
 ## countdownremove
-Moderation CountDownRemove - Remove a specified countdown
+Moderation CountdownRemove - Remove a specified countdown
 
 Use the countdownlist command to find the ID for deleting
 
@@ -2112,7 +2107,7 @@ countdownremove 1
 <a name="module_defaultrole"></a>
 
 ## defaultrole
-Moderation DefaultroleCommand - Sets a default role that should be assigned to all new joining members
+Moderation DefaultRoleCommand - Sets a default role that should be assigned to all new joining members
 
 **Aliases**: `defrole`
 
@@ -2182,6 +2177,33 @@ Moderation DeleteRoleCommand - Delete the role of a member
 **Example**  
 ```nginx
 delrole Favna Member
+```
+<a name="module_i18n"></a>
+
+## i18n
+Moderation I18nCommand - Sets the guild language
+
+This affects various parts of the responses of the bot, primarily the help prompts.
+Any data returned from external sources is not translated.
+
+
+Current supported languages are 'en' for English and 'nl' for Dutch
+
+**Aliases**: `language`, `lang`, `lng`
+
+**Category**: moderation  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| Language | <code>en</code> \| <code>nl</code> | The new language to set |
+
+**Example**  
+```nginx
+i18n en
+```
+**Example**  
+```nginx
+i18n nl
 ```
 <a name="module_joinmessages"></a>
 
@@ -2430,28 +2452,6 @@ Moderation SetAnnounceCommand - Set the channel for the announce command
 ```nginx
 setannounce #updates
 ```
-<a name="module_setnonexplicitblock"></a>
-
-## setnonexplicitblock
-Moderation SetNonExplicitBlockCommand - Toggle whether the bot should block non explicit commands or not
-
-Some commands can potentially give NSFW results, however they do not show NSFW images (for example, certain definitions on Urban Dictionary).
-    These type of commands are considered non explicit, as opposed to full nsfw commands.
-    By default these commands are blocked outside of NSFW channels, however at staff
-    digression they can be allowed outside of NSFW channels by toggling this option off
-
-**Aliases**: `sub`, `sneb`, `seb`, `allowub`
-
-**Category**: moderation  
-
-| Param | Type | Description |
-| --- | --- | --- |
-| Option | <code>boolean</code> | On or Off |
-
-**Example**  
-```nginx
-setnonexplicitblock off
-```
 <a name="module_softban"></a>
 
 ## softban
@@ -2476,7 +2476,7 @@ softban ImmortalZypther
 <a name="module_tempban"></a>
 
 ## tempban
-Moderation TempBanCommand - Temporary bans a member, then unbans them when the timer expires
+Moderation TempbanCommand - Temporary bans a member, then unbans them when the timer expires
 
 Given amount of minutes, hours or days in the format of `5m`, `2h` or `1d`
 
@@ -2947,14 +2947,6 @@ ctu Biscuit 1000
 
 ## dbpost
 Owner DBPostCommand - Posts current guild count to discordbotlist
-
-**Category**: owner  
-<a name="module_eshopfetch"></a>
-
-## eshopfetch
-Owner EShopFetchCommand - Fetch the latest data for the eShop command
-
-**Aliases**: `efetch`
 
 **Category**: owner  
 <a name="module_tagmember"></a>
