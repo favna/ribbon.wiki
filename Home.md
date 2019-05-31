@@ -2,7 +2,7 @@
 
 # Welcome to the Ribbon wiki!
 
-***If you have questions/problems that are not addressed in this wiki, please come [join my server on Discord](https://favna.xyz/redirect/server)***
+***If you have questions/problems that are not addressed in this wiki, please come [join my server on Discord](https://favware.tech/redirect/server)***
 
 Feel free to ask questions!
 
@@ -10,7 +10,7 @@ Feel free to ask questions!
 
 Want to know what commands Ribbon has? Check [[All Commands]]
 
-Want to add Ribbon to your server? [Click Here](https://favna.xyz/redirect/ribbon)
+Want to add Ribbon to your server? [Click Here](https://favware.tech/redirect/ribbon)
 
 ---
 
